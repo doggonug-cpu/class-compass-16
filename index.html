@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>교실 나침반 16 | 로그인 0초 5분 학급 성향 진단 · 마음한올</title>
+<meta name="description" content="초등·중등 학급용 4축 학습·협업 성향 진단. 24문항 5분 컷 또는 48문항 심화. 로그인·설치 없이 브라우저에서, 결과 카드 PNG 저장과 교사용 모둠 편성 키트로 이어집니다.">
+<meta property="og:title" content="교실 나침반 16 | 3월 첫 주 40분, 로그인 0초 학급 성향 진단">
+<meta property="og:description" content="24문항 5분 컷. 결과 카드 PNG 저장. 교사용 학급 집계·모둠 자동 편성 키트.">
+<meta property="og:image" content="./og-thumbnail.png">
+<meta property="og:url" content="https://doggonug-cpu.github.io/class-compass-16/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='30' fill='%230f6e78'/%3E%3Cpath d='M32 12l6 14 14 6-14 6-6 14-6-14-14-6 14-6z' fill='%23fff'/%3E%3C/svg%3E">
+<script>try{var t=localStorage.getItem("cc16_theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-37PP2BP7Z6"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-37PP2BP7Z6",{send_page_view:true});</script>
+<style>
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard',system-ui,'Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR',sans-serif;line-height:1.55;word-break:keep-all;letter-spacing:-.01em}
+img{max-width:100%}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+:root{--bg:#edf3f1;--ink:#12272b;--mute:#58707a;--line:#c7d8d4;--card:#ffffff;--soft:#e2eeea;--soft2:#f4f8f6;--a:#0f6e78;--a2:#0a545c;--on:#ffffff;--warm:#d9821f;--warmbg:#fff3e2;--danger:#a63a2a;--shadow:0 10px 30px rgba(12,60,60,.10);--radius:16px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d1a1f;--ink:#e6f1ef;--mute:#94abb1;--line:#28414a;--card:#15272e;--soft:#1c333b;--soft2:#112229;--a:#5ac6cd;--a2:#8fe0e4;--on:#06201f;--warm:#f2aa4c;--warmbg:#2d2415;--danger:#ff9a86;--shadow:0 10px 30px rgba(0,0,0,.4);color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0d1a1f;--ink:#e6f1ef;--mute:#94abb1;--line:#28414a;--card:#15272e;--soft:#1c333b;--soft2:#112229;--a:#5ac6cd;--a2:#8fe0e4;--on:#06201f;--warm:#f2aa4c;--warmbg:#2d2415;--danger:#ff9a86;--shadow:0 10px 30px rgba(0,0,0,.4);color-scheme:dark}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px 6px;max-width:640px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:8px;font-size:.86rem;color:var(--mute);font-weight:600}
+.brand i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--a)}
+.tbtn{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:6px 12px;font-size:.82rem;min-height:36px}
+main{display:block;max-width:640px;margin:0 auto;padding:0 18px 24px}
+.hero{padding:26px 0 10px}
+.chip{display:inline-block;font-size:.8rem;font-weight:700;color:var(--a);background:var(--soft);border-radius:999px;padding:5px 12px;margin-bottom:14px}
+h1.big{font-size:clamp(1.75rem,7.2vw,2.5rem);line-height:1.22;font-weight:800;letter-spacing:-.03em;margin:0 0 14px}
+.lead{font-size:1.02rem;color:var(--mute);margin:0 0 18px}
+.namelabel{display:block;font-size:.86rem;color:var(--mute);font-weight:600;margin:0 0 16px}
+.namelabel input{display:block;width:100%;margin-top:6px;font:inherit;font-size:1rem;color:var(--ink);background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:12px 14px;min-height:48px}
+.modegrid{display:grid;gap:10px}
+.modebtn{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:14px;padding:16px 18px;min-height:64px}
+.modebtn b{display:block;font-size:1.08rem;font-weight:800}
+.modebtn span{display:block;font-size:.88rem;color:var(--mute);margin-top:2px}
+.modebtn.main{background:var(--a);border-color:var(--a);color:var(--on)}
+.modebtn.main span{color:var(--on);opacity:.86}
+.modebtn:focus-visible,.opt:focus-visible,.btn:focus-visible,.tbtn:focus-visible,.linkcard:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.note{color:var(--mute);font-size:.86rem;margin:14px 0 0}
+.note.small{font-size:.8rem}
+.links{display:grid;gap:10px;margin-top:22px}
+.linkcard{display:block;text-decoration:none;border:1.5px solid var(--line);background:var(--card);border-radius:14px;padding:14px 16px;font-size:.95rem;font-weight:600;min-height:52px}
+.linkcard b{color:var(--a)}
+/* quiz */
+.quiz{padding-top:18px}
+.qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;font-size:.9rem;color:var(--mute);font-weight:600}
+.modechip{font-size:.78rem;background:var(--soft);color:var(--a);padding:4px 10px;border-radius:999px}
+.bar{height:8px;background:var(--line);border-radius:5px;overflow:hidden;margin-bottom:26px}
+.bar i{display:block;height:100%;background:var(--a);border-radius:5px;transition:width .25s ease}
+.q{font-size:clamp(1.25rem,5.2vw,1.55rem);font-weight:700;line-height:1.45;min-height:4.6em;margin:0 0 14px;letter-spacing:-.02em}
+.opts{display:grid;gap:8px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:14px 16px;min-height:52px;font-size:1rem;font-weight:600}
+.opts.two .opt{text-align:center}
+.opt.sel{border-color:var(--a);background:var(--soft)}
+.opt:active{transform:scale(.995)}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+.ghost{border:none;background:transparent;color:var(--mute);font-size:.9rem;padding:10px 4px;min-height:44px;font-weight:600}
+.btn{display:block;width:100%;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:13px 16px;min-height:50px;font-weight:700;font-size:.98rem;text-decoration:none;text-align:center}
+.btn.main{background:var(--a);border-color:var(--a);color:var(--on)}
+.btn.warm{background:var(--warm);border-color:var(--warm);color:#fff}
+.btn.ghostbtn{background:transparent}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+/* result */
+.result{padding-top:14px;padding-bottom:96px}
+.eyebrow{font-size:.82rem;color:var(--mute);font-weight:700;letter-spacing:.02em;margin:0 0 8px}
+.hero-card{background:linear-gradient(145deg,var(--a),var(--a2));color:var(--on);border-radius:20px;padding:24px 22px 22px;box-shadow:var(--shadow)}
+.hero-card .code{font-size:2.1rem;font-weight:800;letter-spacing:.12em;opacity:.9;line-height:1}
+.hero-card h2{font-size:clamp(1.5rem,6vw,2rem);font-weight:800;margin:6px 0 8px;letter-spacing:-.02em;line-height:1.25}
+.hero-card p{margin:0;font-size:.98rem;opacity:.94}
+.axes{margin:22px 0 4px;display:grid;gap:16px}
+.axis{}
+.axhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px;font-size:.82rem;color:var(--mute);font-weight:600;margin-bottom:3px}
+.axlabel{color:var(--ink);font-weight:800;font-size:.9rem}
+.axrow{display:flex;justify-content:space-between;font-size:.9rem;gap:8px}
+.axrow span{color:var(--mute);font-weight:600}
+.axrow span.on{color:var(--ink);font-weight:800}
+.axrow b{font-variant-numeric:tabular-nums}
+.axis .bar{margin:5px 0 0;height:9px}
+.box{background:var(--card);border:1.5px solid var(--line);border-radius:var(--radius);padding:16px 18px;margin-top:12px}
+.box h3{font-size:1rem;font-weight:800;margin:0 0 8px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:4px 0;font-size:.95rem}
+.box p{margin:0;font-size:.95rem}
+.cols{display:grid;gap:0}
+.actions{display:grid;gap:8px;margin-top:16px}
+.upsell{margin-top:22px;border:1.5px solid var(--a);border-radius:18px;padding:18px;background:var(--soft)}
+.upsell h3{font-size:1.08rem;font-weight:800;margin:0 0 6px}
+.upsell p{margin:0 0 12px;font-size:.92rem;color:var(--mute)}
+.ctarow{display:grid;gap:8px}
+.stickycta{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--card);border-top:1.5px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.10);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:12px;align-items:center;justify-content:space-between;max-width:640px;margin:0 auto;border-radius:18px 18px 0 0}
+.sc-txt{min-width:0}
+.sc-txt b{display:block;font-size:.86rem;font-weight:800;line-height:1.3}
+.sc-txt span{display:block;font-size:.76rem;color:var(--mute)}
+.buy{flex:0 0 auto;background:var(--warm);color:#fff;text-decoration:none;font-weight:800;border-radius:12px;padding:12px 16px;font-size:.92rem;min-height:48px;display:flex;align-items:center}
+footer{border-top:1.5px solid var(--line);margin-top:28px;padding:18px 18px 30px}
+.foot{max-width:640px;margin:0 auto}
+.foot h4{font-size:.84rem;margin:0 0 6px;color:var(--ink)}
+.foot p{font-size:.76rem;color:var(--mute);margin:0 0 8px;line-height:1.55}
+.foot .copy{font-size:.78rem;color:var(--mute);margin-top:12px}
+</style>
+</head>
+<body>
+<header class="top"><div class="brand"><i></i><span>마음한올 · 교실 나침반 16</span></div><button class="tbtn" id="themeBtn" type="button" aria-label="화면 밝기 바꾸기">다크로</button></header>
+<main id="app"></main>
+<footer><div class="foot"><h4>꼭 읽어 주세요</h4><p>본 도구는 마음한올이 학급 소통 및 수업 활동용으로 자체 제작한 4축 학습·협업 성향 활동지이며, 특정 등록상표 심리검사와 무관합니다.</p><p>의학적·심리학적 진단이나 성적 평가 근거가 아니며, 교실 아이스브레이킹·모둠 구성·자기이해 수업 보조용으로만 사용하세요.</p><p>회원가입·서버 전송 없이 사용자 기기(브라우저) 내부에서만 계산되며, 학생 개인정보를 외부에 저장하지 않습니다.</p><p>구매자 1인의 소속 학급·수업 내 출력·활용 허용 / 무단 재배포·재판매 금지 / 디지털 파일 특성상 다운로드 후 환불 불가(플랫폼 정책 준수).</p><p class="copy">마음한올 · 교실 나침반 16 (Class Compass 16) · 회원가입 없음 · 서버 저장 없음</p></div></footer>
+<script>
+(function(){
+var b=document.getElementById('themeBtn'); if(!b) return;
+var mq=window.matchMedia?window.matchMedia('(prefers-color-scheme:dark)'):null;
+function cur(){ return document.documentElement.dataset.theme || ((mq&&mq.matches)?'dark':'light'); }
+function lab(){ b.textContent = cur()==='dark' ? '라이트로' : '다크로'; }
+b.addEventListener('click',function(){
+var n = cur()==='dark' ? 'light' : 'dark';
+document.documentElement.dataset.theme = n;
+try{ localStorage.setItem('cc16_theme', n); }catch(e){}
+lab();
+});
+lab();
+})();
+</script>
+<script>
+(function(){
+var D={"ax":[["A","Q","발표형","몰입형","소통·에너지"],["R","D","실천형","상상형","탐구·사고"],["L","H","원칙형","공감형","판단·협업"],["P","F","설계형","유연형","실행·계획"]],"tie":[["모둠 활동에서 내가 더 자주 하는 쪽은?",["먼저 말을 꺼내는 쪽","먼저 듣고 정리하는 쪽"]],["새 활동을 배울 때 나는?",["예시와 순서부터 본다","전체 그림과 의미부터 본다"]],["의견이 갈릴 때 나는?",["무엇이 맞는지 먼저 따진다","친구 기분을 먼저 살핀다"]],["과제 일정은?",["미리 정하는 편이다","그때그때 정하는 편이다"]]],"t":{"ARLP":{"n":"든든한 계획 반장","o":"앞에서 말하고, 직접 해 보고, 기준을 세워, 계획대로 해내는 학급의 기둥.","s":["모둠을 시작할 때 역할과 순서를 먼저 정해 사람들을 이끈다.","말과 행동이 분명해 친구들이 무엇을 해야 할지 쉽게 안다."],"p":["친구가 말을 끊기지 않게 한 번 더 묻고 넘어가기.","내 기준을 말하기 전에 친구의 이유를 먼저 물어보기."],"r":"모둠 반장·발표 대표"},"ARLF":{"n":"재치있는 즉흥 진행형","o":"상황이 바뀌어도 먼저 웃으며 방향을 잡는 현장의 추진력.","s":["상황이 갑자기 바뀌어도 먼저 웃으며 방향을 잡는다.","직접 해 본 경험을 살려 빠르게 시도하고 진행한다."],"p":["즉흥적인 아이디어에 마감 시간을 붙여 정리하기.","다른 친구가 세운 계획을 한 번 더 확인하기."],"r":"현장 진행자·아이디어 발제자"},"ARHP":{"n":"따뜻한 질서 지킴이","o":"약속을 지키며 친구를 챙기는, 앞에서도 따뜻한 사람.","s":["규칙과 약속을 지키며 친구들도 챙긴다.","앞에서 말하되 친구 마음을 살펴 분위기를 부드럽게 만든다."],"p":["도와주고 싶을 때 먼저 허락을 묻기.","친구의 사정을 알았으면 대신 결정해 주지 않기."],"r":"학급 생활 담당·또래 도우미"},"ARHF":{"n":"분위기 만드는 활력 친구","o":"웃음으로 모둠의 문을 열고 친구의 기분을 먼저 살피는 활력.","s":["활동을 즐기며 주변 친구에게 에너지를 나눈다.","친구의 기분을 잘 살펴 따뜻하게 말을 건다."],"p":["떠들기 전에 할 일의 마무리 시간을 정하기.","친구가 집중할 때는 조용히 곁에 있어 주기."],"r":"분위기 메이커·모둠 발표 도우미"},"ADLP":{"n":"청사진 그리는 발표 리더","o":"큰 그림을 말로 펼치고 원칙과 계획으로 이끄는 기획자.","s":["전체 그림과 원칙을 함께 말로 설명한다.","계획을 세워 큰 목표를 향해 이끈다."],"p":["내 그림에 어울리는 구체적인 예시를 하나 준비하기.","작은 단계에서는 친구의 의견을 반영하기."],"r":"프로젝트 기획자·발표 리더"},"ADLF":{"n":"상상으로 이끄는 분위기 메이커","o":"떠오른 생각을 신나게 꺼내 주변을 새 시도로 끄는 사람.","s":["기발한 아이디어를 자신 있게 꺼낸다.","분위기를 살리며 사람들을 새 시도로 이끈다."],"p":["아이디어에 순서와 시간표를 붙이기.","친구의 현실적인 의견을 끝까지 듣기."],"r":"주제 제안자·아이디어 발표자"},"ADHP":{"n":"이야기로 꿈꾸는 모둠 설계자","o":"친구 마음과 상상을 함께 그려 모둠의 방향을 만드는 이야기꾼.","s":["사람의 마음과 상상을 함께 그려 모둠의 방향을 만든다.","이야기로 친구들의 감정을 부드럽게 잇는다."],"p":["이야기를 말로만 남기지 말고 적어 두기.","원칙이 필요한 순간에는 기준을 먼저 정하기."],"r":"이야기 편집자·모둠 방향 잡이"},"ADHF":{"n":"톡톡 튀는 아이디어 발표형","o":"떠오른 생각을 신나게 말하고 친구의 기분도 함께 살피는 발표꾼.","s":["떠오른 아이디어를 신나게 말하며 분위기를 키운다.","친구의 기분을 살피며 재미있는 발상을 나눈다."],"p":["말한 아이디어 중 하나를 골라 해 보기.","마감 시간을 정하고 끝맺음까지 챙기기."],"r":"아이디어 발표자·이벤트 담당"},"QRLP":{"n":"조용히 쌓아 올리는 계획형","o":"말보다 계획과 실행으로 신뢰를 쌓는 과제 마무리 담당.","s":["꼼꼼하게 계획하고 하나씩 끝내는 힘이 있다.","구체적인 근거와 경험으로 믿을 만하게 해낸다."],"p":["생각을 말로 꺼내 다른 사람이 알 수 있게 하기.","수정이 필요한 순간에는 계획을 유연하게 바꾸기."],"r":"기록 담당·과제 마무리 담당"},"QRLF":{"n":"차분한 현장 해결사","o":"말수는 적어도 필요할 때 손을 움직여 문제를 푸는 해결사.","s":["상황에 맞춰 실제로 해 보며 문제를 해결한다.","감정보다 기준으로 차분하게 판단한다."],"p":["계획을 한 번은 글로 남겨 두기.","주장을 말할 때 친구 감정도 한 번 살피기."],"r":"문제 해결 담당·현장 정리 담당"},"QRHP":{"n":"묵묵히 챙기는 조력자","o":"친구의 사정을 세심하게 살피며 조용히 돕고, 맡은 일을 해내는 사람.","s":["친구의 사정을 세심하게 살피며 조용히 돕는다.","구체적인 방법으로 계획을 실천한다."],"p":["도움이 필요할 때 먼저 나도 도움을 요청하기.","친구 일을 대신 해 주기보다 함께 하기."],"r":"또래 도우미·준비물 담당"},"QRHF":{"n":"말없이 다정한 관찰자","o":"친구의 기분을 조용히 눈치채고 세세한 것까지 챙기는 다정함.","s":["친구의 기분을 조용히 눈치채고 다정하게 다가간다.","실제로 해 본 경험과 꼼꼼함으로 예상치 못한 것을 챙긴다."],"p":["마음에 있는 말을 한 문장이라도 소리 내어 말하기.","일이 밀리지 않게 작은 마감부터 정하기."],"r":"기록·관찰 담당·분위기 조율 도우미"},"QDLP":{"n":"생각을 설계로 바꾸는 분석가","o":"깊이 생각한 아이디어를 기준과 계획으로 정리하는 설계자.","s":["깊이 생각한 아이디어를 기준과 계획으로 정리한다.","전체 그림을 먼저 보고 단계를 설계한다."],"p":["생각이 완벽해지기 전에 중간 공유하기.","구체적인 예시를 들어 친구가 이해하게 하기."],"r":"분석 담당·계획 설계자"},"QDLF":{"n":"호기심 넘치는 탐험가","o":"궁금한 것의 숨은 의미를 파고들고 틀 밖에서 보는 탐구자.","s":["궁금한 것의 숨은 의미를 파고든다.","틀에 박히지 않은 방식으로 문제를 본다."],"p":["떠오른 생각 중 하나는 끝까지 해 보기.","시간 약속과 준비물을 미리 확인하기."],"r":"탐구 담당·질문 담당"},"QDHP":{"n":"마음 깊이 그려내는 이야기꾼","o":"사람과 이야기에 깊이 공감하며 마음속 그림을 계획으로 옮기는 사람.","s":["사람과 이야기에 깊이 공감하며 상상력을 키운다.","마음속 그림을 차분히 계획으로 옮긴다."],"p":["이야기를 글이나 그림으로 남겨 공유하기.","중요한 결정은 기준을 적어 두고 정하기."],"r":"이야기·글 담당·조용한 기획자"},"QDHF":{"n":"조용히 번뜩이는 상상가","o":"혼자 조용히 상상하다 남다른 아이디어를 꺼내는 섬세한 상상가.","s":["혼자 조용히 상상하다 남다른 아이디어를 꺼낸다.","친구의 마음을 편안하게 해 주는 섬세함이 있다."],"p":["떠오른 생각을 바로 적어 두고 하나를 골라 실행하기.","마감 시간을 눈에 보이게 표시하기."],"r":"아이디어 노트 담당·조용한 분위기 메이커"}},"qb":[["모둠 활동을 시작할 때 내가 먼저 의견을 꺼내는 편이다.",0,1],["새 활동을 배울 때 구체적인 예시와 숫자가 있어야 이해가 된다.",1,1],["결정할 때 기분보다 이유와 기준을 먼저 따진다.",2,1],["일정표나 계획을 미리 정해 두어야 마음이 편하다.",3,1],["모둠 활동보다 혼자 조용히 해 보는 과제가 더 편하다.",0,-1],["하나의 현상을 보면 숨은 의미나 다른 가능성이 먼저 떠오른다.",1,-1],["친구가 고민을 말하면 해결책보다 공감이 먼저 나온다.",2,-1],["마감이 닥쳐야 집중이 잘 된다.",3,-1],["발표하거나 여럿 앞에서 말하면 오히려 기운이 난다.",0,1],["직접 해 본 경험이 있어야 진짜 이해했다고 느낀다.",1,1],["의견이 갈리면 관계보다 무엇이 맞는지를 먼저 따진다.",2,1],["할 일 목록을 만들고 하나씩 지워 나간다.",3,1],["친한 친구 몇 명과 깊게 이야기하는 것이 넓게 어울리는 것보다 편하다.",0,-1],["세부 안내보다 전체 그림이나 큰 흐름을 먼저 알고 싶다.",1,-1],["선택할 때 관련된 친구들의 기분을 먼저 살핀다.",2,-1],["계획이 갑자기 바뀌어도 별로 불편하지 않다.",3,-1],["새 모둠이나 낯선 활동이 배정되어도 금방 친구들에게 먼저 다가간다.",0,1],["설명서나 순서 안내를 처음부터 끝까지 읽고 따라 한다.",1,1],["감정 섞인 호소보다 근거와 자료에 설득된다.",2,1],["과제는 마감 전에 미리 끝내 두는 편이다.",3,1],["사람들 앞에서 주목받으면 기운이 빠진다.",0,-1],["남들이 지나치는 것들 사이의 연결 고리를 잘 찾는다.",1,-1],["규칙보다 그 친구의 사정을 먼저 고려해야 한다고 느낀다.",2,-1],["정리는 필요할 때 몰아서 하는 편이다.",3,-1]],"qd":[["모둠 활동을 시작할 때 내가 먼저 의견을 꺼내는 편이다.",0,1],["새 활동을 배울 때 구체적인 예시와 숫자가 있어야 이해가 된다.",1,1],["결정할 때 기분보다 이유와 기준을 먼저 따진다.",2,1],["일정표나 계획을 미리 정해 두어야 마음이 편하다.",3,1],["모둠 활동보다 혼자 조용히 해 보는 과제가 더 편하다.",0,-1],["하나의 현상을 보면 숨은 의미나 다른 가능성이 먼저 떠오른다.",1,-1],["친구가 고민을 말하면 해결책보다 공감이 먼저 나온다.",2,-1],["마감이 닥쳐야 집중이 잘 된다.",3,-1],["발표하거나 여럿 앞에서 말하면 오히려 기운이 난다.",0,1],["직접 해 본 경험이 있어야 진짜 이해했다고 느낀다.",1,1],["의견이 갈리면 관계보다 무엇이 맞는지를 먼저 따진다.",2,1],["할 일 목록을 만들고 하나씩 지워 나간다.",3,1],["친한 친구 몇 명과 깊게 이야기하는 것이 넓게 어울리는 것보다 편하다.",0,-1],["세부 안내보다 전체 그림이나 큰 흐름을 먼저 알고 싶다.",1,-1],["선택할 때 관련된 친구들의 기분을 먼저 살핀다.",2,-1],["계획이 갑자기 바뀌어도 별로 불편하지 않다.",3,-1],["새 모둠이나 낯선 활동이 배정되어도 금방 친구들에게 먼저 다가간다.",0,1],["설명서나 순서 안내를 처음부터 끝까지 읽고 따라 한다.",1,1],["감정 섞인 호소보다 근거와 자료에 설득된다.",2,1],["과제는 마감 전에 미리 끝내 두는 편이다.",3,1],["사람들 앞에서 주목받으면 기운이 빠진다.",0,-1],["남들이 지나치는 것들 사이의 연결 고리를 잘 찾는다.",1,-1],["규칙보다 그 친구의 사정을 먼저 고려해야 한다고 느낀다.",2,-1],["정리는 필요할 때 몰아서 하는 편이다.",3,-1],["생각이 떠오르면 다 정리되기 전에 말부터 꺼내는 편이다.",0,1],["검증된 방법이나 안내서가 있으면 그대로 따라 하는 편이다.",1,1],["틀린 점은 친구가 불편해해도 짚어 주는 편이다.",2,1],["공부나 과제는 순서를 먼저 짜고 시작한다.",3,1],["발표할 내용은 말하기 전에 머릿속으로 충분히 정리해야 안심이 된다.",0,-1],["'만약에'로 시작하는 상상이나 아이디어를 자주 떠올린다.",1,-1],["친구가 서운해할 것 같으면 내 결정을 바꾸기도 한다.",2,-1],["현장학습이나 여행은 큰 방향만 정하고 그때그때 고르는 게 좋다.",3,-1],["조별 활동에서 분위기를 띄우거나 진행을 맡는 일이 많다.",0,1],["물건이 놓인 위치나 지난 일의 세부 내용을 잘 기억한다.",1,1],["평가는 사정보다 결과와 기준에 따라야 공정하다고 생각한다.",2,1],["결정을 미뤄 두면 답답하다.",3,1],["의견을 물을 때는 얼굴을 보고 묻기보다 메시지나 쪽지로 쓰는 게 편하다.",0,-1],["비유나 은유를 써서 설명하는 것을 즐긴다.",1,-1],["영화나 이야기에 쉽게 감정이입한다.",2,-1],["여러 일을 벌여 놓고 번갈아 하는 편이다.",3,-1],["쉬는 시간에 친구들과 어울려 노는 것이 쉬는 데 도움이 된다.",0,1],["막연한 목표보다 오늘 바로 할 수 있는 작은 일이 좋다.",1,1],["거절할 때 이유가 분명하면 미안해하지 않는 편이다.",2,1],["내 물건 정리, 준비물, 생활 시간표를 규칙적으로 지키는 편이다.",3,1],["힘든 일이 생기면 말로 꺼내기보다 혼자 생각하며 정리한다.",0,-1],["지금 눈앞의 일보다 앞으로 어떻게 될지에 관심이 간다.",1,-1],["칭찬이나 인정의 말을 들으면 크게 힘을 얻는다.",2,-1],["더 나은 선택지가 있을까 봐 결정을 끝까지 열어 둔다.",3,-1]],"site":"https://doggonug-cpu.github.io/class-compass-16/"};
+var AX=D.ax, TIE=D.tie, T=D.t, QB=D.qb, QD=D.qd;
+var CFG={latpeed:"", kmong:""};   /* 상품 등록 후 결제 URL로 교체. 비어 있으면 kit.html 안내로 연결 */
+var app=document.getElementById('app');
+var KEY='cc16_v1';
+var s={mode:null,a:[],t:{},i:-1,name:''};
+try{var v=JSON.parse(localStorage.getItem(KEY));if(v&&(v.mode==='b'||v.mode==='d')&&Array.isArray(v.a))s=v;}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(s));}catch(e){}}
+function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function track(n,p){try{if(window.gtag)window.gtag('event',n,p||{});}catch(e){}}
+function buyUrl(which,placement){
+var base = which==='kmong' ? CFG.kmong : CFG.latpeed;
+var u='utm_source=class-compass&utm_medium=webapp&utm_campaign=launch&utm_content='+placement;
+if(base && base.indexOf('http')===0) return base+(base.indexOf('?')>=0?'&':'?')+u;
+return './kit.html?to='+which+'&'+u;
+}
+function renderHome(){
+var hasResume = s.mode && s.i>=0 && s.i< ((s.mode==='b')?QB.length:QD.length);
+app.innerHTML =
+'<section class="hero">'+
+'<span class="chip">초등·중등 학급용 4축 학습·협업 성향 진단</span>'+
+'<h1 class="big">3월 첫 주, 40분 수업을<br>준비 5분으로 줄이는<br>학급 성향 진단</h1>'+
+'<p class="lead">로그인·설치 없이 브라우저에서 바로. 24문항 5분 컷 또는 48문항 심화. 결과는 카드 이미지로 저장합니다.</p>'+
+'<label class="namelabel">이름 또는 별명 (선택 · 이 기기에만 저장)'+
+'<input id="nm" maxlength="12" value="'+esc(s.name||'')+'" placeholder="예: 01번 또는 별명" autocomplete="off">'+
+'</label>'+
+'<div class="modegrid">'+
+'<button type="button" class="modebtn main" data-mode="b"><b>24문항 · 5분 컷</b><span>수업 도입용. 4축 6문항씩 균형 배치</span></button>'+
+'<button type="button" class="modebtn" data-mode="d"><b>48문항 · 심화</b><span>축별 12문항. 결과를 더 정밀하게</span></button>'+
+'</div>'+
+(hasResume?'<button type="button" class="ghost" id="resume" style="width:100%;margin-top:10px">하던 검사 이어서 하기 ('+(s.i+1)+' / '+((s.mode==='b')?QB.length:QD.length)+')</button>':'')+
+'<p class="note">이 테스트는 특정 등록상표 검사와 무관한 자체 제작 학습·협업 성향 활동지이며, 의학·심리 진단이 아닙니다.</p>'+
+'<div class="links">'+
+'<a class="linkcard" href="./demo-teacher.html">교사용 학급 집계·모둠 편성 <b>체험판</b> 미리 보기 →</a>'+
+'<a class="linkcard" href="./kit.html">교사용 키트 구성·가격 보기 <b>7,900원~</b> →</a>'+
+'</div>'+
+'</section>';
+app.querySelectorAll('.modebtn').forEach(function(b){
+b.onclick=function(){
+var nm=(document.getElementById('nm').value||'').trim().slice(0,12);
+s={mode:b.dataset.mode,a:[],t:{},i:0,name:nm};
+save(); track('cc_diagnose_start',{mode:s.mode}); render(); scrollTo(0,0);
+};
+});
+var rs=document.getElementById('resume');
+if(rs) rs.onclick=function(){ render(); scrollTo(0,0); };
+}
+function score(Q){
+var sum=[0,0,0,0],max=[0,0,0,0];
+Q.forEach(function(q,i){ sum[q[1]]+=(s.a[i]||0)*q[2]; max[q[1]]+=2; });
+var res=[0,1,2,3].map(function(d){
+var first = sum[d]!==0 ? sum[d]>0 : s.t[d]===0;
+var raw=50+Math.abs(sum[d])/max[d]*50;
+return {first:first,p:Math.round(raw),raw:raw,letter:first?AX[d][0]:AX[d][1],name:first?AX[d][2]:AX[d][3],label:AX[d][4]};
+});
+return {sum:sum,max:max,res:res,code:res.map(function(r){return r.letter;}).join('')};
+}
+function renderQuiz(Q){
+var i=s.i,q=Q[i],pct=Math.round(i/Q.length*100);
+app.innerHTML=
+'<section class="quiz">'+
+'<div class="qtop"><span>'+ (i+1) +' / '+ Q.length +'</span><span class="modechip">'+ (s.mode==='b'?'24문항 · 5분 컷':'48문항 · 심화') +'</span></div>'+
+'<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+Q.length+'" aria-valuenow="'+i+'"><i style="width:'+pct+'%"></i></div>'+
+'<p class="q" aria-live="polite">'+esc(q[0])+'</p>'+
+'<div class="opts">'+['매우 그렇다','그렇다','중간이다','아니다','전혀 아니다'].map(function(t,k){
+return '<button type="button" class="opt'+(s.a[i]===(2-k)?' sel':'')+'" data-v="'+(2-k)+'">'+t+'</button>'; }).join('')+'</div>'+
+'<div class="qnav">'+(i>0?'<button type="button" class="ghost" id="prev">← 이전 문항</button>':'<span></span>')+
+'<button type="button" class="ghost" id="quit">처음으로</button></div>'+
+'</section>';
+app.querySelectorAll('.opt').forEach(function(b){
+b.onclick=function(){
+s.a[i]=Number(b.dataset.v); s.i=i+1; save();
+if(s.i>=Q.length) track('cc_diagnose_complete',{mode:s.mode});
+render(); scrollTo(0,0);
+};
+});
+var pv=document.getElementById('prev');
+if(pv) pv.onclick=function(){ s.i=i-1; save(); render(); scrollTo(0,0); };
+document.getElementById('quit').onclick=function(){
+if(confirm('지금까지 답한 내용을 지우고 처음으로 갈까요?')){ s={mode:null,a:[],t:{},i:-1,name:''}; save(); render(); }
+};
+}
+function renderTie(d){
+app.innerHTML=
+'<section class="quiz">'+
+'<div class="qtop"><span>동점 보정 질문</span><span class="modechip">'+esc(AX[d][4])+'</span></div>'+
+'<div class="bar"><i style="width:100%"></i></div>'+
+'<p class="q">'+esc(TIE[d][0])+'</p>'+
+'<div class="opts two">'+TIE[d][1].map(function(t,k){ return '<button type="button" class="opt" data-k="'+k+'">'+esc(t)+'</button>'; }).join('')+'</div>'+
+'</section>';
+app.querySelectorAll('.opt').forEach(function(b){ b.onclick=function(){ s.t[d]=Number(b.dataset.k); save(); render(); }; });
+}
+/* ---- 결과 카드(Canvas PNG) ---- */
+function rr(x,px,py,w,h,r){ x.beginPath(); x.moveTo(px+r,py); x.lineTo(px+w-r,py); x.quadraticCurveTo(px+w,py,px+w,py+r); x.lineTo(px+w,py+h-r); x.quadraticCurveTo(px+w,py+h,px+w-r,py+h); x.lineTo(px+r,py+h); x.quadraticCurveTo(px,py+h,px,py+h-r); x.lineTo(px,py+r); x.quadraticCurveTo(px,py,px+r,py); x.closePath(); }
+function wrapText(x,text,px,py,maxW,lh){
+var words=String(text).split(' '),line='',yy=py;
+for(var i=0;i<words.length;i++){
+var test=line?line+' '+words[i]:words[i];
+if(x.measureText(test).width>maxW && line){ x.fillText(line,px,yy); yy+=lh; line=words[i]; }
+else line=test;
+}
+if(line){ x.fillText(line,px,yy); yy+=lh; }
+return yy;
+}
+function fitFont(x,text,maxW,start,weight){
+var sz=start; x.font=weight+' '+sz+'px '+FONT;
+while(x.measureText(text).width>maxW && sz>30){ sz-=2; x.font=weight+' '+sz+'px '+FONT; }
+return sz;
+}
+var FONT='"Pretendard","Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif';
+function drawCard(cv,sc,t){
+var W=1080,H=1350; cv.width=W; cv.height=H;
+var x=cv.getContext('2d');
+var g=x.createLinearGradient(0,0,W,H); g.addColorStop(0,'#0f6e78'); g.addColorStop(1,'#083d45');
+x.fillStyle=g; x.fillRect(0,0,W,H);
+x.globalAlpha=.08; x.fillStyle='#ffffff'; x.beginPath(); x.arc(930,110,280,0,Math.PI*2); x.fill(); x.beginPath(); x.arc(110,1260,320,0,Math.PI*2); x.fill(); x.globalAlpha=1;
+x.fillStyle='rgba(255,255,255,.75)'; x.font='600 30px '+FONT; x.fillText('마음한올 · 교실 나침반 16', 72, 96);
+x.fillStyle='#ffffff'; x.font='800 120px '+FONT; x.fillText(sc.code, 68, 246);
+fitFont(x,t.n,936,78,'800'); x.fillStyle='#ffffff'; x.fillText(t.n, 72, 352);
+x.fillStyle='rgba(255,255,255,.92)'; x.font='500 33px '+FONT; wrapText(x,t.o,72,414,936,44);
+var y=556;
+sc.res.forEach(function(r,d){
+var a=AX[d]; var lp=r.first?r.p:100-r.p;
+x.fillStyle='rgba(255,255,255,.8)'; x.font='700 28px '+FONT; x.fillText(a[4],72,y);
+x.textAlign='right'; x.fillStyle='#ffffff'; x.fillText((r.first?a[2]:a[3])+' '+r.letter+' '+r.p+'%',1008,y); x.textAlign='left';
+x.fillStyle='rgba(255,255,255,.22)'; rr(x,72,y+16,936,18,9); x.fill();
+x.fillStyle='#ffd18c'; rr(x,72,y+16,Math.max(18,936*lp/100),18,9); x.fill();
+y+=72;
+});
+x.fillStyle='rgba(255,255,255,.12)'; rr(x,56,842,968,346,28); x.fill();
+x.fillStyle='#ffffff'; x.font='800 32px '+FONT; x.fillText('강점', 92, 900);
+x.font='500 31px '+FONT; x.fillStyle='rgba(255,255,255,.96)';
+var yy=952;
+t.s.forEach(function(st){ yy=wrapText(x,'· '+st,92,yy,900,44)+10; });
+x.fillStyle='rgba(255,255,255,.75)'; x.font='600 28px '+FONT; x.fillText('로그인 0초 · 5분 학급 성향 진단', 72, 1286);
+x.font='500 25px '+FONT; x.fillText(D.site.replace(/^https?:\/\//,''), 72, 1324);
+}
+function renderResult(Q,sc){
+var t=T[sc.code]||{n:sc.code,o:'',s:[],p:[],r:''};
+var close=sc.res.filter(function(r){return r.raw<60;}).map(function(r){return r.label;});
+var note=close.length ? close.join(', ')+' 지표는 60% 미만이라 경계에 있습니다. 상황에 따라 반대로 나올 수 있어요.' : '네 지표 모두 60% 이상으로 한쪽 성향이 뚜렷합니다.';
+var axes=sc.res.map(function(r,d){
+var a=AX[d]; var lp=r.first?r.p:100-r.p, rp=100-lp;
+return '<div class="axis"><div class="axhead"><span class="axlabel">'+esc(a[4])+'</span><span>'+esc(a[2])+' '+a[0]+' · '+esc(a[3])+' '+a[1]+'</span></div>'+
+'<div class="axrow"><span class="'+(r.first?'on':'')+'">'+esc(a[2])+' '+a[0]+' <b>'+lp+'%</b></span><span class="'+(r.first?'':'on')+'">'+esc(a[3])+' '+a[1]+' <b>'+rp+'%</b></span></div>'+
+'<div class="bar"><i style="width:'+lp+'%"></i></div></div>';
+}).join('');
+var lat=buyUrl('latpeed','result_up'), km=buyUrl('kmong','result_up');
+app.innerHTML=
+'<section class="result">'+
+'<p class="eyebrow">당신의 유형 · '+(s.mode==='b'?'24문항':'48문항')+'</p>'+
+'<div class="hero-card"><div class="code">'+sc.code+'</div><h2>'+esc(t.n)+'</h2><p>'+esc(t.o)+'</p></div>'+
+'<div class="axes">'+axes+'</div>'+
+'<p class="note">'+esc(note)+'</p>'+
+'<div class="box"><h3>강점</h3><ul>'+t.s.map(function(v){return '<li>'+esc(v)+'</li>';}).join('')+'</ul></div>'+
+'<div class="box"><h3>협업 팁</h3><ul>'+t.p.map(function(v){return '<li>'+esc(v)+'</li>';}).join('')+'</ul></div>'+
+'<div class="box"><h3>추천 역할</h3><p>'+esc(t.r)+'</p></div>'+
+'<div class="box"><h3>결과 카드</h3><canvas id="cardPreview" width="1080" height="1350" style="width:100%;height:auto;border-radius:12px;display:block" aria-label="결과 카드 미리보기"></canvas>'+
+'<div class="actions"><button type="button" class="btn main" id="cardBtn">결과 카드 이미지 저장 (PNG)</button>'+
+'<button type="button" class="btn ghostbtn" id="openCardBtn">카드 크게 보기 (길게 눌러 저장)</button>'+
+'<button type="button" class="btn ghostbtn" id="copyBtn">결과 복사</button>'+
+'<button type="button" class="btn ghostbtn" id="restartBtn">다시 검사하기</button></div></div>'+
+'<section class="upsell"><h3>선생님, 결과를 학급 전체로 모아 보시겠어요?</h3>'+
+'<p>학생 결과 코드를 붙여넣으면 4축 분포, 16유형 분포, 균형·유사 모둠 자동 편성, 엑셀 CSV 저장까지. 로그인·설치 없이 내 컴퓨터에서만 돌아갑니다.</p>'+
+'<div class="ctarow"><a class="btn main" id="ctaLatpeed" href="'+lat+'">7,900원 · 교사용 키트 받기</a>'+
+'<a class="btn ghostbtn" id="ctaKmong" href="'+km+'">크몽에서 보기</a></div>'+
+'<p class="note small">런칭 14일 7,900원(정가 9,900원) · 풀 키트 19,900원 · 결제 즉시 다운로드 · <a href="./demo-teacher.html">학급 집계 체험판 먼저 보기</a></p>'+
+'</section>'+
+'</section>'+
+'<div class="stickycta"><div class="sc-txt"><b>이 테스트로 3월 첫 주 40분 수업 끝내기</b><span>모둠 자동 편성기 + 활동지·상담 가이드</span></div>'+
+'<a class="buy" id="ctaSticky" href="'+lat+'">키트 받기</a></div>';
+drawCard(document.getElementById('cardPreview'),sc,t);
+function showCard(cv){
+var m=document.getElementById('cardModal');
+if(!m){ m=document.createElement('div'); m.id='cardModal';
+m.style.cssText='position:fixed;inset:0;z-index:99;background:rgba(4,20,24,.72);display:flex;align-items:center;justify-content:center;padding:16px';
+m.innerHTML='<div style="background:var(--card);color:var(--ink);border-radius:16px;padding:12px;width:100%;max-width:400px;text-align:center"><p style="margin:0 0 8px;font-weight:700;font-size:.92rem">이미지를 길게 눌러 저장하세요</p><img id="cardModalImg" alt="교실 나침반 16 결과 카드" style="width:100%;border-radius:10px;display:block"><button type="button" class="btn ghostbtn" style="margin-top:8px">닫기</button></div>';
+document.body.appendChild(m); m.querySelector('button').onclick=function(){m.remove();};
+}
+m.querySelector('#cardModalImg').src=cv.toDataURL('image/png');
+}
+document.getElementById('cardBtn').onclick=function(){
+var cv=document.getElementById('cardPreview');
+if(/KAKAOTALK|NAVER|Instagram|FBAN|FBAV|Line\//i.test(navigator.userAgent)){ showCard(cv); return; }
+if(cv.toBlob){ cv.toBlob(function(b){ try{ var u=URL.createObjectURL(b); var a=document.createElement('a'); a.href=u; a.download='교실나침반16_'+sc.code+'.png'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){URL.revokeObjectURL(u);},1500); track('cc_card_download',{result:sc.code}); }catch(e){ showCard(cv); } },'image/png'); } else showCard(cv);
+};
+document.getElementById('openCardBtn').onclick=function(){ showCard(document.getElementById('cardPreview')); };
+document.getElementById('copyBtn').onclick=function(){
+var btn=this;
+var text='교실 나침반 16 결과: '+sc.code+' '+t.n+' ('+sc.res.map(function(r){return r.letter+' '+r.p+'%';}).join(', ')+')\n강점: '+t.s.join(' / ')+'\n협업 팁: '+t.p.join(' / ')+'\n추천 역할: '+t.r;
+var done=function(){ btn.textContent='복사했습니다'; setTimeout(function(){btn.textContent='결과 복사';},1600); };
+if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done,function(){ fallbackCopy(text,done); }); } else fallbackCopy(text,done);
+};
+function fallbackCopy(text,done){ var ta=document.createElement('textarea'); ta.value=text; document.body.appendChild(ta); ta.select(); try{document.execCommand('copy'); done();}catch(e){} ta.remove(); }
+document.getElementById('restartBtn').onclick=function(){ s={mode:null,a:[],t:{},i:-1,name:s.name}; save(); render(); scrollTo(0,0); };
+['ctaLatpeed','ctaKmong','ctaSticky'].forEach(function(id){
+var el=document.getElementById(id); if(!el) return;
+el.addEventListener('click',function(){ track('cc_cta_click',{placement:id,target:(id==='ctaKmong'?'kmong':'latpeed')}); });
+});
+}
+function render(){
+if(!s.mode || s.i<0){ renderHome(); return; }
+var Q=(s.mode==='b')?QB:QD;
+if(s.i<Q.length){ renderQuiz(Q); return; }
+var sc=score(Q);
+for(var d=0;d<4;d++){ if(sc.sum[d]===0 && s.t[d]===undefined){ renderTie(d); return; } }
+renderResult(Q,sc);
+}
+render();
+})();
+</script>
+</body>
+</html>
