@@ -1,0 +1,1671 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>学習塾・個別指導向け 16タイプ学習スタイル診断｜保護者面談用 学習処方箋 | Hanol</title>
+<meta name="description" content="お子さまと12問チェックすると16タイプのどれかに整理されます。無料結果はタイプ名・ひとこと要約・強み1行まで。保護者面談でそのまま渡せるA4 1枚の学習処方箋、保護者の反論への切り返しスクリプト3本、LINE共有用の要約カードPNGはPro認証キーで表示。ログイン不要・ブラウザ内だけで処理。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0f6e78">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hanol">
+<meta property="og:title" content="学習塾・個別指導向け 16タイプ学習スタイル診断">
+<meta property="og:description" content="12問でお子さまの学習スタイル16タイプを整理し、面談用A4処方箋・反論スクリプト・LINE要約カードを出す無料診断ツール。">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6e78'/%3E%3Ctext x='32' y='44' font-size='30' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='700'%3ERx%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f2efe7;color:#1b2a2f;font-family:'Hiragino Sans','Hiragino Kaku Gothic ProN','Yu Gothic Medium','Yu Gothic','Meiryo','Noto Sans JP',system-ui,sans-serif;line-height:1.55;letter-spacing:-.01em;overflow-wrap:anywhere}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+img,canvas,input{max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1000px;margin:0 auto;padding:14px 16px 6px;font-size:14px}
+.top a{text-decoration:none;color:#5c6b70}
+.top a:hover{color:#1b2a2f}
+.top-brand{color:#0f6e78;font-weight:700}
+.inapp{display:none;background:#fff4d6;border:1px solid #e6c26a;color:#5a4310;border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.5;margin:10px 0 0}
+.inapp.on{display:block}
+.hero{padding:18px 0 6px}
+.hero-badge{display:inline-block;background:#e3f0ee;color:#0f6e78;border:1px solid #b9dcd8;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.24;margin:14px 0 10px;letter-spacing:-.025em}
+.sub{color:#4d5c62;font-size:15px;margin:0 0 14px;max-width:840px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.note{color:#5c6b70;font-size:13px;margin:12px 0 0}
+.note strong{color:#1b2a2f}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.jump a{text-decoration:none;border:1px solid #d8d2c4;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:#4d5c62}
+.jump a:hover{border-color:#0f6e78;color:#0f6e78}
+.card{background:#fff;border:1px solid #ddd7c8;border-radius:16px;padding:18px;margin-top:16px}
+.card h2{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.card h3{font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
+.card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.lead{font-size:13.5px;color:#4d5c62;margin:0 0 12px}
+.hint{font-size:12.5px;color:#6d7a7f;margin:8px 0 0}
+.chip{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid #ddd7c8;background:#f2efe7;color:#4d5c62;white-space:nowrap}
+.chip.pro{background:#e3f0ee;color:#0f6e78;border-color:#b9dcd8}
+.chip.lock{background:#fbeceb;color:#9c2b23;border-color:#f0cfcc}
+.is-pro .chip.lock{background:#e3f0ee;color:#0f6e78;border-color:#b9dcd8}
+.btn{border:1px solid #d8d2c4;background:#fff;border-radius:12px;padding:10px 15px;font-size:14.5px;font-weight:600;color:#1b2a2f;text-decoration:none;display:inline-block}
+.btn:hover{border-color:#0f6e78}
+.btn.primary{background:#0f6e78;border-color:#0f6e78;color:#fff}
+.btn.primary:hover{background:#0a545c}
+.btn.small{padding:7px 11px;font-size:13px;border-radius:10px}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.msg{font-size:13px;margin:8px 0 0;min-height:18px}
+.msg.err{color:#a3291e}
+.msg.ok{color:#0f6e78}
+.msg.warn{color:#8a5a00}
+/* quiz */
+.quiz{padding-top:16px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;font-size:13.5px;color:#4d5c62;font-weight:600}
+.bar{height:8px;background:#e4dfd2;border-radius:5px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;background:#0f6e78;border-radius:5px;transition:width .2s ease}
+.q{font-size:clamp(20px,4.8vw,28px);font-weight:800;line-height:1.42;min-height:2.9em;margin:0 0 16px;letter-spacing:-.02em}
+.opts{display:grid;gap:8px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid #d8d2c4;background:#fff;color:#1b2a2f;border-radius:12px;padding:13px 16px;min-height:52px;font-size:15.5px;font-weight:600}
+.opt:hover{border-color:#0f6e78}
+.opt.sel{border-color:#0f6e78;background:#e3f0ee}
+.opts.two .opt{text-align:center}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+.ghost{border:none;background:transparent;color:#5c6b70;font-size:13.5px;padding:10px 4px;min-height:44px;font-weight:600}
+/* result */
+.eyebrow{font-size:12.5px;color:#6d7a7f;font-weight:700;letter-spacing:.02em;margin:0 0 8px}
+.result-hero{background:linear-gradient(145deg,#0f6e78,#0a4c55);color:#fff;border-radius:18px;padding:24px 22px 22px;box-shadow:0 10px 30px rgba(12,60,60,.14)}
+.result-hero .code{font-size:2.1rem;font-weight:800;letter-spacing:.12em;opacity:.9;line-height:1}
+.result-hero h2{font-size:clamp(24px,5vw,34px);font-weight:800;margin:6px 0 8px;letter-spacing:-.02em;line-height:1.25}
+.result-hero .sumline{margin:0;font-size:15.5px;opacity:.95}
+.result-hero .strength{margin:14px 0 0;background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;font-size:15px}
+.result-hero .strength .k{display:inline-block;font-size:11.5px;font-weight:800;background:#ffd18c;color:#3a2a05;border-radius:6px;padding:2px 7px;margin-right:8px}
+.result-hero .free-note{margin:12px 0 0;font-size:12.5px;opacity:.85}
+/* locked */
+.locked-wrap{position:relative;border:1px dashed #d8d2c4;border-radius:12px;overflow:hidden;background:#fbfaf6}
+.locked-blur{padding:14px 16px;filter:blur(4px);pointer-events:none;user-select:none;-webkit-user-select:none}
+.skel{height:12px;border-radius:6px;background:#dcd6c8;margin:8px 0}
+.w90{width:90%}.w75{width:75%}.w60{width:60%}.w100{width:100%}
+.ph{font-size:13px;color:#5c6b70;margin:10px 0 0}
+.lock-ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:16px;background:linear-gradient(180deg,rgba(242,239,231,.25) 0%,rgba(242,239,231,.9) 65%,#fbfaf6 100%)}
+.lock-ico{font-size:24px}
+.lock-ov p{margin:0;font-size:13px;color:#33424a}
+.locked-card .rx-body{margin-top:10px}
+/* A4 sheet */
+.rx-sheet{background:#fff;border:1px solid #d8d2c4;border-radius:10px;padding:22px 24px;max-width:780px;margin:0 auto}
+.rx-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px;border-bottom:2px solid #0f6e78;padding-bottom:8px}
+.rx-brandline{font-size:11.5px;color:#0f6e78;font-weight:700;letter-spacing:.02em}
+.rx-title{font-size:22px;margin:2px 0 0;letter-spacing:-.02em}
+.rx-codebox{text-align:right}
+.rx-codebox .rx-code{display:inline-block;font-size:20px;font-weight:800;letter-spacing:.1em;color:#fff;background:#0f6e78;border-radius:8px;padding:2px 10px}
+.rx-codebox .rx-tname{display:block;font-size:13px;font-weight:700;margin-top:4px}
+.rx-meta{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 0;font-size:12.5px;color:#4d5c62}
+.rx-meta label{display:flex;align-items:center;gap:6px;font-weight:600}
+.rx-in{border:none;border-bottom:1px solid #8a9599;background:transparent;font:inherit;font-size:13px;padding:2px 4px;min-width:120px;color:#1b2a2f}
+.rx-type{margin:10px 0 0}
+.rx-type p{margin:2px 0 0;font-size:13px}
+.rx-type .rx-strength{font-weight:700}
+.rx-axes{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;margin:10px 0 0}
+.rx-axis .rx-axis-head{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#4d5c62;font-weight:600}
+.rx-axis .rx-axis-bar{height:7px;background:#e4dfd2;border-radius:4px;overflow:hidden;margin-top:3px}
+.rx-axis .rx-axis-bar i{display:block;height:100%;background:#0f6e78;border-radius:4px}
+.rx-sec{margin:12px 0 0;padding-top:8px;border-top:1px solid #e4dfd2}
+.rx-sec h3{font-size:13.5px;margin:0 0 4px;color:#0f6e78}
+.rx-sec p{margin:0;font-size:13px;line-height:1.55}
+.rx-sec ol{margin:0;padding-left:20px;font-size:13px;line-height:1.6}
+.rx-sec ol li{margin:2px 0}
+.rx-slot{display:flex;flex-wrap:wrap;gap:10px}
+.rx-slot label{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:#4d5c62}
+.rx-slot .rx-in{min-width:170px}
+.rx-foot{margin:12px 0 0;padding-top:8px;border-top:1px solid #e4dfd2;font-size:11px;color:#6d7a7f}
+/* objection */
+.obj-list{display:grid;gap:10px;margin-top:10px}
+.obj-row{border:1px solid #ddd7c8;border-radius:12px;padding:12px 14px;background:#fbfaf6}
+.obj-q,.obj-a{font-size:13.5px;line-height:1.55}
+.obj-q{color:#33424a}
+.obj-a{margin-top:6px;padding-top:6px;border-top:1px dashed #ddd7c8;color:#1b2a2f;font-weight:600}
+.who{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;margin-right:7px;vertical-align:1px}
+.obj-q .who{background:#e4dfd2;color:#4d5c62}
+.obj-a .who{background:#e3f0ee;color:#0f6e78}
+/* png */
+.png-box{margin-top:10px;border:1px solid #ddd7c8;border-radius:12px;overflow:hidden;background:#f2efe7}
+#cardCv{display:block;width:100%;height:auto}
+/* notice / unlock */
+.notice{background:#fbfaf6;border:1px solid #ddd7c8;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:13.5px;color:#33424a}
+.notice h3{margin:0 0 6px;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.state-chip{font-size:12px;font-weight:700;color:#9c2b23;background:#fbeceb;border:1px solid #f0cfcc;border-radius:999px;padding:2px 9px}
+.notice.unlocked .state-chip{color:#0f6e78;background:#e3f0ee;border-color:#b9dcd8}
+.notice p{margin:6px 0 0}
+.unlockbar{border:1px solid #ddd7c8;border-radius:14px;padding:14px 16px;background:#fff;margin-top:14px}
+.unlockbar h3{font-size:16px;margin:0 0 4px}
+.unlockbar .inrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.unlockbar input{flex:1 1 200px;border:1px solid #d8d2c4;border-radius:10px;padding:10px 12px;font:inherit;font-size:14.5px;letter-spacing:.04em;text-transform:uppercase;background:#fff;color:#1b2a2f}
+.unlockbar input:focus{outline:2px solid #9fd0d4;outline-offset:1px;border-color:#0f6e78}
+.offer{margin-top:10px;border:1px solid #cfe0de;background:#eef7f6;border-radius:12px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between}
+.offer p{margin:0;font-size:13px;color:#1f4b50;flex:1 1 240px}
+.offer a.btn{text-decoration:none;display:inline-block}
+.rx-note{margin:6px 0 0;font-size:12px;color:#0f6e78;font-weight:600}
+.pro-badge{display:none;border:1px solid #b9dcd8;background:#e3f0ee;color:#0f6e78;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;margin-top:10px}
+.pro-badge.on{display:block}
+.foot{margin-top:24px;font-size:12.5px;color:#6d7a7f;line-height:1.6}
+.foot p{margin:4px 0 0}
+@media(max-width:600px){
+  .card{padding:14px}
+  .rx-sheet{padding:16px 14px}
+  .rx-axes{grid-template-columns:1fr}
+  .btn{padding:9px 12px;font-size:14px}
+  .rx-in{min-width:110px}
+  .rx-slot .rx-in{min-width:130px}
+}
+@media print{
+  @page{size:A4;margin:10mm}
+  html,body{background:#fff!important}
+  .wrap{max-width:none!important;padding:0!important;margin:0!important}
+  body > header.top, .wrap > *:not(#resultSection){display:none!important}
+  #resultSection > *:not(#rxCard){display:none!important}
+  #rxCard{border:none!important;border-radius:0!important;padding:0!important;margin:0!important;background:#fff!important}
+  #rxCard > *:not(#rxBody){display:none!important}
+  #rxBody > .btnrow{display:none!important}
+  #rxSheet{max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:none!important;border-radius:0!important}
+  #rxSheet .rx-in{border-bottom:1px solid #333}
+  #rxSheet .rx-sec,#rxSheet .rx-head{border-color:#333}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="./">← Hanol</a>
+  <span class="top-brand">Hanol · 保護者面談3分 学習処方箋</span>
+</header>
+<div class="wrap">
+  <div class="inapp" id="inAppWarn" role="note"><strong>LINE・メールアプリのアプリ内ブラウザで開くと、PNGの保存や印刷ができない場合があります。</strong>右上の ⋯ メニューから「別のブラウザで開く（Chrome・Safari）」を選んでください。</div>
+
+  <section class="hero" id="hero">
+    <span class="hero-badge">面談3分 · 12問 · ログイン不要 · ブラウザ内だけで処理</span>
+    <h1>保護者面談3分、<br>お子さまの学習スタイル「学習処方箋」</h1>
+    <p class="sub">お子さまと一緒に12問に答えると、16タイプのどれかに整理されます。無料の結果はタイプ名・ひとこと要約・強み1行まで。面談の席でそのまま渡せる<strong>A4 1枚の学習処方箋</strong>、<strong>保護者の反論への切り返しスクリプト3本</strong>、<strong>LINE共有用の要約カードPNG</strong>はPro認証キーの入力で表示されます。</p>
+    <div class="hero-actions">
+      <button type="button" class="btn primary" id="btnStart">16タイプ診断をはじめる（30秒）</button>
+      <button type="button" class="btn" id="btnSample" title="ARLP サンプル結果を1秒で見る" aria-label="ARLP サンプル結果を1秒で見る">ARLP サンプル結果を1秒で見る</button>
+      <a class="btn" href="#unlockBar">Pro認証キーを入力</a>
+    </div>
+    <p class="note"><strong>本ツールは学習習慣チェック用の参考ツールであり、医学的・心理的な診断ではありません。入塾や受講を強制するものではありません。</strong></p>
+    <nav class="jump" aria-label="ページ内リンク">
+      <a href="#quizSection">1 16タイプ診断</a>
+      <a href="#rxCard">2 A4 学習処方箋</a>
+      <a href="#objCard">3 反論スクリプト</a>
+      <a href="#pngCard">4 LINE 要約カード</a>
+      <a href="#unlockBar">Pro認証キー入力</a>
+    </nav>
+  </section>
+
+  <section class="card quiz" id="quizSection" hidden>
+    <div class="qtop"><span id="qProgress">1 / 12</span><span class="chip" id="qMode">16タイプ学習スタイル診断</span></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="qBarWrap"><i id="qBar" style="width:0%"></i></div>
+    <p class="q" id="qText" aria-live="polite"></p>
+    <div class="opts" id="qOpts"></div>
+    <div class="qnav">
+      <button type="button" class="ghost" id="btnPrev">← 前の質問</button>
+      <button type="button" class="ghost" id="btnQuit">最初に戻る</button>
+    </div>
+    <p class="hint" id="qHint">正解はありません。お子さまのふだんの様子に近い方を選んでください。</p>
+  </section>
+
+  <section id="resultSection" hidden>
+    <div class="result-hero" id="resultHero">
+      <p class="eyebrow">お子さまの学習スタイル · 16タイプ結果</p>
+      <div class="code" id="resCode">ARLP</div>
+      <h2 id="resName">タイプ名</h2>
+      <p class="sumline" id="resSummary">ひとこと要約</p>
+      <div class="strength"><span class="k">強み</span><span id="resStrength">強み1行</span></div>
+      <p class="free-note">無料の結果はタイプ名・ひとこと要約・強み1行までです。下の処方箋・スクリプト・ProカードはPro認証キーの入力で表示されます。</p>
+    </div>
+
+    <section class="card" id="pngCard">
+      <div class="card-head">
+        <h3>面談直後にLINEで送れる要約カードPNG</h3>
+        <span class="chip" id="chipPng">無料プレビュー</span>
+      </div>
+      <p class="lead">面談が終わったらそのままLINEに送れる要約カードです（1080px）。無料版は下部にツール名1行が入り、Pro解除後は下部バッジを消してPRO表記にします。</p>
+      <div class="png-box"><canvas id="cardCv" width="1080" height="1350" aria-label="LINE 要約カードのプレビュー"></canvas></div>
+      <div class="btnrow">
+        <button type="button" class="btn primary" id="btnPng">要約カードPNGを保存</button>
+        <span class="hint" id="pngMsg" role="status"></span>
+      </div>
+      <div class="offer" id="pngOffer" hidden>
+        <p><strong>無料カード下部の出典1行を消して</strong>、冬休みの落とし穴・週間学習処方・おすすめクラスまで入ったProカードとA4面談処方箋に切り替えますか？Pro認証キーを入力すると、このブラウザですぐに表示されます。</p>
+        <a class="btn small primary" href="#unlockBar">Pro認証キー入力へ移動</a>
+      </div>
+      <p class="hint" id="pngHint">無料版カードにはタイプ名・ひとこと要約・強み1行と下部の出典1行が入ります。</p>
+    </section>
+
+    <section class="card locked-card" id="rxCard">
+      <div class="card-head">
+        <h3>① A4 1枚 オーダーメイド学習処方箋</h3>
+        <span class="chip lock" id="chipRx">Proロック</span>
+      </div>
+      <p class="lead">このタイプの冬休みの落とし穴、週間学習処方3〜5個、おすすめクラス・時間割の記入欄までA4 1枚で印刷します。</p>
+      <div class="locked-wrap" id="rxLocked">
+        <div class="locked-blur" aria-hidden="true">
+          <div class="skel w60"></div>
+          <div class="skel w100"></div>
+          <div class="skel w90"></div>
+          <div class="skel w75"></div>
+          <p class="ph">このタイプの冬休みの落とし穴と週間学習処方、おすすめクラス・時間割の記入欄がここに入ります。</p>
+        </div>
+        <div class="lock-ov">
+          <div class="lock-ico" aria-hidden="true">🔒</div>
+          <p>教室名・おすすめクラスを入れた<strong>A4面談処方箋</strong>と<strong>保護者反論スクリプト</strong>が、Pro認証キーの入力でこのブラウザにすぐ表示されます。</p>
+          <button type="button" class="btn small" data-to-unlock="1">Pro認証キーを入力</button>
+        </div>
+      </div>
+      <div class="rx-body" id="rxBody" hidden>
+        <div class="rx-sheet" id="rxSheet">
+          <div class="rx-head">
+            <div>
+              <div class="rx-brandline">Hanol · 保護者面談3分 学習処方箋</div>
+              <h2 class="rx-title">冬休み 学習処方箋</h2>
+            </div>
+            <div class="rx-codebox"><span class="rx-code" id="rxCode"></span><span class="rx-tname" id="rxTypeName"></span></div>
+          </div>
+          <div class="rx-meta">
+            <label>塾・教室名 <input class="rx-in" id="rxAcademy" type="text" maxlength="30" placeholder="例：○○個別指導教室" autocomplete="off"></label>
+            <label>お子さまの名前 <input class="rx-in" id="rxChild" type="text" maxlength="20" placeholder="例：ニックネームまたは名前" autocomplete="off"></label>
+            <label>面談日 <input class="rx-in" id="rxDate" type="text" maxlength="20" placeholder="例：2026-12-30" autocomplete="off"></label>
+          </div>
+          <div class="rx-type">
+            <p id="rxTypeSummary"></p>
+            <p class="rx-strength" id="rxStrength"></p>
+          </div>
+          <div class="rx-axes" id="rxAxes"></div>
+          <div class="rx-sec">
+            <h3>1. 冬休みにここを逃すと新学期に崩れるポイント</h3>
+            <p id="rxDanger"></p>
+          </div>
+          <div class="rx-sec">
+            <h3>2. 週間学習処方</h3>
+            <ol id="rxRx"></ol>
+            <p class="rx-note" id="rxHomeNote">週1回の授業で、講師がこの処方の進み具合を一緒に確認します。</p>
+          </div>
+          <div class="rx-sec">
+            <h3>3. おすすめクラス・時間割</h3>
+            <div class="rx-slot">
+              <label>おすすめクラス <input class="rx-in" id="rxClass" type="text" maxlength="30" autocomplete="off"></label>
+              <label>曜日・時間 <input class="rx-in" id="rxTime" type="text" maxlength="30" autocomplete="off"></label>
+            </div>
+          </div>
+          <p class="rx-foot">本ツールは学習習慣チェック用の参考ツールであり、医学的・心理的な診断ではありません。入塾・受講を強制するものではありません。</p>
+        </div>
+        <div class="btnrow">
+          <button type="button" class="btn primary" id="btnPrint">A4 処方箋を印刷／PDF保存</button>
+          <span class="hint" id="printMsg">印刷画面で用紙をA4にすると、処方箋1枚だけが出力されます。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card locked-card" id="objCard">
+      <div class="card-head">
+        <h3>② 保護者反論への切り返しスクリプト 3本</h3>
+        <span class="chip lock" id="chipObj">Proロック</span>
+      </div>
+      <p class="lead">面談でよく出る保護者の質問3つと、教室長がその場ですぐ使える回答3本です。</p>
+      <div class="locked-wrap" id="objLocked">
+        <div class="locked-blur" aria-hidden="true">
+          <div class="skel w75"></div>
+          <div class="skel w100"></div>
+          <div class="skel w60"></div>
+          <div class="skel w90"></div>
+          <p class="ph">保護者の質問3つと教室長の回答3本がここに入ります。</p>
+        </div>
+        <div class="lock-ov">
+          <div class="lock-ico" aria-hidden="true">🔒</div>
+          <p><strong>保護者の質問3つと回答3本</strong>の反論スクリプトは、Pro認証キーの入力でこのブラウザにすぐ表示されます。</p>
+          <button type="button" class="btn small" data-to-unlock="1">Pro認証キーを入力</button>
+        </div>
+      </div>
+      <div id="objBody" hidden><div class="obj-list" id="objList"></div></div>
+    </section>
+
+    <div class="btnrow"><button type="button" class="btn" id="btnRestart">もう一度診断する</button></div>
+  </section>
+
+  <section class="notice" id="lockNotice">
+    <h3>無料の結果とProロックの範囲 <span class="state-chip" id="lockState">無料版 · ロック3種</span></h3>
+    <p><strong>無料版は16タイプ診断と、タイプ名・ひとこと要約・強み1行までです。A4 1枚の学習処方箋、保護者反論への切り返しスクリプト3本、Pro用の要約カードは、Pro認証キーの入力でこのブラウザに表示されます。</strong></p>
+    <p>無料版の要約カードにはツール名1行が入り、Pro解除後はバッジを消してPRO表記にします。回答と入力値はサーバーに送信されず、このブラウザの中だけで計算されます。</p>
+  </section>
+
+  <section class="unlockbar" id="unlockBar">
+    <h3>Pro認証キーの入力</h3>
+    <p class="lead">購入後に届いた認証キーを1つ入力すると、このブラウザでロックされた3種（A4処方箋・反論スクリプト・Proカード）がすぐに開きます。（Chrome・Safariなどの標準ブラウザ推奨／機種変更やキャッシュ削除時は同じキーを再入力。解除状態はこのブラウザにのみ保存されます）</p>
+    <div class="inrow">
+      <input id="keyInput" type="text" placeholder="RX16-XXXX-XXXX" autocomplete="off" spellcheck="false" maxlength="20" aria-label="Pro認証キー">
+      <button class="btn primary small" id="btnUnlock" type="button">認証キーを適用</button>
+      <button class="btn small" id="btnReset" type="button" hidden>解除状態を消す</button>
+    </div>
+    <p class="msg" id="keyMsg" role="status"></p>
+    <div class="btnrow" id="buyRow"><a class="btn small primary" id="ctaBuy" href="#unlockBar" rel="noopener">Pro認証キーを受け取る →</a></div>
+    <div class="pro-badge" id="proBadge">Pro有効 · A4処方箋・反論スクリプト・Proカード表示 · PNG下部バッジ削除</div>
+  </section>
+
+  <footer class="foot">
+    <p><strong>本ツールは学習習慣チェック用の参考ツールであり、医学的・心理的な診断ではありません。入塾・受講を強制するものではありません。</strong></p>
+    <p>このツールは Hanol が保護者面談の参考用に独自制作した4軸の学習スタイルワークシートであり、特定の登録商標の心理検査とは関係ありません。入力した回答はサーバーに送信されず、このブラウザの中だけで計算されます。</p>
+    <p>対象：小・中学生の学習塾・個別指導塾・家庭教師の教室長／保護者面談向け · ブランド：Hanol · v1.0.0 · ログイン不要 · ブラウザ内だけで処理</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var TYPES = {
+  "ARLP": {
+    "name": "頼れる計画リーダー",
+    "summary": "まず言葉で確かめ、手を動かして解きながら、基準と順序を決めてやり切るタイプ",
+    "strength": "自分で計画を立て、最後までやり抜く実行力がある",
+    "danger": "計画表づくりに時間を使い切って丸つけや解き直しを飛ばすと、計画どおり座っていても新学年の最初の単元で間違いがそのまま積み上がりやすくなります。",
+    "rx": [
+      "毎日同じ時間に20分、前日の間違いだけを解き直して正解数を記録し、週1回の授業で講師が解くときの基準を点検します",
+      "読んだ文章は声に出して3行にまとめ、週1回の授業で講師が要点が抜けていないか一緒に確認します",
+      "週の問題量は月曜日に決め、金曜日には量ではなく間違えた問題の数で点検し、授業で講師と1週間を振り返ります",
+      "新しい単元は予習10分・授業・復習10分に分けて時間割に固定し、週1回の授業で守れているか一緒に確認します"
+    ],
+    "obj": [
+      {
+        "q": "家でも自分で計画を立てられるので、冬休みは塾なしで休ませたいです。",
+        "a": "自分から机に向かう習慣が身についているのは大きな強みです。ただ、このタイプは家で一人でやると丸つけと解き直しだけが抜けやすいので、1月の4週間だけ週2回お越しいただき、解き直しの基準だけ整えておくと3月がぐっと楽になります。火・木の午後4時と月・水の午後5時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "少し考えて、来週また連絡します。",
+        "a": "では、今作成したA4処方箋とLINE用カードを、ご家族と一緒に見られるようお渡しします。席だけ先に仮押さえしておき、明日の午後5時までにもう一度お伺いしてもよろしいですか？"
+      },
+      {
+        "q": "塾代が負担なので迷っています。",
+        "a": "1学期分をまるごと決める前に、1月の4週間だけ習慣づくりを先にやってみませんか？この処方箋の週間計画どおりに4週間だけ解き直しを付けておくと、3月からの進度がずっと楽になります。火・木の午後4時と月・水の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "解き直しチェッククラス",
+      "time": "週2回・火・木 16:00"
+    }
+  },
+  "ARLF": {
+    "name": "ひらめき即断のチャレンジャー",
+    "summary": "まず話して手を動かすが、締め切りが近づいてから本気を出す現場タイプ",
+    "strength": "状況が変わってもすぐ試し、場を盛り上げる推進力",
+    "danger": "冬休みに締め切りがなくなると「明日から」が繰り返され、新学年の単元テストや提出物が一気に重なったときに諦めやすくなります。",
+    "rx": [
+      "宿題は「1問だけ終わらせる」のような10分の小さな締め切りに分けて毎日1つ終え、週1回の授業で講師が締め切りの達成を確認します",
+      "勉強を始めるときは25分タイマーを回し、鳴ったら5分休むリズムを週2回の授業でもそのまま練習します",
+      "毎週金曜日の30分は先週の間違いを集めて解き直し、週次チェッククラスで講師が解き直しの結果を点検します",
+      "テストの日付をカレンダーに大きく書き、その日から逆算して開始日を印付けし、授業で講師とスタート日を確認します"
+    ],
+    "obj": [
+      {
+        "q": "うちの子は思いつきで動くので、席について勉強する習慣をつけさせたいです。塾に通えば変わりますか？",
+        "a": "思いつきで動くのは弱点というより、すぐ試せるスピードと捉えられます。ただ、冬休みのように締め切りがない期間は「明日から」が続き、新学年のテストが重なるときに始められなくなります。1月の4週間だけ、週次チェッククラスで10分の締め切りを一緒に練習してみませんか？月・水の午後5時と火・木の午後4時、どちらが予定に合いますか？"
+      },
+      {
+        "q": "勉強より友達のほうが好きで心配です。",
+        "a": "人からエネルギーをもらえるのは、このタイプの大きな強みです。ただ、冬休みに一人でいると勉強の開始時刻が崩れやすいので、1月は誰かと話しながら解く席が役に立ちます。月・水の午後5時と火・木の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "ほかの塾は毎月テストを何回もやると聞きました。",
+        "a": "テストの回数がやる気につながるというお話は理解できます。ただ、このタイプは回数より間違いを解き直す回数が点数の差になりやすいので、金曜30分の解き直しのほうが大切です。月・水の午後5時と火・木の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "週次チェッククラス",
+      "time": "週2回・月・水 17:00"
+    }
+  },
+  "ARHP": {
+    "name": "思いやりのルールキーパー",
+    "summary": "まず話して手を動かし、友達の気持ちをくみ取りながら約束のように勉強するタイプ",
+    "strength": "約束を守り、周りを気遣える責任感",
+    "danger": "友達や下の子の世話に自分の勉強時間が押し出され、新学年の最初のテストで「がんばったのに点が低い」と言い出すことになりがちです。",
+    "rx": [
+      "1日の最初の30分は自分の勉強に使ってから人を手伝う順番を時間割に決め、週1回の授業で講師が守れたか確認します",
+      "手伝う前に自分の締め切りを先に確認するルールを決め、授業の始めに講師とその日の締め切りを1行書きます",
+      "間違えた問題はまず自分で解き、10分後に解説を読んでから、間違いノートクラスで講師が直した理由を確認します",
+      "毎晩10分、その日習ったことを家族に1つずつ説明し、週1回の授業で講師が説明の合っている点を一緒に確かめます"
+    ],
+    "obj": [
+      {
+        "q": "小さいころから素直で言うことをよく聞くので、勉強も自分からやると思います。",
+        "a": "素直で責任感があるのは大きな強みです。ただ、自分の勉強を後回しにしやすいので、冬休みに人の手伝いに押されて新学年の最初のテスト準備が遅れがちです。「自分の勉強を先に30分」のルールを間違いノートクラスで一緒に決めませんか？火・金の午後4時と月・木の午後5時、どちらが予定に合いますか？"
+      },
+      {
+        "q": "友達と遊ぶのに夢中で勉強時間が足りない気がします。",
+        "a": "人を気遣う力があるのは大きな強みです。ただ、休み中はその気持ちが勉強時間を押しのけやすいので、1月の4週間は自分の勉強を先に終えてから友達を手伝う順番が必要です。火・金の午後4時と月・木の午後5時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "先生の言うことはよく聞くのですが、成績は上がりますか？",
+        "a": "言うことを聞いて約束を守る態度は大きな強みです。ただ、素直に聞くことと間違えた理由を分かることは別なので、冬休みに間違いノートの習慣がないと新学年で同じミスが繰り返されやすくなります。間違いノートクラスで週2回一緒に直してみませんか？火・金の午後4時と月・木の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "間違いノートクラス",
+      "time": "週2回・火・金 16:00"
+    }
+  },
+  "ARHF": {
+    "name": "ムードメーカーの元気印",
+    "summary": "まず話して手を動かし、場の雰囲気や気分で勉強のスピードが変わるタイプ",
+    "strength": "一緒にいると場を明るくし、エネルギーを分け合える力",
+    "danger": "休み中に「楽しいときだけ」勉強していると、新学年の提出物が重なる週に始めることすらできなくなりがちです。",
+    "rx": [
+      "問題集は「今日は2ページ」のように小さく分けて毎日チェック表を消し、週1回の授業で講師がチェック表を確認します",
+      "勉強を始める前に机を片付ける3分、終わったら好きなことを10分の順番を、週2回の授業でもそのまま行います",
+      "一人より二人で話しながら解く時間を週3回入れ、授業で講師が説明が合っているか確認します",
+      "毎週日曜の夜に翌週5日分の勉強開始時刻を決めてアラームを合わせ、月曜の授業で講師と1週間の計画を確認します"
+    ],
+    "obj": [
+      {
+        "q": "うちの子は遊ぶのが好きすぎて、なかなか座っていられません。",
+        "a": "エネルギーがあるのは、このタイプの強みです。ただ、冬休みに決まった時間がないと遊びが先に来て、新学年の提出物が重なるときに始められません。20分勉強・5分体を動かすのを交互に、ペア学習クラスで一緒にやってみませんか？月・木の午後5時と火・金の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "塾に行くと友達としゃべってしまうと聞きました。",
+        "a": "友達と話しながら学ぶタイプなので、その心配は自然です。ただ、休み中ずっとおしゃべりが続くと、問題を解く時間が減って新学年の最初に差が出やすくなります。説明役を任せるペア学習クラスで、月・木の午後5時と火・金の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "家ではまったく集中しません。",
+        "a": "家で集中しにくいのは、このタイプによくある姿です。ただ、休み中ずっとそのままだと新学年の勉強開始時刻そのものが遅くなりがちです。リビングで始めさせ、開始時刻を毎日同じにそろえるペア学習クラスを一緒に使ってみませんか？月・木の午後5時と火・金の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "ペア学習クラス",
+      "time": "週2回・月・木 17:00"
+    }
+  },
+  "ADLP": {
+    "name": "青写真を描くプレゼンリーダー",
+    "summary": "大きな原理と全体像を先に理解し、言葉で説明しながら計画どおりに引っ張るタイプ",
+    "strength": "全体の流れをつかみ、説明しながら目標まで押し進める力",
+    "danger": "簡単な問題を飛ばして難しい問題だけに取り組み、新学年の最初の単元の基本計算や用語でミスを繰り返しがちです。",
+    "rx": [
+      "新しい単元を習ったらまず大きな目次を描き、小単元ごとにやさしい基本問題を3問先に解いてから、週1回の授業で講師が基本問題の正解を確認します",
+      "友達や下の子に単元を5分で教えてみて、概念説明クラスで講師がつまずいた点を一緒に確かめます",
+      "問題を解く前に、この問題が何を聞いているのかを1行で書く習慣をつけ、週1回の授業で講師が書いた内容を確認します",
+      "週の計画は月曜日に大きな目標を、毎朝その日の分量を小さく分けて書き、週1回の授業で講師と進度を確認します"
+    ],
+    "obj": [
+      {
+        "q": "説明は上手なのですが、テストになるとミスが多いです。",
+        "a": "全体を理解して説明する力は大きな強みです。ただ、冬休みにやさしい基本問題を飛ばすと、新学年の最初の単元の計算や用語でミスが繰り返されやすくなります。概念説明クラスで基本問題を3問先に解く習慣を整えてみませんか？火・金の午後5時と月・木の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "大きな目標だけ立てて、途中の点検をしません。",
+        "a": "大きな絵を先に見るのは、このタイプの長所です。ただ、冬休みのように途中の点検がないと目標だけが残って1月が過ぎやすいので、週単位の中間チェックの日を決めて概念説明クラスで一緒に確認してみませんか？火・金の午後5時と月・木の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "塾の進度は速いほうがいいでしょうか？",
+        "a": "進度が速いほうがいいというお気持ちは理解できます。ただ、このタイプは進度より説明する機会が理解を固めやすく、説明の場がない速い進度は新学年でかえって揺らぎやすくなります。概念説明クラスで、火・金の午後5時と月・木の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "概念説明クラス",
+      "time": "週2回・火・金 17:00"
+    }
+  },
+  "ADLF": {
+    "name": "発想で引っ張るムードメーカー",
+    "summary": "浮かんだ考えを楽しそうに話し、全体像を追いかけて新しい試みを楽しむタイプ",
+    "strength": "奇抜なアイデアを堂々と口にする発想力",
+    "danger": "面白い科目ばかり選んでいると、新学年の半ばに暗記系の科目をまるごと後回しにしがちです。",
+    "rx": [
+      "好きな科目と苦手な科目を20分ずつ交互に並べ、週1回の授業で講師がその順番どおりにできたか確認します",
+      "浮かんだアイデアはノートの端に書いておき、決めた勉強時間が終わってから取り出すようにし、発表・ディスカッションクラスで講師が勉強とアイデアを切り分けて見ます",
+      "必ず終わらせる最優先3つを朝に書き、終わってから次の活動を許可し、週1回の授業で講師が達成を確認します",
+      "毎週習ったことを1つ、1分で言葉で説明する発表を自分に課し、授業で講師が説明の正確さを確認します"
+    ],
+    "obj": [
+      {
+        "q": "うちの子は突拍子もないことばかり考えて、勉強はいい加減です。",
+        "a": "発想が多いのは才能と捉えられます。ただ、冬休みに順番のルールがないとアイデアだけが積み上がり、新学年の暗記系科目をまるごと後回しにしがちです。最優先3つを終えてから遊ぶルールを、発表・ディスカッションクラスで一緒に決めてみませんか？月・水の午後5時と火・木の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "集中力が短いです。",
+        "a": "短く集中するのは、このタイプによくある特徴です。ただ、休み中に開始時刻が毎日変わると新学年の授業リズムをつかみにくくなります。短く何度も、でも毎日同じ時刻に始める発表・ディスカッションクラスで、月・水の午後5時と火・木の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "塾で友達としゃべっていると言われました。",
+        "a": "口に出して初めて整理できるタイプなので、そういうこともあります。ただ、ルールなしで話だけが続くと新学年の半ばに暗記系が遅れがちです。発表の場があり、ルールもはっきりしたクラスで、月・水の午後5時と火・木の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "発表・ディスカッションクラス",
+      "time": "週2回・月・水 17:00"
+    }
+  },
+  "ADHP": {
+    "name": "物語で描くプランナー",
+    "summary": "全体像と人の気持ちを一緒に描き、落ち着いて計画に移すタイプ",
+    "strength": "人の気持ちと大きな絵を同時に読む共感力と設計力",
+    "danger": "理解しやすい科目ばかりに取り組み、計算を繰り返す科目を疎かにして、新学年の半ばに算数・数学や理科で止まりがちです。",
+    "rx": [
+      "物語で理解できる科目はそのままにして、反復計算の問題を毎日10分固定で入れ、週1回の授業で講師が解いた問題数を確認します",
+      "習った内容を漫画や物語の3コマにまとめ、読書・ディスカッションクラスで講師がまとめの要点を確認します",
+      "週の計画に数字で確認する日を週2回決めて解いた問題を数え、週1回の授業で講師と記録を見ます",
+      "友達や保護者に今日習ったことを3分の物語にして話し、週1回の授業で講師が話の根拠が合っているか確認します"
+    ],
+    "obj": [
+      {
+        "q": "物語の本ばかり好きで、算数は嫌いです。",
+        "a": "物語で理解する力は大きな強みです。ただ、冬休みに計算練習を後回しにすると、新学年の半ばに算数・数学や理科で止まりがちです。算数を物語から入って、短い計算を毎日足していく読書・ディスカッションクラスを一緒に使ってみませんか？火・木の午後4時と月・水の午後5時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "計画をいつも先延ばしにします。",
+        "a": "頭の中の絵が完成してから動き出すタイプなので、そういうこともあります。ただ、休み中ずっと待っていると新学年の最初の単元の進度に遅れがちです。小さな一歩を先に書く読書・ディスカッションクラスで、火・木の午後4時と月・水の午後5時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "先生の話はよく聞くほうですが、自分の意見は弱いです。",
+        "a": "心がやわらかく、相手をよく気遣うタイプです。ただ、冬休みに自分の考えを口にする場がないと、新学年の記述問題で根拠を書くことが難しくなります。答えを言う前に「あなたはどう思った？」を先に聞く読書・ディスカッションクラスを一緒に使ってみませんか？火・木の午後4時と月・水の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "読書・ディスカッションクラス",
+      "time": "週2回・火・木 16:00"
+    }
+  },
+  "ADHF": {
+    "name": "アイデアはじける発表タイプ",
+    "summary": "浮かんだ考えを楽しそうに話し、友達の気持ちにも気を配る発表タイプ",
+    "strength": "アイデアを楽しく出して場を盛り上げる表現力",
+    "danger": "口で理解して終わらせると、新学年の記述問題で「分かっているのに答えが書けない」という結果になりがちです。",
+    "rx": [
+      "習ったことを口で説明したあとノートに3行で書き、週1回の授業で講師が3行書きを確認します",
+      "話したアイデアの中から1つ選んでその日のうちに試し、表現・発表クラスで講師が実行結果を確認します",
+      "宿題は朝のうちに開始時刻と締め切り時刻を決めておき、週1回の授業で講師が開始時刻を守れたか確認します",
+      "毎日、算数の基本問題5問のように答えが1つに決まる問題を1セット入れ、週1回の授業で講師が正解数を点検します"
+    ],
+    "obj": [
+      {
+        "q": "話すのは上手ですが、書くとミスが多いです。",
+        "a": "口で理解するのが速いタイプなので、書くときに差が出ることがあります。ただ、冬休みに書く練習を抜くと、新学年の記述問題で「分かっているのに書けない」という結果になりがちです。話した内容を3行に書く表現・発表クラスを、月・水の午後4時と火・木の午後5時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "集中力が10日も続きません。",
+        "a": "明るくエネルギーがあるのは強みです。ただ、冬休みに開始・終了時刻が毎日変わると、新学年の授業の集中が揺らぎやすくなります。開始時刻と締め切り時刻を毎日同じにする表現・発表クラスで、月・水の午後4時と火・木の午後5時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "もっと内向的にならないと真面目になりませんか？",
+        "a": "明るい性格はそのままで大丈夫です。ただ、休み中に口で理解して終わらせると、新学年のテストで結果につながりにくくなります。締め切りを決めて結果を書く習慣を表現・発表クラスで一緒につくりませんか？月・水の午後4時と火・木の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "表現・発表クラス",
+      "time": "週2回・月・水 16:00"
+    }
+  },
+  "QRLP": {
+    "name": "静かに積み上げる計画タイプ",
+    "summary": "話すより計画と反復で、静かに積み上げていくタイプ",
+    "strength": "こつこつ計画を立て、一つずつ終わらせる力",
+    "danger": "一人でうまくやれることだけを信じて質問を我慢していると、新学年の最初の単元で理解が止まった部分をそのまま通り過ぎがちです。",
+    "rx": [
+      "1日に1つは分からないことを先生や保護者に必ず聞き、週1回の授業で講師が質問した内容を確認します",
+      "計画どおりにいかなかったときの代わりの順番を先に1つ書いておき、解き直しチェッククラスで講師と組み直します",
+      "毎晩10分、その日習ったことから1つ声に出して説明し、週1回の授業で講師が説明の抜けた点を確かめます",
+      "週1回は制限時間を決めて問題を解き、授業で講師が残り時間と正解数を確認します"
+    ],
+    "obj": [
+      {
+        "q": "静かな子なので、何を考えているのか分かりません。",
+        "a": "一人で整理する時間が必要なタイプなので、そういうこともあります。ただ、冬休みに質問を我慢していると、新学年の最初の単元でつまずいた部分をそのまま通り過ぎがちです。1日に1つは必ず質問する解き直しチェッククラスを一緒に使ってみませんか？土の午前10時と火・木の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "友達もおらず、一人で勉強ばかりしています。",
+        "a": "一人で集中する力は強みです。ただ、休み中ずっと一人で解いていると、新学年の記述問題やグループ課題で説明する機会が減ります。週1回は一緒に解く解き直しチェッククラスで、土の午前10時と火・木の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "勉強時間は長いのに、成績が変わりません。",
+        "a": "長く座る習慣があるのは、すでに大きな強みです。ただ、時間より間違えた問題を解き直す回数が結果を分けやすいので、冬休みに解き直しが抜けると新学年でも差が出にくくなります。解き直しチェッククラスで、土の午前10時と火・木の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "解き直しチェッククラス",
+      "time": "週1回・土 10:00"
+    }
+  },
+  "QRLF": {
+    "name": "静かなる現場の解決屋",
+    "summary": "口数は少なくても、必要なときは手を動かして問題を解くタイプ",
+    "strength": "状況に合わせて自分で試し、落ち着いて解決する力",
+    "danger": "目先の急ぎばかり処理していると、新学年の中間テスト範囲のような広い単元をまるごと取りこぼしがちです。",
+    "rx": [
+      "月曜日にその週にやる単元の範囲を紙に書いて見える場所に貼り、週1回の授業で講師が範囲を確認します",
+      "急ぐことと大事なことを分け、大事なことから朝の最初の30分に行い、週1回の授業で講師が着手できたか確認します",
+      "問題を解くときは計画を3行で先に書いてから解き始め、基礎固めクラスで講師が計画どおりに解いたか確認します",
+      "毎週週末の20分、その週にできなかった単元を1つ補い、月曜の授業で講師と補った結果を確認します"
+    ],
+    "obj": [
+      {
+        "q": "口数が少ないので、勉強していないのか心配です。",
+        "a": "言葉より行動で示すタイプなので、内心が分かりにくいことがあります。ただ、冬休みに範囲を決めてあげないと、目先の急ぎばかりして新学年の中間範囲をまるごと取りこぼしがちです。週の範囲を紙に書いて貼る基礎固めクラスを一緒に使ってみませんか？火・金の午後4時と月・木の午後5時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "計画なしで行き当たりばったりです。",
+        "a": "手が先に動くのは、このタイプの特徴です。ただ、計画なしで進めると冬休みに広い単元を取りこぼし、新学年の中間テスト準備が遅れがちです。解く前に3行の計画を書く基礎固めクラスで、火・金の午後4時と月・木の午後5時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "感情の波がなく、淡々と勉強しています。",
+        "a": "落ち着いているのは大きな強みです。ただ、感情の波がないからといって範囲の点検までできているとは限らず、休み中に週の点検日がないと新学年で広い範囲を取りこぼしがちです。基礎固めクラスで、火・金の午後4時と月・木の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "基礎固めクラス",
+      "time": "週2回・火・金 16:00"
+    }
+  },
+  "QRHP": {
+    "name": "黙って支えるサポーター",
+    "summary": "静かに周りを気遣い、任されたことを黙々とやり遂げるタイプ",
+    "strength": "人に細かく気を配りながら自分の役割も果たす誠実さ",
+    "danger": "自分の勉強より人を手伝うことが先に来て、難しい問題を一人で抱え込んだまま新学年でやる気を失いがちです。",
+    "rx": [
+      "手伝う前に自分の勉強30分を先に終える順番を決め、週1回の授業で講師が順番を確認します",
+      "分からない問題は10分だけ考えて印を付け、講師に聞くようにして、少人数クラスで講師が聞けなかった問題を確かめます",
+      "毎日同じ時間に20分、基本問題を解き、週1回の授業で講師が解いた問題数を確認します",
+      "週1回、苦手な科目を1つ選んで保護者と確認し、授業で講師と結果を見ます"
+    ],
+    "obj": [
+      {
+        "q": "優しくて真面目なのですが、自分の意見がありません。",
+        "a": "周りを気遣いながら自分の役割も果たす誠実さは大きな強みです。ただ、冬休みに人を手伝うことが先に来ると、新学年の自分の勉強時間が後ろに押されがちです。「自分の勉強を先に30分」のルールを少人数クラスで一緒に決めませんか？月・木の午後4時と火・金の午後5時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "難しい問題はそのまま飛ばしてしまいます。",
+        "a": "我慢して抱えるのは、このタイプによくある姿です。ただ、冬休みに10分の基準を決めてあげないと、新学年の難しい単元でやる気を失いがちです。10分考えて質問する少人数クラスで、月・木の午後4時と火・金の午後5時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "塾では静かなほうですか？",
+        "a": "静かですが、任されたことは正確にやり遂げるタイプです。ただ、人数の多いクラスでは質問の機会を逃しやすいので、休み中に質問しやすい雰囲気があるかどうかが新学年の理解を左右しやすくなります。質問しやすい少人数クラスで、月・木の午後4時と火・金の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "少人数クラス",
+      "time": "週2回・月・木 16:00"
+    }
+  },
+  "QRHF": {
+    "name": "物静かで優しい観察者",
+    "summary": "友達の気持ちを静かにくみ取り、細かいところまで気を配る優しいタイプ",
+    "strength": "よく見て覚えている細やかさ",
+    "danger": "気分が乗らないと勉強を後回しにし、新学年に続く宿題やテストを乗り切りにくくなります。",
+    "rx": [
+      "気分に関係なく1日最低15分の基本量を先にこなし、週1回の授業で講師が最低量を守れたか確認します",
+      "心にあることを1文でもノートに書き、基礎徹底クラスで講師が書いた内容を一緒に読みます",
+      "小さな締め切りを先に決めてチェック表を消し、週1回の授業で講師がチェック表を確認します",
+      "週2回は学校単元の基本問題を決めた数だけ解き、授業で講師が問題数と正解を点検します"
+    ],
+    "obj": [
+      {
+        "q": "なかなか本音を話してくれません。",
+        "a": "気持ちを静かに整理するタイプなので、そういうこともあります。ただ、冬休みに言葉にする場がないと、新学年の宿題やテストの負担を一人で抱えきれなくなります。ノートに1文ずつ書いて講師と読む基礎徹底クラスを一緒に使ってみませんか？火・木の午後5時と月・水の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "気分によって勉強量が変わります。",
+        "a": "気分が乗らないと後回しにするのは、このタイプによくある姿です。ただ、休み中ずっとそうだと新学年に続く宿題やテストを乗り切りにくくなります。1日最低15分だけは気分に関係なくやる基礎徹底クラスで、火・木の午後5時と月・水の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "繊細すぎて心配です。",
+        "a": "よく見て覚えている細やかさは、教室でも強みです。ただ、冬休みに締め切りがないと細やかさが悩みとして残って始めるのが遅れがちです。小さな締め切りに分けてあげる基礎徹底クラスで、火・木の午後5時と月・水の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "基礎徹底クラス",
+      "time": "週2回・火・木 17:00"
+    }
+  },
+  "QDLP": {
+    "name": "考えを設計図に変える分析家",
+    "summary": "深く考えたアイデアを、基準と計画で整理するタイプ",
+    "strength": "原理を突き詰め、落ち着いて設計する分析力",
+    "danger": "完璧に理解できるまで進めないうちに、新学年の授業のスピードについていけなくなりがちです。",
+    "rx": [
+      "理解が70％ならいったん先に進んで翌日また確かめるルールを決め、週1回の授業で講師が守れたか確認します",
+      "1つの単元を習ったら、なぜこの原理が出てきたのかを1行で書いてみて、深掘り分析クラスで講師が書いた原理を確認します",
+      "週の計画に「進度を追う時間」と「深く掘る時間」を分けて入れ、週1回の授業で講師と時間の配分を見ます",
+      "習った内容をやさしい言葉で下の子や保護者に説明し、週1回の授業で講師が説明の正確さを点検します"
+    ],
+    "obj": [
+      {
+        "q": "一度ハマると進度が止まってしまいます。",
+        "a": "深く掘る力は大きな強みです。ただ、冬休みに完璧に理解できるまで止まっていると、新学年の授業のスピードについていけなくなります。70％で先に進み翌日また見るルールを、深掘り分析クラスで一緒に決めてみませんか？月・水の午後5時と火・木の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "一人で勉強しようとします。",
+        "a": "一人で整理する時間が必要なタイプです。ただ、休み中ずっと説明の機会がないと、新学年の記述問題で根拠を取り出しにくくなります。習ったことを説明する時間を入れた深掘り分析クラスで、月・水の午後5時と火・木の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "本番のように制限時間を決めて解かせるべきでしょうか？",
+        "a": "制限時間の練習が必要というお話はそのとおりです。ただ、休み中に原理の理解ばかり重ねて時間の練習を抜くと、新学年のテストで分かっている問題も落としがちです。週1回の制限時間つき演習を入れた深掘り分析クラスで、月・水の午後5時と火・木の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "深掘り分析クラス",
+      "time": "週2回・月・水 17:00"
+    }
+  },
+  "QDLF": {
+    "name": "好奇心いっぱいの探検家",
+    "summary": "気になったことの隠れた原理を突き詰め、枠の外で考えるタイプ",
+    "strength": "好奇心でとことん掘り下げる探究力",
+    "danger": "興味が冷めると手が止まり、新学年の反復系科目の積み重なる宿題が一気に遅れがちです。",
+    "rx": [
+      "興味のある分野とは別に、毎日基本15分・決めた反復科目をこなし、週1回の授業で講師が基本15分を確認します",
+      "気になったことは質問ノートに書いておき、探究の時間に扱い、探究・プロジェクトクラスで講師が質問の方向を見ます",
+      "習った内容を絵や1行の質問で残し、週1回の授業で講師が質問がうまく整理できているか確認します",
+      "週の計画に探究の時間と反復科目の時間を分けて書き、土曜の授業で講師と1週間を振り返ります"
+    ],
+    "obj": [
+      {
+        "q": "気になることだけ突き詰めて、反復勉強はしません。",
+        "a": "気になることをとことん掘る探究力は大きな強みです。ただ、冬休みに反復系科目を後回しにすると、新学年の積み重なる宿題が一気に遅れがちです。毎日基本15分を先に決める探究・プロジェクトクラスを一緒に使ってみませんか？土の午前10時と火・木の午後5時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "すぐに飽きてしまいます。",
+        "a": "好奇心が移っていくのは、このタイプの特徴です。ただ、休み中に1つも仕上げられないと、新学年の提出物で成果を出しにくくなります。土曜の探究・プロジェクトクラスで、1か月に1つ仕上げる経験を積ませてみませんか？土の午前10時と火・木の午後5時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "枠にとらわれない考えが心配です。",
+        "a": "枠の外で考える力は、これからますます必要になる強みです。ただ、冬休みに基本も一緒に押さえないと、新学年のテストで考えを答えに移しにくくなります。探究と基本を両方扱う探究・プロジェクトクラスで、土の午前10時と火・木の午後5時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "探究・プロジェクトクラス",
+      "time": "週1回・土 10:00"
+    }
+  },
+  "QDHP": {
+    "name": "心の奥を描くストーリーテラー",
+    "summary": "人と物語に深く共感し、心の中の絵を落ち着いて計画に移すタイプ",
+    "strength": "物語に深く共感しながら、落ち着いて計画を立てる力",
+    "danger": "理解は深いものの、計算や暗記系の科目を後回しにし、新学年の半ばに暗記系で急に揺らぎがちです。",
+    "rx": [
+      "物語に深く浸る代わりに、毎日決まった時間に基本問題を先に解き、週1回の授業で講師が基本問題の数を確認します",
+      "読んだ内容を感想で終わらせず、根拠の文を探して1行で書き、読書・表現クラスで講師が根拠を一緒に確かめます",
+      "週の計画に読書の時間と計算練習の時間を分けて書き、週1回の授業で講師が時間どおりか確認します",
+      "今日習ったことを家族に3分の物語にして話し、週1回の授業で講師が要点を確認します"
+    ],
+    "obj": [
+      {
+        "q": "感受性が豊かな子ですが、勉強を長く続けられません。",
+        "a": "心の奥で深く感じ、物語で表現する力は大きな強みです。ただ、冬休みに決まった時間どおりでなく気分で動くと、新学年の授業の反復計算で止まりがちです。基本問題を先に入れる読書・表現クラスを一緒に使ってみませんか？火・金の午後5時と月・水の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "本はたくさん読むのに、成績が出ません。",
+        "a": "本をたくさん読むのは、確かな長所です。ただ、冬休みに根拠を探して書く練習がないと、新学年の記述問題で感想だけになってしまいがちです。根拠の文を探して書く読書・表現クラスで、火・金の午後5時と月・水の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "計画を立ててもすぐに諦めます。",
+        "a": "計画を立てようとする気持ち自体はいいことです。ただ、冬休みに小さな単位に分けないと新学年の進度でまた揺らぎがちです。読書と計算を分けて書く読書・表現クラスで、火・金の午後5時と月・水の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "読書・表現クラス",
+      "time": "週2回・火・金 17:00"
+    }
+  },
+  "QDHF": {
+    "name": "静かにひらめく空想家",
+    "summary": "一人で静かに想像し、人とは違うアイデアを出す繊細なタイプ",
+    "strength": "一人で深く想像し、人とは違うアイデアを出す力",
+    "danger": "想像の中の計画が実行に移らず、新学年の提出物の時期を逃しがちです。",
+    "rx": [
+      "一人で想像する時間はそのままにして、毎日基本15分・決めた問題演習を先に行い、週1回の授業で講師が解いた数を確認します",
+      "浮かんだアイデアはノートに書いておき、決めた勉強時間の後に取り出し、作文・クリエイティブクラスで講師がアイデアを見ます",
+      "週の計画に書く時間と反復科目の時間を分けて書き、週1回の授業で講師が守れたか確認します",
+      "毎週習ったことを1つ、短い文章で残し、土曜の授業で講師が要点が入っているか確かめます"
+    ],
+    "obj": [
+      {
+        "q": "一人で想像ばかりして、あまり話しません。",
+        "a": "一人で深く想像し、人とは違うアイデアを出す力は大きな強みです。ただ、冬休みに反復科目を後回しにすると、新学年の授業の基本問題でつまずきがちです。毎日基本15分を先に入れる作文・クリエイティブクラスを一緒に使ってみませんか？土の午前11時と月・水の午後4時、どちらがお子さまの予定に合いますか？"
+      },
+      {
+        "q": "作文は得意ですが、算数は嫌いです。",
+        "a": "文章で表現する力は、確かな強みです。ただ、冬休みに計算練習が抜けると、新学年の算数で解くスピードが遅くなりがちです。作文と基本問題演習を両方扱う作文・クリエイティブクラスで、土の午前11時と月・水の午後4時、どちらで押さえましょうか？"
+      },
+      {
+        "q": "アイデアは多いのに、実行が弱いです。",
+        "a": "アイデアが多いのは才能です。ただ、休み中に実行に移さないと新学年の提出物で成果を出しにくくなります。書いたアイデアを1つずつ試す作文・クリエイティブクラスで、土の午前11時と月・水の午後4時、どちらがよろしいですか？"
+      }
+    ],
+    "slot": {
+      "cls": "作文・クリエイティブクラス",
+      "time": "週1回・土 11:00"
+    }
+  }
+};
+
+  var AXES = [{"a": "A", "q": "Q", "an": "話して学ぶ型", "qn": "静かに集中する型", "label": "学びのエネルギー"}, {"a": "R", "q": "D", "an": "手を動かして覚える型", "qn": "原理・全体像から見る型", "label": "探究・理解"}, {"a": "L", "q": "H", "an": "基準・理由で判断", "qn": "気持ち・関係で判断", "label": "判断・協働"}, {"a": "P", "q": "F", "an": "計画を立てて実行", "qn": "その場で柔軟に", "label": "実行・計画"}];
+
+  var QUESTIONS = [["勉強したことを誰かに説明すると、長く覚えていられる。", 0, 1], ["説明を聞くより、例題を自分で解いてみたほうが理解できる。", 1, 1], ["間違えた問題を直すときは、なぜ間違えたか理由から確認しないと落ち着かない。", 2, 1], ["宿題や勉強は、順番を決めてから始めないと落ち着かない。", 3, 1], ["一人で静かに座って解く問題のほうが、みんなと一緒に解くより楽だ。", 0, -1], ["新しい単元を学ぶとき、細かい問題より全体像や原理が先に知りたい。", 1, -1], ["友達や先生の気分を害しそうなら、自分の意見をもう一度見直す。", 2, -1], ["締め切りが迫ってきたほうが集中できる。", 3, -1], ["授業中は、先に手を挙げて発言するほうだ。", 0, 1], ["解き方の手順を一つずつまねして覚えるほうが楽だ。", 1, 1], ["勉強計画を立てるときは、目標と基準を数字で決めておくほうだ。", 2, 1], ["今日やる量をチェックリストにして、一つずつ消していく。", 3, 1]];
+
+  var TIE = [["グループ活動で、自分がよくするのは？", ["先に口を開くほう", "まず聞いて整理するほう"]], ["新しい活動を学ぶとき、自分は？", ["例と手順を先に見る", "全体像と意味を先に見る"]], ["意見が分かれたとき、自分は？", ["何が正しいかを先に確かめる", "相手の気持ちを先に考える"]], ["課題の日程は？", ["前もって決めるほう", "その都度決めるほう"]]];
+
+  var OPT_LABELS = [["2", "とてもそう思う"], ["1", "ややそう思う"], ["-1", "あまり思わない"], ["-2", "まったく思わない"]];
+
+  var LS_KEY = 'director_rx_hash_ja';
+  var CFG = { buyUrl: 'https://payhip.com/b/Ar0H8' };   /* purchase URL placeholder; keep empty until the product page exists */
+
+  /* Pro key SHA-256 hash list.
+     The 100 SHA-256 hashes of keys-director-100.csv are pasted here as-is.
+     Plain keys are never stored in this file. */
+  var PRO_HASHES = [
+    "01b0fdf54eac133c1c3055f5dbeb0318bdac844f77c69f68bda87c0e81891d04",
+    "671515cf9b8706226d16693dce2c5e9eff35dc837b5d0ae54c3144096f8f70cf",
+    "43fed154742a7753797e6260ac500dbfd61af69379e266d79b80e7979b2cefff",
+    "18a74a3adaec5b5e65c94a0d7276e3a5a6c7c684f66ea330ebcd0718867bd166",
+    "b69091c3a9ad9b4e529a508032014c5ed9f5c15debdb149e21f10ebf30d7c55c",
+    "d868e2120e97dc44be8a64ed56eb993befa2b58c56067dbe68394c27ef9f1c0f",
+    "5cbe15e360bf5712a9533c1e494afe4a663c5aabaf2e2cc825ef8f4222f27597",
+    "59f8b748eeedc2ef8b98bc44643bf41a66eb0392beb781502f4496e216c92def",
+    "41d819bf5b61cd9f4229a6d68e8523d4b3f81cdab8fe7669b91f65bb1769c8fb",
+    "6d3def78af459e4cbdb5f16306ea321e36b447671f9d4efd2e8e726207c56851",
+    "c79a67ae5405ce46b5131843b48cf9f92ed4fc4e351660d4174c221a604b607d",
+    "459d91fd5413aa5cd63936c8013f6b28362948bbd8cf35b04f08a5da11863704",
+    "07b4cadf4d16093c455422fb0f4ec3ed2b92dc01ac1cd406b2c1d9d5337de0d3",
+    "e79a78ac6cee3195a6b7ff92897e42aaf7cd552242e035723eeb51f9027ae2b3",
+    "ce781b552c6cda2541667bdcbe9ccd1e3a040273c7d3cc297559dd785cf47cda",
+    "4751b6427a7dda758feebc623de13a921a1c1b9ccfd4ce3e805500e5354f2a46",
+    "3ab6ddacf8b1e5aa7ee9f55b025470b91e4a4d7490f4b018440b25e40ad1af60",
+    "e080da2e6b49a8a0fa753dda6e20ee43cdc0288830a4e81c465404d4c2b27f5c",
+    "3ea93a2a80fd3f1d1b419514712ed568c04fccd756a0a741d6bd3831c67f8330",
+    "98c3574be99af0d1120b0716ce5f71e0dde6ecfaa80d05013ab8ee5f0ba69052",
+    "d1e7620c96eaa4fea76f4c887c9fc54d1e9e3b3fc5751bbda4ae3d2869a65687",
+    "2ca21292fb4caf22f5da1df678542285b93e8c756934c2cb180d6de08a668d70",
+    "b4bbfdd27b02749c562139e225de9e049ddaa4931de3d0d811a4a29cf97b4b89",
+    "308fcd8f77de5331927969cd7ecdecdc4f8227d6115fae6ecfdb21d4967caffb",
+    "37b0e59e813529951a48a1bc753d20d88ba73e86b87fca67637963eb271c0e53",
+    "cdbdd322c86ffbb018bf096e7f5e92f406b212ac929e1f10c2e9e3aa192c24ce",
+    "8f23de372500de1c41a2c8a516918011bf37f79873856849732939e49161a133",
+    "30f4872d0283df17302bc6fd3fa7b15ec401370f491c4bda88140fc753f90eb0",
+    "287e4d684f8080d969f00761638f73a21cc0d32822548758b86a0061bce63dc2",
+    "0f388fcd7a6c12c74cb6ce33cc6f2413937d5f4d615fd0ac40448142a1badf5f",
+    "bbd58191cc23845892773b416256df26e13101d787f2838d560d8c902d1a1d7c",
+    "575e5d1e2f5e5135689db989e441b59e7917e3bcc786e67b8c32c26114843f60",
+    "f74e9189e7c97570c8d730dff907eed6131540240603360b8bc8b453515fb343",
+    "6e326c538c6596bdd69115ab5c7ce76557c906e83b14f62049f7a664cf1ff44b",
+    "f88b9d77961da616c4e7169c24d04903803332ad299b84cfe4621320cf744bb3",
+    "820ac764435b342156c12fa267dae7b4da2c4942085de0355c09daf4d1b4a0ad",
+    "6455d14851a4d4dfcb6764ba5b6bea064911720b7fe20464212868cd6bbde00a",
+    "8dc103ad57cdf1ef431fb783bb41ad2e073d949a0e4fe449d1055c25b3fbe208",
+    "335afc68352808a2e119d13886eef9a092ce934e03522602ef2545da2b334165",
+    "f482dbca419ee27293591886859bcb20fba26ee20c18ab884a21768b022f689a",
+    "d1e4b43b6c95021c76d7e168fc7c7cb0d741c7edcd2b4e545becd1bb9f9cbb5c",
+    "abfe1c6038281b201b83d23d0a6bd0640cd868aeea1d58b61fd2d11cd92295de",
+    "c62d28413268caa8355983fb9a8770e17f9c490588bc1fd19669c23287c68b44",
+    "2e55ac81be066f97c5eb8b3a19132e1bdc4064a5c1f52386023f61f672184799",
+    "279e340bd53d5609e63c70d00cd5c81f7eb861258fa33a10ce729b756de36f7a",
+    "2d12ba9b44568646007974906ff0bd0a36372053bc49e5fa21c55e3cef066ccf",
+    "1e2ba4d0291332988a6f4eb70ab0da10359e788eec3036b9a797c974b266f9e2",
+    "d0e1eed5bf7c16234d3f581aea9683fee91af5d550a07582ccee4e565fd83b82",
+    "b5843bd57d4d5f5494da49ff2cd8774128e306e3bff955755b90c35866c59312",
+    "376745ad2c3e31b5b3a58b23a04cede192f75f0243e1bea62eb24a2a1c780b6e",
+    "ed5eee0b4dbe14c3fc3bfb14d11b60530571fd9b6b03d8b8b475cd7eac99dea6",
+    "2872cf5fe7a905a2ad2e9ee8f24aa7c3a5d06b3a51be1fa957fedca3bb7ab647",
+    "bef8a563870a10bc2f6d127bc0ee67f990916d58893973b65d13b4431b19ff61",
+    "98a198a97464b553e10971b831c654e2b2eb3ae5b37597293957b5c1374bcac5",
+    "f55ac97cc15d2b9cec454d6cc196be429c248e740c88fe182cd7ef0214ee1757",
+    "ebed704ab53c8baaf5e489410f7b710a7ab9076f3ee3ed2e89a1e9304f55724e",
+    "959c300d95bec09793b91c59d9229960da96d310d630065a95872fdcf737991a",
+    "99f4b8a4b91fda89a49f3ec0d9ed30ed20f435580c6dc4d06ab8a2953bdfd1e2",
+    "ae1976c88055c6bad907b6679794a71d9e323049d207d92e304c002b8653af54",
+    "37a9459dfdb441c7965d95ebee88a67facf81a4119f9099d94b143e7b4072e29",
+    "4aac0b3df73612116e62ef77d4a776a3b46f5286b4882f2eea9956b3f3672e27",
+    "574292e717eb1937f94f2294db0f5e29759a17c35912dd4950b36971b16bb85f",
+    "70773b975c3b175272d90b7a8e71392bceb582d24a07d95f221130974b7dc85b",
+    "65f0f4574be835de3761114bf37456326c19115997966f9c9ef03314af42f4bb",
+    "e7024a0abf2d7438d224a1b5a22c590c48ad7d6189cb171714fcc7ecc0a21f8f",
+    "f3538bf06c20186acbd4d0e44e5623a718d72ce9a678db46a0d15585a8f083fd",
+    "966423f777ff18a2c3c7560617e9eed3542b4a5ef94bb52f7ac9b0958f492b1d",
+    "cfd88ba52ba31b8fbe85dac4b942f847ca77f1d47eece2bf868f03798ea12d04",
+    "64af085023971682e67364820d84c2b07ba159bc6add597da9d922e8db481f8e",
+    "d38878f3f63f960ca3366684371ab254fa507145c7cc77b7a027ebd1224dd33d",
+    "90d8fd63fa4c9ac6ac244e2aa1a2a6fb3d74432184ec9f48100dc4d41d98c1f8",
+    "c0c0b901993534a56cf196270bac374bf5d5a94a620f97947053b864fc272378",
+    "27f9de2cf22779c394f5a38018eb300efc5cad4f9c7a4551f61e1c458268de16",
+    "0e2d161d9bddb3732e46330f4f3524baa956f59cfc60a65229d13039a2fe417d",
+    "79eafc7f70d6198ff38f7a90b3acc7a5afadb9ecf9e92dbfdeae8d3fecd6f82b",
+    "2b311fb034e55d832037baf6c12adcab9793f8c9cb9b332ddf933b121133dac6",
+    "037a56a6700daf5eba2da4f84dcc0018ca76ad53a8d09d92644c88f1caa4468f",
+    "d034600a4a1dba3962f1f2c2c1d4278ddb03e6d42631d3df265d7cc391d15d92",
+    "09b6f507c470cbf1969626ba6e4cae1a8ec0251bf519da9aa62853b4e1441f0e",
+    "f1251ecc39eff5300189942065dfd2e171078a082b7664392bcd349114df5306",
+    "eeb03590e101fe1eb64bb85a60b578234af3dbac7a67532e604a035acade1947",
+    "cda0eb3cb532a1fb38df57aadb414c259db3d8625aeab84183755234113e5896",
+    "a1fcb214a722b1265154748b3c02877ff9abb792e40000281e54842c902690ad",
+    "3791e617737b044d103862de1460136fce4c21c148cb85fbd313b6526b25a943",
+    "527513641e6b7142cee24ae0a3c0a9a90b0d5faeadb7747c40a47f245a4b1622",
+    "ad680bcfe381c4d1ec41a126e5844ed25d43251416cdfb1494a4a51a0977d310",
+    "d1c85452a206409ab6a5a0bc27a2a8bd2a8d6d87a42a636f8358d8a778cc6152",
+    "cf2424ace0bbfb8e1aca82151c71fb039b192a34641fe10fb807c38758aba1b5",
+    "837d1a1fc0a2078ff8502806adf6dca4cbc314255f6c553bf59cd182b841bc42",
+    "883793fc934bcaf3920ed2aec2e8fc66dc4d6427c4621d0a0729fdf85e3c64a7",
+    "c2a5c5fdac27ff74c3f9f2ee865775edc0513809e759dcbe7391ae8a6c04aec3",
+    "063320e282e5c578f9557dc002579f4e66cd783dc475b9a7977999500733d11e",
+    "f13f01f67dda6148155777ab28d32ee6426114f5792108c21a28c677745d0a6e",
+    "228258d7373bd517e6975c2bef0336ffdc0a5a76d5ed1b621710e16e2c952116",
+    "c2772f8c34aabe02153916b1de8663d58e02383218bec3ee4a9f30e8df3e09ad",
+    "a01b7da293bd14c114f07f2ea200fbca75f1d9caa0283d7463e50bffb8eb8c22",
+    "6f34afdc67956ea6425de32f1d4d3912d431fe4ec7fbf87fa9b1f705fad63294",
+    "5646656e9ee60b8d2811f0e6943eefa9111d98c7f9ec5644a58e7e852f18ccda",
+    "bc82b61400526026194e7c4ee861fae2738b6f1be3a8c87fec8117024617bd3d",
+    "e96e6272c708722763806e1992dccf024b12ea19090e8cd1dcdf1283deabd21c"
+  ];
+
+  var state = { stage: 'idle', qi: 0, answers: [], ties: {}, tieAxis: -1, code: null, axes: null, isPro: false };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(x) {
+    return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function track(n, p) { try { if (window.gtag) { window.gtag('event', n, p || {}); } } catch (e) {} }
+
+  function currentType() { return state.code ? TYPES[state.code] : null; }
+
+  /* ===== Quiz flow ===== */
+  function startQuiz() {
+    state.stage = 'quiz';
+    state.qi = 0;
+    state.answers = [];
+    state.ties = {};
+    state.tieAxis = -1;
+    state.code = null;
+    state.axes = null;
+    var rs = $('resultSection'); if (rs) { rs.hidden = true; }
+    var qs = $('quizSection'); if (qs) { qs.hidden = false; }
+    track('rx_start', { questions: QUESTIONS.length });
+    renderQuiz();
+    scrollToEl($('quizSection'));
+  }
+
+  function totalSteps() { return QUESTIONS.length; }
+
+  function renderQuiz() {
+    var qs = $('quizSection');
+    if (qs) { qs.hidden = false; }
+    var i = state.qi, q = QUESTIONS[i];
+    $('qProgress').textContent = (i + 1) + ' / ' + totalSteps();
+    $('qMode').textContent = '16タイプ学習スタイル診断';
+    var pct = Math.round(i / totalSteps() * 100);
+    $('qBar').style.width = pct + '%';
+    $('qBarWrap').setAttribute('aria-valuenow', String(i));
+    $('qText').textContent = q[0];
+    var h = '', k;
+    for (k = 0; k < OPT_LABELS.length; k += 1) {
+      var v = Number(OPT_LABELS[k][0]);
+      var sel = state.answers[i] === v ? ' sel' : '';
+      h += '<button type="button" class="opt' + sel + '" data-v="' + OPT_LABELS[k][0] + '">' + esc(OPT_LABELS[k][1]) + '</button>';
+    }
+    $('qOpts').className = 'opts';
+    $('qOpts').innerHTML = h;
+    $('btnPrev').style.visibility = i > 0 ? 'visible' : 'hidden';
+    $('qHint').textContent = '正解はありません。お子さまのふだんの様子に近い方を選んでください。';
+  }
+
+  function renderTie(d) {
+    var t = TIE[d];
+    $('qProgress').textContent = '同点調整の質問';
+    $('qMode').textContent = AXES[d].label;
+    $('qBar').style.width = '100%';
+    $('qText').textContent = t[0];
+    var h = '', k;
+    for (k = 0; k < 2; k += 1) {
+      h += '<button type="button" class="opt" data-tie="' + k + '">' + esc(t[1][k]) + '</button>';
+    }
+    $('qOpts').className = 'opts two';
+    $('qOpts').innerHTML = h;
+    $('btnPrev').style.visibility = 'visible';
+    $('qHint').textContent = '2つの方向が同じくらいのとき、一度だけ聞く質問です。';
+  }
+
+  function sumAxis(d) {
+    var s = 0, i, q;
+    for (i = 0; i < QUESTIONS.length; i += 1) {
+      q = QUESTIONS[i];
+      if (q[1] === d) { s += (state.answers[i] || 0) * q[2]; }
+    }
+    return s;
+  }
+
+  function nextTieNeeded() {
+    var d;
+    for (d = 0; d < 4; d += 1) {
+      if (sumAxis(d) === 0 && state.ties[d] === undefined) { return d; }
+    }
+    return -1;
+  }
+
+  function afterQuiz() {
+    var d = nextTieNeeded();
+    if (d >= 0) {
+      state.stage = 'tie';
+      state.tieAxis = d;
+      renderTie(d);
+      return;
+    }
+    finishResult();
+  }
+
+  function computeAxes() {
+    var list = [], d;
+    for (d = 0; d < 4; d += 1) {
+      var s = sumAxis(d);
+      var first = s > 0 ? true : (s < 0 ? false : (state.ties[d] === 0));
+      var pct = Math.round(50 + Math.abs(s) / 6 * 50);
+      var leftPct = first ? pct : 100 - pct;
+      list.push({
+        d: d, first: first, sum: s,
+        letter: first ? AXES[d].a : AXES[d].q,
+        name: first ? AXES[d].an : AXES[d].qn,
+        pct: leftPct
+      });
+    }
+    return { list: list, code: list.map(function (x) { return x.letter; }).join('') };
+  }
+
+  function finishResult() {
+    state.axes = computeAxes();
+    state.code = state.axes.code;
+    state.stage = 'result';
+    renderResult();
+    track('rx_result', { type: state.code, pro: state.isPro });
+  }
+
+  function renderResult() {
+    var t = currentType();
+    if (!t) { return; }
+    var qs = $('quizSection'); if (qs) { qs.hidden = true; }
+    var rs = $('resultSection'); if (rs) { rs.hidden = false; }
+    $('resCode').textContent = state.code;
+    $('resName').textContent = t.name;
+    $('resSummary').textContent = t.summary;
+    $('resStrength').textContent = t.strength;
+    refreshProUI();
+    scrollToEl($('resultHero'));
+  }
+
+  function previewSample() {
+    var code = 'ARLP', i, q, sign;
+    state.answers = [];
+    for (i = 0; i < QUESTIONS.length; i += 1) {
+      q = QUESTIONS[i];
+      sign = code.charAt(q[1]) && 'ARLP'.indexOf(code.charAt(q[1])) >= 0 ? 1 : -1;
+      state.answers[i] = sign * q[2] > 0 ? 2 : -2;
+    }
+    state.ties = {};
+    state.qi = QUESTIONS.length;
+    state.axes = computeAxes();
+    state.code = state.axes.code;
+    state.stage = 'result';
+    renderResult();
+    track('rx_result', { type: state.code, pro: state.isPro, sample: true });
+  }
+
+  function scrollToEl(el) {
+    if (el && typeof el.scrollIntoView === 'function') {
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { el.scrollIntoView(); } catch (e2) {} }
+    }
+  }
+
+  /* ===== Lock/unlock render ===== */
+  function renderRxData() {
+    var t = currentType();
+    if (!t) { return; }
+    $('rxCode').textContent = state.code;
+    $('rxTypeName').textContent = t.name;
+    $('rxTypeSummary').textContent = t.summary;
+    $('rxStrength').textContent = '強み：' + t.strength;
+    $('rxDanger').textContent = t.danger;
+    var ah = '', i;
+    for (i = 0; i < state.axes.list.length; i += 1) {
+      var r = state.axes.list[i], ax = AXES[r.d];
+      ah += '<div class="rx-axis"><div class="rx-axis-head"><span>' + esc(ax.label) + '</span><span>' + esc(r.name) + ' ' + r.pct + '%</span></div>' +
+        '<div class="rx-axis-bar"><i style="width:' + r.pct + '%"></i></div></div>';
+    }
+    $('rxAxes').innerHTML = ah;
+    var oh = '';
+    for (i = 0; i < t.rx.length; i += 1) { oh += '<li>' + esc(t.rx[i]) + '</li>'; }
+    $('rxRx').innerHTML = oh;
+    $('rxClass').placeholder = '例：' + t.slot.cls;
+    $('rxTime').placeholder = '例：' + t.slot.time;
+  }
+
+  function clearRxData() {
+    ['rxCode', 'rxTypeName', 'rxTypeSummary', 'rxStrength', 'rxDanger', 'rxAcademy', 'rxClass', 'rxTime'].forEach(function (id) {
+      var el = $(id); if (el) { if ('value' in el && el.tagName === 'INPUT') { el.value = ''; } else { el.textContent = ''; } }
+    });
+    var a = $('rxAxes'); if (a) { a.innerHTML = ''; }
+    var o = $('rxRx'); if (o) { o.innerHTML = ''; }
+  }
+
+  function renderObjData() {
+    var t = currentType();
+    if (!t) { return; }
+    var h = '', i;
+    for (i = 0; i < t.obj.length; i += 1) {
+      h += '<div class="obj-row"><div class="obj-q"><span class="who">保護者</span>' + esc(t.obj[i].q) + '</div>' +
+        '<div class="obj-a"><span class="who">教室長</span>' + esc(t.obj[i].a) + '</div></div>';
+    }
+    $('objList').innerHTML = h;
+  }
+  function clearObjData() {
+    var o = $('objList'); if (o) { o.innerHTML = ''; }
+  }
+
+  function refreshProUI() {
+    document.body.classList.toggle('is-pro', state.isPro);
+    var badge = $('proBadge'); if (badge) { badge.classList.toggle('on', state.isPro); }
+    var reset = $('btnReset'); if (reset) { reset.hidden = !state.isPro; }
+    var notice = $('lockNotice'); if (notice) { notice.classList.toggle('unlocked', state.isPro); }
+    var ks = $('lockState'); if (ks) { ks.textContent = state.isPro ? 'Pro有効・ロック3種解除' : '無料版・ロック3種'; }
+
+    var rxL = $('rxLocked'), rxB = $('rxBody'), objL = $('objLocked'), objB = $('objBody');
+    if (rxL) { rxL.hidden = state.isPro; }
+    if (rxB) { rxB.hidden = !state.isPro; }
+    if (objL) { objL.hidden = state.isPro; }
+    if (objB) { objB.hidden = !state.isPro; }
+
+    var cr = $('chipRx'), co = $('chipObj'), cp = $('chipPng');
+    if (cr) { cr.textContent = state.isPro ? 'Pro解除済み' : 'Proロック'; cr.className = 'chip ' + (state.isPro ? 'pro' : 'lock'); }
+    if (co) { co.textContent = state.isPro ? 'Pro解除済み' : 'Proロック'; co.className = 'chip ' + (state.isPro ? 'pro' : 'lock'); }
+    if (cp) { cp.textContent = state.isPro ? 'Proカード' : '無料プレビュー'; cp.className = 'chip ' + (state.isPro ? 'pro' : ''); }
+    var ph = $('pngHint');
+    if (ph) { ph.textContent = state.isPro ? 'Proカードは下部の出典バッジを消し、冬休みの落とし穴・週間処方・おすすめクラスを載せます。' : '無料版カードは、タイプ名・ひとこと要約・強み1行と下部の出典1行が入ります。'; }
+
+    if (state.stage === 'result' && state.code) {
+      if (state.isPro) { renderRxData(); renderObjData(); } else { clearRxData(); clearObjData(); }
+      drawCard();
+      var pm = $('pngMsg'); if (pm) { pm.textContent = ''; }
+      var po0 = $('pngOffer'); if (po0 && state.isPro) { po0.hidden = true; }
+    } else {
+      clearRxData(); clearObjData();
+    }
+  }
+
+  function goUnlock() {
+    track('rx_unlock_action', { action: 'locked_click' });
+    scrollToEl($('unlockBar'));
+    setTimeout(function () { var ki = $('keyInput'); if (ki) { try { ki.focus(); } catch (e) {} } }, 350);
+  }
+
+  /* ===== Canvas 2D summary card PNG ===== */
+  var FONT = '"Hiragino Sans","Hiragino Kaku Gothic ProN","Yu Gothic","Meiryo","Noto Sans JP",sans-serif';
+
+  function rrPath(ctx, x, y, w, h, r) {
+    var rr = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + rr, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rr);
+    ctx.arcTo(x + w, y + h, x, y + h, rr);
+    ctx.arcTo(x, y + h, x, y, rr);
+    ctx.arcTo(x, y, x + w, y, rr);
+    ctx.closePath();
+  }
+  function wrapLines(ctx, text, maxW) {
+    var out = [], para = String(text == null ? '' : text).split('\n'), p, line, chars, i, test;
+    for (p = 0; p < para.length; p += 1) {
+      line = '';
+      chars = para[p].split('');
+      for (i = 0; i < chars.length; i += 1) {
+        test = line + chars[i];
+        if (ctx.measureText(test).width > maxW && line) { out.push(line); line = chars[i]; } else { line = test; }
+      }
+      out.push(line);
+    }
+    return out;
+  }
+  function fitFont(ctx, text, maxW, start, weight) {
+    var sz = start;
+    ctx.font = weight + ' ' + sz + 'px ' + FONT;
+    while (ctx.measureText(text).width > maxW && sz > 20) { sz -= 2; ctx.font = weight + ' ' + sz + 'px ' + FONT; }
+    return sz;
+  }
+  function slotValues(t) {
+    var ai = $('rxAcademy'), ci = $('rxClass'), ti = $('rxTime');
+    var acad = (ai && ai.value.trim()) || '';
+    var cls = (ci && ci.value.trim()) || t.slot.cls;
+    var tm = (ti && ti.value.trim()) || t.slot.time;
+    return { acad: acad, cls: cls, time: tm, line: (acad ? acad + ' · ' : '') + cls + ' · ' + tm };
+  }
+
+  function drawCard() {
+    var cv = $('cardCv');
+    if (!cv || !cv.getContext) { return; }
+    var t = currentType();
+    if (!t) { return; }
+    var ctx = cv.getContext('2d');
+    if (!ctx) { return; }
+
+    if (!state.isPro) { drawFreeCard(cv, ctx, t); } else { drawProCard(cv, ctx, t); }
+  }
+
+  function drawFreeCard(cv, ctx, t) {
+    var W = 1080, H = 1350;
+    cv.width = W; cv.height = H;
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#f2efe7';
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#ffffff';
+    rrPath(ctx, 36, 36, W - 72, H - 72, 30); ctx.fill();
+    ctx.strokeStyle = '#ddd7c8'; ctx.lineWidth = 2;
+    rrPath(ctx, 36, 36, W - 72, H - 72, 30); ctx.stroke();
+    ctx.save();
+    rrPath(ctx, 36, 36, W - 72, H - 72, 30); ctx.clip();
+    ctx.fillStyle = '#0f6e78';
+    ctx.fillRect(36, 36, W - 72, 16);
+    ctx.restore();
+
+    ctx.fillStyle = '#0f6e78';
+    ctx.font = '700 28px ' + FONT;
+    ctx.fillText('Hanol・16タイプ 学習スタイルカード', 84, 122);
+
+    ctx.fillStyle = '#0f6e78';
+    ctx.font = '900 150px ' + FONT;
+    ctx.fillText(state.code, 80, 300);
+
+    ctx.fillStyle = '#1b2a2f';
+    fitFont(ctx, t.name, 912, 78, '800');
+    ctx.fillText(t.name, 84, 404);
+
+    ctx.fillStyle = '#33424a';
+    ctx.font = '500 36px ' + FONT;
+    var lines = wrapLines(ctx, t.summary, 912), i, y = 470;
+    for (i = 0; i < Math.min(lines.length, 4); i += 1) { ctx.fillText(lines[i], 84, y); y += 52; }
+
+    ctx.strokeStyle = '#ddd7c8'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(84, 700); ctx.lineTo(W - 84, 700); ctx.stroke();
+
+    ctx.fillStyle = '#0f6e78';
+    ctx.font = '800 34px ' + FONT;
+    ctx.fillText('強み', 84, 760);
+
+    ctx.fillStyle = '#1b2a2f';
+    ctx.font = '600 38px ' + FONT;
+    var sl = wrapLines(ctx, t.strength, 912), sy = 820;
+    for (i = 0; i < Math.min(sl.length, 4); i += 1) { ctx.fillText(sl[i], 84, sy); sy += 54; }
+
+    ctx.fillStyle = '#6d7a7f';
+    ctx.font = '500 27px ' + FONT;
+    ctx.fillText('面談前に、お子さまの学習スタイルを30秒で確認できるカードです。', 84, 1050);
+
+    /* Free-plan source badge line: shrink font to keep one line */
+    var srcTxt = '16タイプ学習スタイル診断カード・Hanol（無料版）';
+    var sfs = 24;
+    ctx.font = '600 ' + sfs + 'px ' + FONT;
+    while (ctx.measureText(srcTxt).width > (W - 84 * 2) && sfs > 13) { sfs -= 1; ctx.font = '600 ' + sfs + 'px ' + FONT; }
+    ctx.fillStyle = '#6d7a7f';
+    ctx.fillText(srcTxt, 84, H - 70);
+  }
+
+  function drawProCard(cv, ctx, t) {
+    var W = 1080, M = 76, i, j;
+    var mcv = document.createElement('canvas'); mcv.width = W; mcv.height = 10;
+    var mc = mcv.getContext('2d');
+    mc.font = '500 32px ' + FONT;
+    var lines = wrapLines(mc, t.summary, W - M * 2);
+    mc.font = '500 30px ' + FONT;
+    var dLines = wrapLines(mc, t.danger, W - M * 2 - 56);
+    var rLines = [], rCount = t.rx.length, totalRxLines = 0;
+    for (i = 0; i < rCount; i += 1) {
+      var one = wrapLines(mc, '· ' + t.rx[i], W - M * 2 - 64);
+      rLines.push(one); totalRxLines += one.length;
+    }
+    var by = 560;
+    var yBox = by + 86;
+    var dH = 70 + dLines.length * 44 + 26;
+    var rBox = yBox + dH + 22;
+    var rH = 70 + totalRxLines * 44 + (rCount - 1) * 14 + 26;
+    var sBox = rBox + rH + 22;
+    var H = sBox + 132 + 92;
+    cv.width = W; cv.height = H;
+    ctx.textBaseline = 'alphabetic';
+
+    var g = ctx.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, '#0f6e78'); g.addColorStop(1, '#083d45');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.globalAlpha = 0.08; ctx.fillStyle = '#ffffff';
+    ctx.beginPath(); ctx.arc(930, 110, 280, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(110, H - 130, 320, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = 1;
+
+    ctx.fillStyle = 'rgba(255,255,255,.82)';
+    ctx.font = '600 28px ' + FONT;
+    ctx.fillText('Hanol・保護者面談 要約カード', M, 104);
+    ctx.textAlign = 'right';
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 30px ' + FONT;
+    ctx.fillText('PRO', W - M, 104);
+    ctx.textAlign = 'left';
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 150px ' + FONT;
+    ctx.fillText(state.code, M - 6, 262);
+
+    fitFont(ctx, t.name, W - M * 2, 74, '800');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(t.name, M, 352);
+
+    ctx.fillStyle = 'rgba(255,255,255,.94)';
+    ctx.font = '500 32px ' + FONT;
+    var y = 410;
+    for (i = 0; i < Math.min(lines.length, 3); i += 1) { ctx.fillText(lines[i], M, y); y += 46; }
+
+    /* Strength box */
+    ctx.fillStyle = 'rgba(255,255,255,.13)';
+    rrPath(ctx, M - 8, by - 54, W - (M - 8) * 2, 112, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('強み', M + 20, by - 10);
+    ctx.fillStyle = '#ffffff';
+    fitFont(ctx, t.strength, W - M * 2 - 40, 33, '600');
+    ctx.fillText(t.strength, M + 20, by + 36);
+
+    /* Risk box */
+    ctx.fillStyle = 'rgba(255,255,255,.1)';
+    rrPath(ctx, M - 8, yBox, W - (M - 8) * 2, dH, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('冬休みの落とし穴', M + 20, yBox + 44);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '500 30px ' + FONT;
+    var dy = yBox + 88;
+    for (i = 0; i < dLines.length; i += 1) { ctx.fillText(dLines[i], M + 20, dy); dy += 44; }
+
+    /* Weekly plan box */
+    ctx.fillStyle = 'rgba(255,255,255,.1)';
+    rrPath(ctx, M - 8, rBox, W - (M - 8) * 2, rH, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('週間学習処方', M + 20, rBox + 44);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '500 30px ' + FONT;
+    var ry = rBox + 88;
+    for (i = 0; i < rCount; i += 1) {
+      for (j = 0; j < rLines[i].length; j += 1) { ctx.fillText(rLines[i][j], M + 20, ry); ry += 44; }
+      ry += 14;
+    }
+
+    /* Class/time box */
+    var sv = slotValues(t);
+    ctx.fillStyle = 'rgba(255,255,255,.13)';
+    rrPath(ctx, M - 8, sBox, W - (M - 8) * 2, 132, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('おすすめクラス・時間割', M + 20, sBox + 44);
+    ctx.fillStyle = '#ffffff';
+    fitFont(ctx, sv.line, W - M * 2 - 40, 33, '600');
+    ctx.fillText(sv.line, M + 20, sBox + 96);
+
+    ctx.fillStyle = 'rgba(255,255,255,.72)';
+    ctx.font = '500 26px ' + FONT;
+    ctx.fillText('学習習慣チェック用の参考ツール・医学的／心理的診断ではありません・入塾・受講を強制しません', M, H - 54);
+  }
+
+  function downloadPng() {
+    var t = currentType();
+    var pm = $('pngMsg');
+    if (!t) { if (pm) { pm.textContent = '先に16タイプ診断を終えてください。'; } return; }
+    drawCard();
+    var cv = $('cardCv');
+    if (!cv) { return; }
+    var name = 'director-rx-card-' + state.code + (state.isPro ? '-pro' : '-free') + '.png';
+    track('rx_png', { plan: state.isPro ? 'pro' : 'free', type: state.code });
+    function fallback() {
+      try {
+        var a2 = document.createElement('a');
+        a2.href = cv.toDataURL('image/png');
+        a2.download = name;
+        document.body.appendChild(a2); a2.click(); a2.remove();
+      } catch (e) { if (pm) { pm.textContent = 'PNG保存に対応していないブラウザです。'; } }
+    }
+    try {
+      if (cv.toBlob) {
+        cv.toBlob(function (blob) {
+          if (!blob) { fallback(); return; }
+          var a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = name;
+          document.body.appendChild(a); a.click();
+          setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+        }, 'image/png');
+      } else { fallback(); }
+    } catch (e2) { fallback(); }
+    if (pm) {
+      pm.textContent = state.isPro
+        ? 'PNGを保存しました。Proカードは下部の出典バッジを入れず、PRO表記にします。'
+        : 'PNGを保存しました。無料版カードの下部にはツール名1行が入ります。';
+    }
+    var po = $('pngOffer');
+    if (po) { po.hidden = state.isPro; }
+  }
+
+  /* ===== SHA-256 (crypto.subtle first, pure-JS fallback) ===== */
+  function sha256Hex(str) {
+    if (window.crypto && window.crypto.subtle && typeof TextEncoder !== 'undefined') {
+      return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function (buf) {
+        var arr = new Uint8Array(buf), out = '', i;
+        for (i = 0; i < arr.length; i += 1) { out += ('0' + arr[i].toString(16)).slice(-2); }
+        return out;
+      }).catch(function () { return sha256Simple(str); });
+    }
+    return Promise.resolve(sha256Simple(str));
+  }
+  function sha256Simple(ascii) {
+    var H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+    var K = [0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2];
+    var bytes = [], i, off, w, sh;
+    for (i = 0; i < ascii.length; i += 1) { bytes.push(ascii.charCodeAt(i) & 255); }
+    var bitLen = ascii.length * 8;
+    bytes.push(0x80);
+    while (bytes.length % 64 !== 56) { bytes.push(0); }
+    for (sh = 56; sh >= 0; sh -= 8) { bytes.push((bitLen / Math.pow(2, sh)) & 255); }
+    function rrot(v, a) { return (v >>> a) | (v << (32 - a)); }
+    for (off = 0; off < bytes.length; off += 64) {
+      w = new Array(64);
+      for (i = 0; i < 16; i += 1) {
+        w[i] = (bytes[off + i * 4] << 24) | (bytes[off + i * 4 + 1] << 16) | (bytes[off + i * 4 + 2] << 8) | bytes[off + i * 4 + 3];
+      }
+      for (i = 16; i < 64; i += 1) {
+        var s0 = rrot(w[i - 15], 7) ^ rrot(w[i - 15], 18) ^ (w[i - 15] >>> 3);
+        var s1 = rrot(w[i - 2], 17) ^ rrot(w[i - 2], 19) ^ (w[i - 2] >>> 10);
+        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
+      }
+      var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+      for (i = 0; i < 64; i += 1) {
+        var S1 = rrot(e, 6) ^ rrot(e, 11) ^ rrot(e, 25);
+        var ch = (e & f) ^ (~e & g);
+        var t1 = (h + S1 + ch + K[i] + w[i]) | 0;
+        var S0 = rrot(a, 2) ^ rrot(a, 13) ^ rrot(a, 22);
+        var maj = (a & b) ^ (a & c) ^ (b & c);
+        var t2 = (S0 + maj) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0;
+      H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+    }
+    var out = '';
+    for (i = 0; i < 8; i += 1) { out += ('00000000' + (H[i] >>> 0).toString(16)).slice(-8); }
+    return out;
+  }
+
+  /* ===== Pro license key ===== */
+  function normalizeKey(raw) {
+    var s = String(raw || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (s.length !== 12 || s.indexOf('RX16') !== 0) { return null; }
+    return 'RX16-' + s.slice(4, 8) + '-' + s.slice(8, 12);
+  }
+  function hashKnown(h) {
+    if (!h) { return false; }
+    h = String(h).toLowerCase();
+    for (var i = 0; i < PRO_HASHES.length; i += 1) {
+      if (String(PRO_HASHES[i]).toLowerCase() === h) { return true; }
+    }
+    return false;
+  }
+  function initProState() {
+    try {
+      var h = localStorage.getItem(LS_KEY);
+      if (h && hashKnown(h)) { state.isPro = true; }
+    } catch (e) {}
+  }
+  function applyKey() {
+    var msg = $('keyMsg');
+    var inp = $('keyInput');
+    var norm = normalizeKey(inp ? inp.value : '');
+    if (!norm) {
+      if (msg) { msg.className = 'msg err on'; msg.textContent = '形式が正しくありません。RX16-XXXX-XXXX（12文字）の形式で入力してください。'; }
+      track('rx_unlock_action', { action: 'key_fail', reason: 'format' });
+      return;
+    }
+    if (PRO_HASHES.length === 0) {
+      if (msg) { msg.className = 'msg warn on'; msg.textContent = 'このページにはまだ認証キーが登録されていません。キー一覧の反映後、同じキーでもう一度お試しください。'; }
+      track('rx_unlock_action', { action: 'key_fail', reason: 'empty_hashes' });
+      return;
+    }
+    sha256Hex(norm).then(function (h) {
+      if (hashKnown(h)) {
+        try { localStorage.setItem(LS_KEY, h); } catch (e) {}
+        state.isPro = true;
+        if (msg) { msg.className = 'msg ok on'; msg.textContent = '認証キーを確認しました。ロックされた3種（A4処方箋・反論スクリプト・Proカード）が開き、このブラウザに保存されます。'; }
+        track('rx_unlock_action', { action: 'key_success' });
+        refreshProUI();
+      } else {
+        if (msg) { msg.className = 'msg err on'; msg.textContent = '登録されていない認証キーです。キーをもう一度ご確認ください。'; }
+        track('rx_unlock_action', { action: 'key_fail', reason: 'not_found' });
+      }
+    });
+  }
+  function resetKey() {
+    try { localStorage.removeItem(LS_KEY); } catch (e) {}
+    state.isPro = false;
+    var msg = $('keyMsg');
+    if (msg) { msg.className = 'msg on'; msg.textContent = '解除状態を消しました。ロックされた3種が再び閉じます。'; }
+    var inp = $('keyInput'); if (inp) { inp.value = ''; }
+    track('rx_unlock_action', { action: 'reset' });
+    refreshProUI();
+  }
+
+  /* ===== Init ===== */
+  function init() {
+    initProState();
+    refreshProUI();
+    var ctaBuy = $('ctaBuy');
+    if (ctaBuy) {
+      if (CFG.buyUrl) { ctaBuy.href = CFG.buyUrl; ctaBuy.target = '_blank'; ctaBuy.rel = 'noopener'; } else { ctaBuy.href = '#unlockBar'; }
+      ctaBuy.addEventListener('click', function () { track('rx_unlock_action', { action: CFG.buyUrl ? 'cta_buy' : 'cta_anchor' }); });
+    }
+
+    if ($('inAppWarn') && /LINE|KAKAOTALK|NAVER|Instagram|FBAN|FBAV/i.test(navigator.userAgent || '')) {
+      $('inAppWarn').classList.add('on');
+    }
+
+    var bs = $('btnStart');
+    if (bs) { bs.addEventListener('click', startQuiz); }
+    var bsam = $('btnSample');
+    if (bsam) { bsam.addEventListener('click', previewSample); }
+
+    var qo = $('qOpts');
+    if (qo) {
+      qo.addEventListener('click', function (e) {
+        var t = e.target;
+        while (t && t.getAttribute && !t.getAttribute('data-v') && !t.getAttribute('data-tie')) { t = t.parentNode; }
+        if (!t || !t.getAttribute) { return; }
+        var tie = t.getAttribute('data-tie');
+        if (tie !== null && state.stage === 'tie') {
+          state.ties[state.tieAxis] = Number(tie);
+          var d = nextTieNeeded();
+          if (d >= 0) { state.tieAxis = d; renderTie(d); } else { finishResult(); }
+          return;
+        }
+        var v = t.getAttribute('data-v');
+        if (v !== null && state.stage === 'quiz') {
+          state.answers[state.qi] = Number(v);
+          state.qi += 1;
+          if (state.qi >= QUESTIONS.length) { afterQuiz(); } else { renderQuiz(); }
+        }
+      });
+    }
+
+    var bp = $('btnPrev');
+    if (bp) {
+      bp.addEventListener('click', function () {
+        if (state.stage === 'quiz' && state.qi > 0) { state.qi -= 1; renderQuiz(); }
+        else if (state.stage === 'tie') { state.stage = 'quiz'; state.qi = QUESTIONS.length - 1; renderQuiz(); }
+      });
+    }
+    var bq = $('btnQuit');
+    if (bq) {
+      bq.addEventListener('click', function () {
+        state.stage = 'idle'; state.qi = 0; state.answers = []; state.ties = {}; state.code = null; state.axes = null;
+        var qs = $('quizSection'); if (qs) { qs.hidden = true; }
+        var rs = $('resultSection'); if (rs) { rs.hidden = true; }
+        clearRxData(); clearObjData();
+        scrollToEl($('hero'));
+      });
+    }
+    var br = $('btnRestart');
+    if (br) { br.addEventListener('click', startQuiz); }
+
+    var bprint = $('btnPrint');
+    if (bprint) {
+      bprint.addEventListener('click', function () {
+        if (!state.isPro) { goUnlock(); return; }
+        try { window.print(); } catch (e) {}
+      });
+    }
+
+    var bpng = $('btnPng');
+    if (bpng) { bpng.addEventListener('click', downloadPng); }
+
+    var bu = $('btnUnlock');
+    if (bu) { bu.addEventListener('click', applyKey); }
+    var ki = $('keyInput');
+    if (ki) { ki.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); applyKey(); } }); }
+    var bres = $('btnReset');
+    if (bres) { bres.addEventListener('click', resetKey); }
+
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      while (t && t.getAttribute && !t.getAttribute('data-to-unlock')) { t = t.parentNode; }
+      if (t && t.getAttribute && t.getAttribute('data-to-unlock')) { goUnlock(); }
+    });
+
+    var ids = ['rxAcademy', 'rxClass', 'rxTime'];
+    ids.forEach(function (id) {
+      var el = $(id);
+      if (el) { el.addEventListener('input', function () { if (state.isPro && state.stage === 'result') { drawCard(); } }); }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  /* Test/debug hooks (read-only + type data) */
+  window.__DIRECTOR_RX__ = {
+    buyUrl: function () { return CFG.buyUrl; },
+    isPro: function () { return state.isPro; },
+    proHashCount: function () { return PRO_HASHES.length; },
+    normalizeKey: normalizeKey,
+    sha256Hex: sha256Hex,
+    hashKnown: hashKnown,
+    state: function () { return { stage: state.stage, qi: state.qi, code: state.code }; },
+    typeCodes: function () { return Object.keys(TYPES); },
+    getType: function (code) { return TYPES[code] || null; },
+    lockedCount: function () { var a = document.querySelectorAll('.locked-wrap'), n = 0, i; for (i = 0; i < a.length; i += 1) { if (!a[i].hidden) { n += 1; } } return n; },
+    slotValues: function () { var t = currentType(); return t ? slotValues(t) : null; }
+  };
+})();
+</script>
+</body>
+</html>

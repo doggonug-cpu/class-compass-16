@@ -1,0 +1,1671 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>補習班・家教專用 16型學習風格診斷與家長諮詢處方箋 | Hanol</title>
+<meta name="description" content="和孩子一起完成 12 題檢查，就會整理成 16 型其中一種。免費結果包含型別名稱、一句話摘要、優點 1 行。家長面談現場可直接交給家長的 A4 1 頁學習處方箋、家長疑問回應腳本 3 組、LINE 分享用摘要卡 PNG，輸入 Pro 授權碼即可開啟。免登入、只在瀏覽器內處理。">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0f6e78">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hanol">
+<meta property="og:title" content="補習班・家教專用 16型學習風格診斷與家長諮詢處方箋">
+<meta property="og:description" content="用 12 題整理孩子的 16 型學習風格，產出諮詢用 A4 處方箋、家長疑問回應腳本、LINE 摘要卡的免費診斷工具。">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f6e78'/%3E%3Ctext x='32' y='44' font-size='30' text-anchor='middle' fill='%23fff' font-family='sans-serif' font-weight='700'%3ERx%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#f2efe7;color:#1b2a2f;font-family:'PingFang TC','Microsoft JhengHei','Noto Sans TC','Heiti TC',system-ui,sans-serif;line-height:1.55;letter-spacing:-.01em;overflow-wrap:anywhere}
+button{font:inherit;cursor:pointer}
+a{color:inherit}
+img,canvas,input{max-width:100%}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;max-width:1000px;margin:0 auto;padding:14px 16px 6px;font-size:14px}
+.top a{text-decoration:none;color:#5c6b70}
+.top a:hover{color:#1b2a2f}
+.top-brand{color:#0f6e78;font-weight:700}
+.inapp{display:none;background:#fff4d6;border:1px solid #e6c26a;color:#5a4310;border-radius:12px;padding:10px 12px;font-size:13.5px;line-height:1.5;margin:10px 0 0}
+.inapp.on{display:block}
+.hero{padding:18px 0 6px}
+.hero-badge{display:inline-block;background:#e3f0ee;color:#0f6e78;border:1px solid #b9dcd8;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:600}
+h1{font-size:clamp(26px,4.4vw,40px);line-height:1.24;margin:14px 0 10px;letter-spacing:-.025em}
+.sub{color:#4d5c62;font-size:15px;margin:0 0 14px;max-width:840px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.note{color:#5c6b70;font-size:13px;margin:12px 0 0}
+.note strong{color:#1b2a2f}
+.jump{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.jump a{text-decoration:none;border:1px solid #d8d2c4;background:#fff;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;color:#4d5c62}
+.jump a:hover{border-color:#0f6e78;color:#0f6e78}
+.card{background:#fff;border:1px solid #ddd7c8;border-radius:16px;padding:18px;margin-top:16px}
+.card h2{font-size:20px;margin:0 0 6px;letter-spacing:-.01em}
+.card h3{font-size:17px;margin:0 0 6px;letter-spacing:-.01em}
+.card-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.lead{font-size:13.5px;color:#4d5c62;margin:0 0 12px}
+.hint{font-size:12.5px;color:#6d7a7f;margin:8px 0 0}
+.chip{display:inline-block;font-size:11.5px;font-weight:700;padding:2px 9px;border-radius:999px;border:1px solid #ddd7c8;background:#f2efe7;color:#4d5c62;white-space:nowrap}
+.chip.pro{background:#e3f0ee;color:#0f6e78;border-color:#b9dcd8}
+.chip.lock{background:#fbeceb;color:#9c2b23;border-color:#f0cfcc}
+.is-pro .chip.lock{background:#e3f0ee;color:#0f6e78;border-color:#b9dcd8}
+.btn{border:1px solid #d8d2c4;background:#fff;border-radius:12px;padding:10px 15px;font-size:14.5px;font-weight:600;color:#1b2a2f;text-decoration:none;display:inline-block}
+.btn:hover{border-color:#0f6e78}
+.btn.primary{background:#0f6e78;border-color:#0f6e78;color:#fff}
+.btn.primary:hover{background:#0a545c}
+.btn.small{padding:7px 11px;font-size:13px;border-radius:10px}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.msg{font-size:13px;margin:8px 0 0;min-height:18px}
+.msg.err{color:#a3291e}
+.msg.ok{color:#0f6e78}
+.msg.warn{color:#8a5a00}
+/* quiz */
+.quiz{padding-top:16px}
+.qtop{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px;font-size:13.5px;color:#4d5c62;font-weight:600}
+.bar{height:8px;background:#e4dfd2;border-radius:5px;overflow:hidden;margin-bottom:22px}
+.bar i{display:block;height:100%;background:#0f6e78;border-radius:5px;transition:width .2s ease}
+.q{font-size:clamp(20px,4.8vw,28px);font-weight:800;line-height:1.42;min-height:2.9em;margin:0 0 16px;letter-spacing:-.02em}
+.opts{display:grid;gap:8px}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid #d8d2c4;background:#fff;color:#1b2a2f;border-radius:12px;padding:13px 16px;min-height:52px;font-size:15.5px;font-weight:600}
+.opt:hover{border-color:#0f6e78}
+.opt.sel{border-color:#0f6e78;background:#e3f0ee}
+.opts.two .opt{text-align:center}
+.qnav{display:flex;justify-content:space-between;align-items:center;margin-top:14px;gap:10px}
+.ghost{border:none;background:transparent;color:#5c6b70;font-size:13.5px;padding:10px 4px;min-height:44px;font-weight:600}
+/* result */
+.eyebrow{font-size:12.5px;color:#6d7a7f;font-weight:700;letter-spacing:.02em;margin:0 0 8px}
+.result-hero{background:linear-gradient(145deg,#0f6e78,#0a4c55);color:#fff;border-radius:18px;padding:24px 22px 22px;box-shadow:0 10px 30px rgba(12,60,60,.14)}
+.result-hero .code{font-size:2.1rem;font-weight:800;letter-spacing:.12em;opacity:.9;line-height:1}
+.result-hero h2{font-size:clamp(24px,5vw,34px);font-weight:800;margin:6px 0 8px;letter-spacing:-.02em;line-height:1.25}
+.result-hero .sumline{margin:0;font-size:15.5px;opacity:.95}
+.result-hero .strength{margin:14px 0 0;background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;font-size:15px}
+.result-hero .strength .k{display:inline-block;font-size:11.5px;font-weight:800;background:#ffd18c;color:#3a2a05;border-radius:6px;padding:2px 7px;margin-right:8px}
+.result-hero .free-note{margin:12px 0 0;font-size:12.5px;opacity:.85}
+/* locked */
+.locked-wrap{position:relative;border:1px dashed #d8d2c4;border-radius:12px;overflow:hidden;background:#fbfaf6}
+.locked-blur{padding:14px 16px;filter:blur(4px);pointer-events:none;user-select:none;-webkit-user-select:none}
+.skel{height:12px;border-radius:6px;background:#dcd6c8;margin:8px 0}
+.w90{width:90%}.w75{width:75%}.w60{width:60%}.w100{width:100%}
+.ph{font-size:13px;color:#5c6b70;margin:10px 0 0}
+.lock-ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:16px;background:linear-gradient(180deg,rgba(242,239,231,.25) 0%,rgba(242,239,231,.9) 65%,#fbfaf6 100%)}
+.lock-ico{font-size:24px}
+.lock-ov p{margin:0;font-size:13px;color:#33424a}
+.locked-card .rx-body{margin-top:10px}
+/* A4 sheet */
+.rx-sheet{background:#fff;border:1px solid #d8d2c4;border-radius:10px;padding:22px 24px;max-width:780px;margin:0 auto}
+.rx-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-start;gap:8px;border-bottom:2px solid #0f6e78;padding-bottom:8px}
+.rx-brandline{font-size:11.5px;color:#0f6e78;font-weight:700;letter-spacing:.02em}
+.rx-title{font-size:22px;margin:2px 0 0;letter-spacing:-.02em}
+.rx-codebox{text-align:right}
+.rx-codebox .rx-code{display:inline-block;font-size:20px;font-weight:800;letter-spacing:.1em;color:#fff;background:#0f6e78;border-radius:8px;padding:2px 10px}
+.rx-codebox .rx-tname{display:block;font-size:13px;font-weight:700;margin-top:4px}
+.rx-meta{display:flex;flex-wrap:wrap;gap:14px;margin:10px 0 0;font-size:12.5px;color:#4d5c62}
+.rx-meta label{display:flex;align-items:center;gap:6px;font-weight:600}
+.rx-in{border:none;border-bottom:1px solid #8a9599;background:transparent;font:inherit;font-size:13px;padding:2px 4px;min-width:120px;color:#1b2a2f}
+.rx-type{margin:10px 0 0}
+.rx-type p{margin:2px 0 0;font-size:13px}
+.rx-type .rx-strength{font-weight:700}
+.rx-axes{display:grid;grid-template-columns:repeat(2,1fr);gap:8px 18px;margin:10px 0 0}
+.rx-axis .rx-axis-head{display:flex;justify-content:space-between;gap:8px;font-size:11px;color:#4d5c62;font-weight:600}
+.rx-axis .rx-axis-bar{height:7px;background:#e4dfd2;border-radius:4px;overflow:hidden;margin-top:3px}
+.rx-axis .rx-axis-bar i{display:block;height:100%;background:#0f6e78;border-radius:4px}
+.rx-sec{margin:12px 0 0;padding-top:8px;border-top:1px solid #e4dfd2}
+.rx-sec h3{font-size:13.5px;margin:0 0 4px;color:#0f6e78}
+.rx-sec p{margin:0;font-size:13px;line-height:1.55}
+.rx-sec ol{margin:0;padding-left:20px;font-size:13px;line-height:1.6}
+.rx-sec ol li{margin:2px 0}
+.rx-slot{display:flex;flex-wrap:wrap;gap:10px}
+.rx-slot label{display:flex;align-items:center;gap:6px;font-size:12.5px;font-weight:600;color:#4d5c62}
+.rx-slot .rx-in{min-width:170px}
+.rx-foot{margin:12px 0 0;padding-top:8px;border-top:1px solid #e4dfd2;font-size:11px;color:#6d7a7f}
+/* objection */
+.obj-list{display:grid;gap:10px;margin-top:10px}
+.obj-row{border:1px solid #ddd7c8;border-radius:12px;padding:12px 14px;background:#fbfaf6}
+.obj-q,.obj-a{font-size:13.5px;line-height:1.55}
+.obj-q{color:#33424a}
+.obj-a{margin-top:6px;padding-top:6px;border-top:1px dashed #ddd7c8;color:#1b2a2f;font-weight:600}
+.who{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 6px;margin-right:7px;vertical-align:1px}
+.obj-q .who{background:#e4dfd2;color:#4d5c62}
+.obj-a .who{background:#e3f0ee;color:#0f6e78}
+/* png */
+.png-box{margin-top:10px;border:1px solid #ddd7c8;border-radius:12px;overflow:hidden;background:#f2efe7}
+#cardCv{display:block;width:100%;height:auto}
+/* notice / unlock */
+.notice{background:#fbfaf6;border:1px solid #ddd7c8;border-radius:14px;padding:14px 16px;margin-top:16px;font-size:13.5px;color:#33424a}
+.notice h3{margin:0 0 6px;font-size:15px;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.state-chip{font-size:12px;font-weight:700;color:#9c2b23;background:#fbeceb;border:1px solid #f0cfcc;border-radius:999px;padding:2px 9px}
+.notice.unlocked .state-chip{color:#0f6e78;background:#e3f0ee;border-color:#b9dcd8}
+.notice p{margin:6px 0 0}
+.unlockbar{border:1px solid #ddd7c8;border-radius:14px;padding:14px 16px;background:#fff;margin-top:14px}
+.unlockbar h3{font-size:16px;margin:0 0 4px}
+.unlockbar .inrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.unlockbar input{flex:1 1 200px;border:1px solid #d8d2c4;border-radius:10px;padding:10px 12px;font:inherit;font-size:14.5px;letter-spacing:.04em;text-transform:uppercase;background:#fff;color:#1b2a2f}
+.unlockbar input:focus{outline:2px solid #9fd0d4;outline-offset:1px;border-color:#0f6e78}
+.offer{margin-top:10px;border:1px solid #cfe0de;background:#eef7f6;border-radius:12px;padding:12px 14px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;justify-content:space-between}
+.offer p{margin:0;font-size:13px;color:#1f4b50;flex:1 1 240px}
+.offer a.btn{text-decoration:none;display:inline-block}
+.rx-note{margin:6px 0 0;font-size:12px;color:#0f6e78;font-weight:600}
+.pro-badge{display:none;border:1px solid #b9dcd8;background:#e3f0ee;color:#0f6e78;border-radius:12px;padding:10px 12px;font-size:13.5px;font-weight:600;margin-top:10px}
+.pro-badge.on{display:block}
+.foot{margin-top:24px;font-size:12.5px;color:#6d7a7f;line-height:1.6}
+.foot p{margin:4px 0 0}
+@media(max-width:600px){
+  .card{padding:14px}
+  .rx-sheet{padding:16px 14px}
+  .rx-axes{grid-template-columns:1fr}
+  .btn{padding:9px 12px;font-size:14px}
+  .rx-in{min-width:110px}
+  .rx-slot .rx-in{min-width:130px}
+}
+@media print{
+  @page{size:A4;margin:10mm}
+  html,body{background:#fff!important}
+  .wrap{max-width:none!important;padding:0!important;margin:0!important}
+  body > header.top, .wrap > *:not(#resultSection){display:none!important}
+  #resultSection > *:not(#rxCard){display:none!important}
+  #rxCard{border:none!important;border-radius:0!important;padding:0!important;margin:0!important;background:#fff!important}
+  #rxCard > *:not(#rxBody){display:none!important}
+  #rxBody > .btnrow{display:none!important}
+  #rxSheet{max-width:none!important;width:100%!important;margin:0!important;padding:0!important;border:none!important;border-radius:0!important}
+  #rxSheet .rx-in{border-bottom:1px solid #333}
+  #rxSheet .rx-sec,#rxSheet .rx-head{border-color:#333}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <a href="./">← Hanol</a>
+  <span class="top-brand">Hanol · 家長諮詢 3 分鐘 學習處方箋</span>
+</header>
+<div class="wrap">
+  <div class="inapp" id="inAppWarn" role="note"><strong>在 LINE 或 Messenger 內建瀏覽器開啟時，可能會無法儲存 PNG 或列印。</strong>請點右上角 ⋯ 選擇「用其他瀏覽器開啟（Chrome／Safari）」。</div>
+
+  <section class="hero" id="hero">
+    <span class="hero-badge">面談 3 分鐘 · 12 題 · 免登入 · 只在瀏覽器內處理</span>
+    <h1>家長諮詢 3 分鐘，<br>孩子的學習風格「諮詢處方箋」</h1>
+    <p class="sub">和孩子一起完成 12 題，就會整理成 16 型其中一種。免費結果包含型別名稱、一句話摘要、優點 1 行。面談現場可直接交給家長的 <strong>A4 1 頁學習處方箋</strong>、<strong>家長疑問回應腳本 3 組</strong>、<strong>LINE 分享用摘要卡 PNG</strong>，輸入 Pro 授權碼就會開啟。</p>
+    <div class="hero-actions">
+      <button type="button" class="btn primary" id="btnStart">開始 16 型檢查（30 秒）</button>
+      <button type="button" class="btn" id="btnSample" title="1 秒預覽 ARLP 範例結果" aria-label="1 秒預覽 ARLP 範例結果">1 秒預覽 ARLP 範例結果</button>
+      <a class="btn" href="#unlockBar">輸入 Pro 授權碼</a>
+    </div>
+    <p class="note"><strong>本工具是檢查學習習慣的參考工具，不是醫療或心理診斷。不會強迫報名或上課。</strong></p>
+    <nav class="jump" aria-label="頁內連結">
+      <a href="#quizSection">1 16 型檢查</a>
+      <a href="#rxCard">2 A4 學習處方箋</a>
+      <a href="#objCard">3 家長疑問回應腳本</a>
+      <a href="#pngCard">4 LINE 摘要卡</a>
+      <a href="#unlockBar">輸入 Pro 授權碼</a>
+    </nav>
+  </section>
+
+  <section class="card quiz" id="quizSection" hidden>
+    <div class="qtop"><span id="qProgress">1 / 12</span><span class="chip" id="qMode">16 型學習風格檢查</span></div>
+    <div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="12" aria-valuenow="0" id="qBarWrap"><i id="qBar" style="width:0%"></i></div>
+    <p class="q" id="qText" aria-live="polite"></p>
+    <div class="opts" id="qOpts"></div>
+    <div class="qnav">
+      <button type="button" class="ghost" id="btnPrev">← 上一題</button>
+      <button type="button" class="ghost" id="btnQuit">回到首頁</button>
+    </div>
+    <p class="hint" id="qHint">沒有標準答案。請選孩子平常最接近的樣子。</p>
+  </section>
+
+  <section id="resultSection" hidden>
+    <div class="result-hero" id="resultHero">
+      <p class="eyebrow">孩子的學習風格 · 16 型結果</p>
+      <div class="code" id="resCode">ARLP</div>
+      <h2 id="resName">型別名稱</h2>
+      <p class="sumline" id="resSummary">一句話摘要</p>
+      <div class="strength"><span class="k">優點</span><span id="resStrength">優點 1 行</span></div>
+      <p class="free-note">免費結果包含型別名稱、一句話摘要、優點 1 行。下方的處方箋・腳本・Pro 卡，輸入 Pro 授權碼就會開啟。</p>
+    </div>
+
+    <section class="card" id="pngCard">
+      <div class="card-head">
+        <h3>面談後可直接用 LINE 傳送的摘要卡 PNG</h3>
+        <span class="chip" id="chipPng">免費預覽</span>
+      </div>
+      <p class="lead">面談結束後可直接傳到 LINE 的摘要卡（1080px）。免費版下方會有工具名稱 1 行，解除 Pro 後會移除下方標記並加上 PRO 字樣。</p>
+      <div class="png-box"><canvas id="cardCv" width="1080" height="1350" aria-label="LINE 摘要卡預覽"></canvas></div>
+      <div class="btnrow">
+        <button type="button" class="btn primary" id="btnPng">儲存摘要卡 PNG</button>
+        <span class="hint" id="pngMsg" role="status"></span>
+      </div>
+      <div class="offer" id="pngOffer" hidden>
+        <p><strong>移除免費卡下方的出處 1 行</strong>，換成包含寒假風險點・每週學習處方・建議班級的 Pro 卡與 A4 面談處方箋嗎？輸入 Pro 授權碼，這個瀏覽器就會立即開啟。</p>
+        <a class="btn small primary" href="#unlockBar">前往輸入 Pro 授權碼</a>
+      </div>
+      <p class="hint" id="pngHint">免費版卡片包含型別名稱、一句話摘要、優點 1 行與下方出處 1 行。</p>
+    </section>
+
+    <section class="card locked-card" id="rxCard">
+      <div class="card-head">
+        <h3>① A4 1 頁 客製學習處方箋</h3>
+        <span class="chip lock" id="chipRx">Pro 鎖定</span>
+      </div>
+      <p class="lead">把這一型的寒假風險點、每週學習處方 3～5 項、建議班級與時段欄位，印成 A4 1 頁。</p>
+      <div class="locked-wrap" id="rxLocked">
+        <div class="locked-blur" aria-hidden="true">
+          <div class="skel w60"></div>
+          <div class="skel w100"></div>
+          <div class="skel w90"></div>
+          <div class="skel w75"></div>
+          <p class="ph">這一型的寒假風險點、每週學習處方、建議班級與時段欄位會出現在這裡。</p>
+        </div>
+        <div class="lock-ov">
+          <div class="lock-ico" aria-hidden="true">🔒</div>
+          <p>填入補習班名稱與建議班級的<strong>A4 面談處方箋</strong>與<strong>家長疑問回應腳本</strong>，輸入 Pro 授權碼就會在這個瀏覽器立即開啟。</p>
+          <button type="button" class="btn small" data-to-unlock="1">輸入 Pro 授權碼</button>
+        </div>
+      </div>
+      <div class="rx-body" id="rxBody" hidden>
+        <div class="rx-sheet" id="rxSheet">
+          <div class="rx-head">
+            <div>
+              <div class="rx-brandline">Hanol · 家長諮詢 3 分鐘 學習處方箋</div>
+              <h2 class="rx-title">寒假 學習處方箋</h2>
+            </div>
+            <div class="rx-codebox"><span class="rx-code" id="rxCode"></span><span class="rx-tname" id="rxTypeName"></span></div>
+          </div>
+          <div class="rx-meta">
+            <label>補習班・教室名稱 <input class="rx-in" id="rxAcademy" type="text" maxlength="30" placeholder="例：○○文理補習班" autocomplete="off"></label>
+            <label>孩子名字 <input class="rx-in" id="rxChild" type="text" maxlength="20" placeholder="例：暱稱或名字" autocomplete="off"></label>
+            <label>面談日期 <input class="rx-in" id="rxDate" type="text" maxlength="20" placeholder="例：2026-12-30" autocomplete="off"></label>
+          </div>
+          <div class="rx-type">
+            <p id="rxTypeSummary"></p>
+            <p class="rx-strength" id="rxStrength"></p>
+          </div>
+          <div class="rx-axes" id="rxAxes"></div>
+          <div class="rx-sec">
+            <h3>1. 寒假漏掉這裡，新學期就會崩盤的點</h3>
+            <p id="rxDanger"></p>
+          </div>
+          <div class="rx-sec">
+            <h3>2. 每週學習處方</h3>
+            <ol id="rxRx"></ol>
+            <p class="rx-note" id="rxHomeNote">每週 1 次上課時，老師會一起確認這張處方的執行狀況。</p>
+          </div>
+          <div class="rx-sec">
+            <h3>3. 建議班級・時段</h3>
+            <div class="rx-slot">
+              <label>建議班級 <input class="rx-in" id="rxClass" type="text" maxlength="30" autocomplete="off"></label>
+              <label>星期・時段 <input class="rx-in" id="rxTime" type="text" maxlength="30" autocomplete="off"></label>
+            </div>
+          </div>
+          <p class="rx-foot">本工具是檢查學習習慣的參考工具，不是醫療或心理診斷。不會強迫報名或上課。</p>
+        </div>
+        <div class="btnrow">
+          <button type="button" class="btn primary" id="btnPrint">列印 A4 處方箋／存成 PDF</button>
+          <span class="hint" id="printMsg">在列印視窗把紙張設為 A4，就只會印出處方箋 1 頁。</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card locked-card" id="objCard">
+      <div class="card-head">
+        <h3>② 家長疑問回應腳本 3 組</h3>
+        <span class="chip lock" id="chipObj">Pro 鎖定</span>
+      </div>
+      <p class="lead">家長面談最常出現的 3 個問題，和班主任可以馬上接著說的 3 句回答。</p>
+      <div class="locked-wrap" id="objLocked">
+        <div class="locked-blur" aria-hidden="true">
+          <div class="skel w75"></div>
+          <div class="skel w100"></div>
+          <div class="skel w60"></div>
+          <div class="skel w90"></div>
+          <p class="ph">家長的 3 個問題與班主任的 3 句回答會出現在這裡。</p>
+        </div>
+        <div class="lock-ov">
+          <div class="lock-ico" aria-hidden="true">🔒</div>
+          <p><strong>家長的 3 個問題與 3 句回答</strong>的回應腳本，輸入 Pro 授權碼就會在這個瀏覽器立即開啟。</p>
+          <button type="button" class="btn small" data-to-unlock="1">輸入 Pro 授權碼</button>
+        </div>
+      </div>
+      <div id="objBody" hidden><div class="obj-list" id="objList"></div></div>
+    </section>
+
+    <div class="btnrow"><button type="button" class="btn" id="btnRestart">重新檢查一次</button></div>
+  </section>
+
+  <section class="notice" id="lockNotice">
+    <h3>免費結果與 Pro 鎖定範圍 <span class="state-chip" id="lockState">免費狀態 · 鎖定 3 項</span></h3>
+    <p><strong>免費體驗包含 16 型檢查，以及型別名稱、一句話摘要、優點 1 行。A4 1 頁學習處方箋、家長疑問回應腳本 3 組、Pro 用摘要卡，輸入 Pro 授權碼就會在這個瀏覽器開啟。</strong></p>
+    <p>免費版摘要卡會有工具名稱 1 行，解除 Pro 時會移除標記並加上 PRO 字樣。回答與輸入值不會傳送到伺服器，只在這個瀏覽器內計算。</p>
+  </section>
+
+  <section class="unlockbar" id="unlockBar">
+    <h3>輸入 Pro 授權碼</h3>
+    <p class="lead">輸入 1 組購買後收到的授權碼，這個瀏覽器鎖定的 3 項（A4 處方箋・回應腳本・Pro 卡）就會立即開啟。（建議使用 Chrome／Safari 等標準瀏覽器；換裝置或清除快取時可重新輸入同一組授權碼）解鎖狀態只會儲存在這個瀏覽器。</p>
+    <div class="inrow">
+      <input id="keyInput" type="text" placeholder="RX16-XXXX-XXXX" autocomplete="off" spellcheck="false" maxlength="20" aria-label="Pro 授權碼">
+      <button class="btn primary small" id="btnUnlock" type="button">套用授權碼</button>
+      <button class="btn small" id="btnReset" type="button" hidden>清除解鎖狀態</button>
+    </div>
+    <p class="msg" id="keyMsg" role="status"></p>
+    <div class="btnrow" id="buyRow"><a class="btn small primary" id="ctaBuy" href="#unlockBar" rel="noopener">取得 Pro 授權碼 →</a></div>
+    <div class="pro-badge" id="proBadge">Pro 已啟用 · A4 處方箋・回應腳本・Pro 卡開啟 · 已移除 PNG 下方標記</div>
+  </section>
+
+  <footer class="foot">
+    <p><strong>本工具是檢查學習習慣的參考工具，不是醫療或心理診斷。不會強迫報名或上課。</strong></p>
+    <p>本工具是 Hanol 為家長面談參考自行製作的 4 軸學習風格學習單，與特定註冊商標的心理測驗無關。輸入的回答不會傳送到伺服器，只在這個瀏覽器內計算。</p>
+    <p>對象：國小・國中補習班・安親班・一對一家教老師與班主任的家長面談 · 品牌：Hanol · v1.0.0 · 免登入 · 只在瀏覽器內處理</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  var TYPES = {
+  "ARLP": {
+    "name": "可靠的計畫班長",
+    "summary": "先開口確認、再動手解題，會訂好標準和順序，把學習確實完成的類型",
+    "strength": "能自己訂計畫，並堅持到最後的執行力",
+    "danger": "把時間都花在排計畫表，卻跳過批改和訂正，就算照計畫坐好，新學期第一個單元錯的題目還是會一直累積。",
+    "rx": [
+      "每天固定同一時間 20 分鐘，只重做前一天的錯題並記錄答對題數；每週 1 次課堂上，老師會一起檢查解題標準",
+      "讀過的文章要出聲念，並用 3 行摘要說出來；每週 1 次課堂上，老師會一起確認有沒有漏掉重點",
+      "每週題量在週一決定，週五不是檢查寫了多少，而是檢查錯了幾題，並在課堂上和老師一起回顧這一週",
+      "新單元分成預習 10 分鐘、上課、複習 10 分鐘，固定進時間表；每週 1 次課堂上，老師會一起確認有沒有做到"
+    ],
+    "obj": [
+      {
+        "q": "孩子在家就會自己排計畫，寒假想讓他休息，不補習可以嗎？",
+        "a": "能自己主動坐下來讀書，是很棒的優勢。不過這類型在家自己讀，最容易漏掉批改和訂正，只要一月這四週來兩次，把訂正標準抓穩，三月開學就會輕鬆很多。週二、週四下午 4:30 和週一、週三晚上 6:30，哪一個時段比較符合孩子的安排？"
+      },
+      {
+        "q": "我再想一下，下週再跟您聯絡。",
+        "a": "那我先把剛剛印出來的 A4 處方箋和 LINE 摘要卡留給您，方便和家人一起看。我先幫您保留名額，明天下午 5 點前再跟您確認一次，可以嗎？"
+      },
+      {
+        "q": "補習費是一筆負擔，我還在考慮。",
+        "a": "不用一次決定整學期，要不要先試一月這四週的習慣養成？照這張處方箋的每週計畫，先做四週的訂正複習，三月開始的進度會輕鬆很多。週二、週四下午 4:30 和週一、週三晚上 6:30，哪一個時段比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "錯題訂正班",
+      "time": "每週2次・週二、週四 16:30"
+    }
+  },
+  "ARLF": {
+    "name": "機靈的臨場行動派",
+    "summary": "先說先做，但要到截止日逼近才會全力投入的臨場型",
+    "strength": "狀況一變就敢馬上嘗試，也能帶動氣氛的行動力",
+    "danger": "寒假沒有截止日，「明天再開始」就會一直重複；新學期作業和段考擠在一起時，很容易直接放棄。",
+    "rx": [
+      "把作業拆成「寫完一題」這種 10 分鐘的小截止日，每天完成一項；每週 1 次課堂上，老師會一起確認有沒有達到",
+      "開始讀書前設定 25 分鐘計時器，響了休息 5 分鐘，這個節奏在每週 2 次的課堂上也照樣練習",
+      "每週五 30 分鐘，把上週的錯題集中重做；每週檢核班時間，老師會一起檢查重做的結果",
+      "把考試日期大字寫在日曆上，從那天往回推標出開始日；課堂上和老師一起確認起跑日"
+    ],
+    "obj": [
+      {
+        "q": "孩子很憑感覺做事，需要有人幫他建立規律，補習會變好嗎？",
+        "a": "憑感覺行動與其說是缺點，不如說是敢馬上嘗試的速度。不過像寒假這種沒有截止日的時間，「明天再開始」會一直重複，新學期考試一擠過來就沒辦法起頭。一月這四週，先來每週檢核班練習 10 分鐘的小截止日好嗎？週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個時段比較適合孩子？"
+      },
+      {
+        "q": "比起讀書，他更愛跟朋友玩，我很擔心。",
+        "a": "能從人身上獲得能量，是這類型很大的優勢。不過寒假一個人待著，開始讀書的時間很容易亂掉，一月先有一個能邊說邊寫的位置會很有幫助。週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個時段幫您安排呢？"
+      },
+      {
+        "q": "聽說別家補習班每個月考很多次試。",
+        "a": "定期考試能帶動動力，這點我理解。不過這類型比起考試次數，重做錯題的次數更容易拉開成績差距，所以週五 30 分鐘的訂正更重要。週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "每週檢核班",
+      "time": "每週2次・週一、週三 18:30"
+    }
+  },
+  "ARHP": {
+    "name": "溫暖的規則守護者",
+    "summary": "先開口、動手做，也會顧到同學的心情，像遵守約定一樣讀書的類型",
+    "strength": "守約定、又會照顧身邊人的責任感",
+    "danger": "忙著照顧同學和弟妹，自己的讀書時間被往後擠，新學期第一次考試就容易說出「明明很努力，分數卻不高」。",
+    "rx": [
+      "每天前 30 分鐘先讀自己的書，再幫別人，把順序寫進時間表；每週 1 次課堂上，老師會一起確認有沒有做到",
+      "幫忙前先確認自己的截止日，訂成規則；上課一開始，和老師把當天的截止日寫成一行",
+      "錯題先自己想一遍，10 分鐘後再看詳解；錯題筆記班時間，老師會一起確認訂正的理由",
+      "每天晚上 10 分鐘，把今天學到的一件事說給家人聽；每週 1 次課堂上，老師會一起確認講得對不對"
+    ],
+    "obj": [
+      {
+        "q": "孩子從小就乖、很聽話，讀書應該也會自己做好吧？",
+        "a": "乖巧又有責任感，是很大的優勢。不過這類型常把自己的事往後放，寒假被幫忙的事一擠，新學期第一次考試的準備就容易延後。「先讀自己的書 30 分鐘」的規則，在錯題筆記班一起訂下來好嗎？週二、週五下午 4:30 和週一、週四晚上 6:30，哪一個時段比較符合孩子的安排？"
+      },
+      {
+        "q": "他花很多時間跟同學相處，讀書時間好像不夠。",
+        "a": "會照顧別人，是這類型很大的力量。不過寒假期間這份心很容易把讀書時間擠掉，一月這四週需要先讀完自己的書，再去幫同學的順序。週二、週五下午 4:30 和週一、週四晚上 6:30，哪一個時段幫您安排呢？"
+      },
+      {
+        "q": "他很聽老師的話，成績會進步嗎？",
+        "a": "聽話、守約定是很棒的態度。不過聽話和弄懂錯在哪裡是兩回事，寒假沒有訂正筆記的習慣，新學期同樣的錯誤很容易再犯。錯題筆記班每週 2 次一起訂正好嗎？週二、週五下午 4:30 和週一、週四晚上 6:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "錯題筆記班",
+      "time": "每週2次・週二、週五 16:30"
+    }
+  },
+  "ARHF": {
+    "name": "炒熱氣氛的活力夥伴",
+    "summary": "先開口、動手做，讀書速度和氣氛、心情有關的類型",
+    "strength": "和大家在一起時能帶起氣氛、分享能量",
+    "danger": "寒假只挑好玩的時候讀書，新學期作業集中在那幾週時，連開始都沒辦法開始。",
+    "rx": [
+      "題本拆成「今天 2 頁」這種小單位，每天在檢查表上打勾；每週 1 次課堂上，老師會一起看檢查表",
+      "讀書前整理桌面 3 分鐘，讀完做喜歡的事 10 分鐘，這個順序在每週 2 次的課堂上照樣進行",
+      "比起一個人，安排每週 3 次兩人邊說邊解的時間；課堂上老師會一起確認講得對不對",
+      "每週日晚上決定下週 5 天的讀書開始時間並設好鬧鐘；週一課堂上，老師會一起確認整週計畫"
+    ],
+    "obj": [
+      {
+        "q": "孩子太愛玩，根本坐不住。",
+        "a": "精力充沛是這類型的優勢。不過寒假沒有固定時間，玩就會排在前面，新學期作業一多就沒辦法開始。用 20 分鐘讀書、5 分鐘活動的方式，在雙人共學班一起試試好嗎？週一、週四晚上 6:30 和週二、週五下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "聽說去補習班會跟同學聊天。",
+        "a": "這類型喜歡邊說邊學，這樣的擔心很正常。不過寒假如果一直聊下去，真正解題的時間會變少，新學期一開始就容易出現差距。讓孩子擔任講解角色的雙人共學班，週一、週四晚上 6:30 和週二、週五下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他在家完全沒辦法專心。",
+        "a": "在家很難專心，是這類型常見的樣子。不過整個寒假都這樣，新學期讀書開始的時間就會越來越晚。讓他在客廳先開始，並把開始時間每天固定下來的雙人共學班，要不要一起試試？週一、週四晚上 6:30 和週二、週五下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "雙人共學班",
+      "time": "每週2次・週一、週四 18:30"
+    }
+  },
+  "ADLP": {
+    "name": "描繪藍圖的發表領袖",
+    "summary": "先理解大原理和全貌，再邊說邊講，照計畫帶著大家前進的類型",
+    "strength": "抓住整體脈絡，邊講邊把目標推到完成的力氣",
+    "danger": "跳過簡單題、只抓難題，新學期第一個單元的基礎計算和概念就容易一直出錯。",
+    "rx": [
+      "學新單元先畫出大目錄，每個小單元先做 3 題簡單基本題；每週 1 次課堂上，老師會一起確認基本題答案",
+      "用 5 分鐘把單元教給同學或弟妹；概念講解班時間，老師會一起抓出卡住的地方",
+      "解題前先用一行寫下這題在問什麼；每週 1 次課堂上，老師會一起確認寫的內容",
+      "每週計畫週一寫大目標，每天早上把當天份量拆小寫下；每週 1 次課堂上，老師會一起確認進度"
+    ],
+    "obj": [
+      {
+        "q": "孩子很會講，可是考試錯誤很多。",
+        "a": "能理解整體、又能講出來，是很強的能力。不過寒假跳過簡單的基本題，新學期第一個單元的計算和概念就容易反覆出錯。在概念講解班先做 3 題基本題的習慣先抓起來好嗎？週二、週五晚上 6:30 和週一、週四下午 4:30，哪一個時段比較符合孩子的安排？"
+      },
+      {
+        "q": "他只會訂大目標，中間都不檢查。",
+        "a": "先看大方向是這類型的長處。不過寒假沒有中間檢查，就只會留下目標，一月就過去了。訂出每週的中間檢核日，在概念講解班一起確認好嗎？週二、週五晚上 6:30 和週一、週四下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "補習班進度快一點比較好嗎？",
+        "a": "希望進度快一點，這點我理解。不過這類型比起進度，說明機會更能鞏固理解，沒有說明機會的快進度，新學期反而容易搖晃。概念講解班，週二、週五晚上 6:30 和週一、週四下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "概念講解班",
+      "time": "每週2次・週二、週五 18:30"
+    }
+  },
+  "ADLF": {
+    "name": "用想像帶路的氣氛大師",
+    "summary": "開心地說出想到的點子，追著整體畫面、享受新嘗試的類型",
+    "strength": "有創意的點子敢大方說出來",
+    "danger": "只挑有趣的科目寫，新學期中段容易把整科背誦科目往後堆。",
+    "rx": [
+      "喜歡的科目和討厭的科目交替 20 分鐘排好；每週 1 次課堂上，老師會一起確認有沒有照順序",
+      "想到的點子先寫在筆記本角落，等排定的讀書時間結束再拿出來；發表討論班時間，老師會一起幫孩子把讀書和點子分開",
+      "早上先寫出今天一定要完成的 3 件事，做完才允許下一個活動；每週 1 次課堂上，老師會一起確認達成情況",
+      "每週挑一件學到的內容，用 1 分鐘口頭發表；課堂上老師會一起看講解得準不準"
+    ],
+    "obj": [
+      {
+        "q": "孩子滿腦子怪點子，讀書都敷衍了事。",
+        "a": "點子多是難得的天賦。不過寒假沒有順序規則，點子只會越積越多，新學期背誦科目很容易整科往後堆。先在發表討論班一起訂「做完 3 件最重要的事再玩」的規則好嗎？週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "注意力維持不久。",
+        "a": "短時間集中是這類型常見的特點。不過寒假開始時間每天都不一樣，新學期的上課節奏就很難抓。短而多次、但每天同一時間開始的發表討論班，週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "聽說他在補習班跟同學聊天。",
+        "a": "這類型要說出來才能整理，所以難免如此。不過沒有規則、只一直聊下去，新學期中段背誦科目就容易落後。有發表機會、規則也清楚的班級，週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "發表討論班",
+      "time": "每週2次・週一、週三 18:30"
+    }
+  },
+  "ADHP": {
+    "name": "用故事築夢的小組設計師",
+    "summary": "同時描繪整體畫面和別人的心情，再慢慢把想法變成計畫的類型",
+    "strength": "能同時讀懂別人的心情和整體畫面，有同理心也有設計力",
+    "danger": "只讀容易理解的科目，忽略反覆計算的科目，新學期中段容易在數學、自然卡住。",
+    "rx": [
+      "能用故事理解的科目維持不變，每天固定排 10 分鐘反覆計算題；每週 1 次課堂上，老師會一起確認寫了幾題",
+      "學過的內容用漫畫或故事畫成 3 格；閱讀討論班時間，老師會一起看摘要重點",
+      "每週計畫訂出 2 個用數字檢查的日子，計算寫了幾題；每週 1 次課堂上，老師會一起看紀錄",
+      "用 3 分鐘把今天學到的內容編成故事講給同學或家長聽；每週 1 次課堂上，老師會一起確認故事有沒有根據"
+    ],
+    "obj": [
+      {
+        "q": "他只愛故事書，討厭數學。",
+        "a": "能用故事理解，是這類型很大的力量。不過寒假把計算練習往後放，新學期中段就容易在數學、自然卡住。先用故事帶進數學，再每天加一點短計算的閱讀討論班，要不要一起試試？週二、週四下午 4:30 和週一、週三晚上 6:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他常常把計畫往後延。",
+        "a": "這類型常要等腦中畫面完成才肯行動。不過整個寒假都只能等，新學期第一個單元的進度就容易落後。先把小步驟寫下來的閱讀討論班，週二、週四下午 4:30 和週一、週三晚上 6:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他很聽話，但比較沒有自己的意見。",
+        "a": "心地柔軟、很會替別人著想的類型。不過寒假沒有表達自己想法的機會，新學期遇到素養題要寫理由就會比較困難。說出答案前先問「你覺得呢？」的閱讀討論班，要不要一起試試？週二、週四下午 4:30 和週一、週三晚上 6:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "閱讀討論班",
+      "time": "每週2次・週二、週四 16:30"
+    }
+  },
+  "ADHF": {
+    "name": "點子滿滿的發表型",
+    "summary": "開心地說出想到的點子，也會照顧同學心情的發表型",
+    "strength": "把點子開心地說出來、帶動氣氛的表達力",
+    "danger": "只用嘴巴講完就算懂，新學期的素養題就容易出現「明明懂，卻寫不出答案」。",
+    "rx": [
+      "學過的內容先用嘴巴解釋，再在筆記本寫成 3 行；每週 1 次課堂上，老師會一起確認 3 行筆記",
+      "從說過的點子挑一個當天馬上試；表達發表班時間，老師會一起看執行結果",
+      "作業在前一天早上先訂好開始和截止時間；每週 1 次課堂上，老師會一起確認開始時間有沒有守住",
+      "每天放一組答案明確的基本題，例如數學基本題 5 題；每週 1 次課堂上，老師會一起檢查答對題數"
+    ],
+    "obj": [
+      {
+        "q": "孩子很會講，但寫出來錯誤很多。",
+        "a": "這類型用嘴巴理解很快，寫下來時就會有落差。不過寒假跳過書寫練習，新學期素養題就容易出現「懂卻寫不出來」。把講過的內容寫成 3 行的表達發表班，週一、週三下午 4:30 和週二、週四晚上 6:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他的注意力撐不過 10 天。",
+        "a": "開朗有活力是優勢。不過寒假開始和截止時間每天都不一樣，新學期的上課專注就容易動搖。把開始和截止時間每天固定的表達發表班，週一、週三下午 4:30 和週二、週四晚上 6:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "是不是要更內向一點才會認真？",
+        "a": "開朗的個性不用改。不過寒假只用嘴巴講完就算懂，新學期考試很難變成成果。把截止日訂下來、寫下結果的習慣，在表達發表班一起建立好嗎？週一、週三下午 4:30 和週二、週四晚上 6:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "表達發表班",
+      "time": "每週2次・週一、週三 16:30"
+    }
+  },
+  "QRLP": {
+    "name": "默默累積的計畫型",
+    "summary": "比起動口，更靠計畫和反覆練習，靜靜累積的類型",
+    "strength": "仔細訂計畫、一項一項完成的力氣",
+    "danger": "相信自己一個人做得來，忍著不問問題，新學期第一個單元卡住的地方就這樣跳過去。",
+    "rx": [
+      "每天至少問老師或家長一個不懂的地方；每週 1 次課堂上，老師會一起確認問了什麼",
+      "計畫做不到時，先預先寫下一個替代順序；錯題訂正班時間，老師會一起重新安排",
+      "每天晚上 10 分鐘，把今天學到的其中一件出聲解釋；每週 1 次課堂上，老師會一起抓出漏掉的地方",
+      "每週 1 次限時解題練習速度；課堂上老師會一起看剩下時間和答對題數"
+    ],
+    "obj": [
+      {
+        "q": "孩子很安靜，不知道心裡在想什麼。",
+        "a": "這類型需要自己整理的空間，所以常見。不過寒假一直忍著不問，新學期第一個單元卡住的地方就容易直接跳過。每天至少問一個問題的錯題訂正班，要不要一起試試？週六上午 10 點和週二、週四下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他沒有朋友，都自己一個人讀書。",
+        "a": "能一個人專注是優勢。不過整個寒假都自己解，新學期素養題和小組作業能講述的機會就變少。每週 1 次一起解的錯題訂正班，週六上午 10 點和週二、週四下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "讀書時間很長，成績卻沒變。",
+        "a": "能坐得住，已經是很棒的優勢。不過比起時間，重做錯題的次數更容易分出結果，寒假少了訂正，新學期也不容易拉開差距。錯題訂正班，週六上午 10 點和週二、週四下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "錯題訂正班",
+      "time": "每週1次・週六 10:00"
+    }
+  },
+  "QRLF": {
+    "name": "冷靜的現場解決高手",
+    "summary": "話不多，但需要的時候會動手把問題解決的類型",
+    "strength": "看情況親手嘗試、冷靜解決的力氣",
+    "danger": "只處理眼前急的事，新學期段考範圍這種很廣的單元就容易整塊漏掉。",
+    "rx": [
+      "週一把這週要做的單元範圍寫在紙上，貼在看得見的地方；每週 1 次課堂上，老師會一起確認範圍",
+      "把急的事和重要的事分開，重要的事排在早上前 30 分鐘；每週 1 次課堂上，老師會一起確認有沒有開始",
+      "解題前先寫 3 行計畫再動手；基礎補強班時間，老師會一起看有沒有照計畫解",
+      "每個週末 20 分鐘，補一個這週沒顧到的單元；週一課堂上，老師會一起看補完的結果"
+    ],
+    "obj": [
+      {
+        "q": "孩子不太說話，我不知道他到底有沒有在讀。",
+        "a": "這類型習慣用行動代替說話，內心比較難看出來。不過寒假沒有幫他訂範圍，就會只做眼前急的事，新學期段考範圍容易整塊漏掉。把每週範圍寫下來貼著的基礎補強班，要不要一起試試？週二、週五下午 4:30 和週一、週四晚上 6:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他沒計畫，走到哪算到哪。",
+        "a": "手先動起來是這類型的特點。不過沒有計畫、隨性而做，寒假容易漏掉大範圍，新學期段考準備就會延後。解題前先寫 3 行計畫的基礎補強班，週二、週五下午 4:30 和週一、週四晚上 6:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他情緒很平穩，都照常讀書。",
+        "a": "情緒穩定是很大的優勢。不過情緒平穩不等於有在檢查範圍，寒假期間沒有每週檢核日，新學期還是容易漏掉大範圍。基礎補強班，週二、週五下午 4:30 和週一、週四晚上 6:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "基礎補強班",
+      "time": "每週2次・週二、週五 16:30"
+    }
+  },
+  "QRHP": {
+    "name": "默默照顧人的小幫手",
+    "summary": "安靜觀察身邊的人，默默把分內的事做好的類型",
+    "strength": "細心照顧別人，同時把自己的事做好的誠實與認真",
+    "danger": "自己的書還沒讀就先幫別人，難題一個人硬撐，新學期容易失去興趣。",
+    "rx": [
+      "幫忙前先把自己的書讀 30 分鐘，訂出順序；每週 1 次課堂上，老師會一起確認順序",
+      "不懂的題只想 10 分鐘就做記號，接著問老師；精緻小班時間，老師會一起檢查沒問到的題目",
+      "每天同一時間寫 20 分鐘基本題；每週 1 次課堂上，老師會一起確認寫的題數",
+      "每週 1 次挑一科最弱的，和家長一起確認；課堂上老師會一起看結果"
+    ],
+    "obj": [
+      {
+        "q": "孩子很乖很認真，但沒有自己的主張。",
+        "a": "會照顧身邊、又把分內的事做好，是很棒的認真。不過寒假幫忙的事排在前面，新學期自己的讀書時間就容易被往後擠。「先讀自己的書 30 分鐘」的規則，在精緻小班一起訂下來好嗎？週一、週四下午 4:30 和週二、週五晚上 6:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "遇到難題就直接跳過。",
+        "a": "忍著硬撐是這類型常見的樣子。不過寒假沒有訂 10 分鐘的標準，新學期遇到難單元就容易失去興趣。想 10 分鐘就提問的精緻小班，週一、週四下午 4:30 和週二、週五晚上 6:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他在補習班算安靜的嗎？",
+        "a": "安靜，但交代的事會準確完成，是這類型的特點。不過人數多的班級容易錯過提問機會，寒假期間能不能自在地提問，會影響新學期的理解。好提問的精緻小班，週一、週四下午 4:30 和週二、週五晚上 6:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "精緻小班",
+      "time": "每週2次・週一、週四 16:30"
+    }
+  },
+  "QRHF": {
+    "name": "安靜又溫柔的觀察家",
+    "summary": "默默觀察同學的心情，連小細節都會顧到的溫柔類型",
+    "strength": "觀察細膩、也記得住小細節",
+    "danger": "心情不到位就把讀書往後延，新學期接連而來的作業和考試就很難撐過去。",
+    "rx": [
+      "不管心情如何，每天先寫完最低 15 分鐘的基本量；每週 1 次課堂上，老師會一起確認最低量有沒有守住",
+      "心裡的話至少寫一行在筆記本；基礎打底班時間，老師會一起讀寫下的內容",
+      "先訂小截止日，在檢查表上打勾；每週 1 次課堂上，老師會一起看檢查表",
+      "每週 2 次寫完指定份量的學校單元基本題；課堂上老師會一起檢查題數和答案"
+    ],
+    "obj": [
+      {
+        "q": "孩子不太說心裡話。",
+        "a": "這類型習慣安靜整理心情，所以會這樣。不過寒假沒有說出口的機會，新學期的作業和考試壓力就很難一個人撐住。在筆記本寫一行、和老師一起讀的基礎打底班，要不要一起試試？週二、週四晚上 6:30 和週一、週三下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他的讀書份量會隨心情起伏。",
+        "a": "心情不到位就拖延，是這類型常見的樣子。不過整個寒假都這樣，新學期接連的作業和考試就很難撐住。每天最低 15 分鐘、不管心情都要做的基礎打底班，週二、週四晚上 6:30 和週一、週三下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他太細膩了，我有點擔心。",
+        "a": "觀察細膩、記得細節，在教室裡也是優勢。不過寒假沒有截止日，細膩反而會變成擔心，讓開始的時間往後延。把大目標拆成小截止日的基礎打底班，週二、週四晚上 6:30 和週一、週三下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "基礎打底班",
+      "time": "每週2次・週二、週四 18:30"
+    }
+  },
+  "QDLP": {
+    "name": "把想法變成設計圖的分析家",
+    "summary": "把深入想過的點子，用標準和計畫整理出來的類型",
+    "strength": "追根究柢、冷靜設計的分析力",
+    "danger": "要等到完全懂才肯往下走，新學期的上課速度就容易跟不上。",
+    "rx": [
+      "懂到 70% 就先往下走、隔天再確認一次，訂成規則；每週 1 次課堂上，老師會一起確認有沒有守住",
+      "學完一個單元，用一行寫下為什麼會有這個原理；深度分析班時間，老師會一起檢查寫下的原理",
+      "每週計畫把「跟進度」和「深入鑽研」的時間分開排；每週 1 次課堂上，老師會一起看時間分配",
+      "用簡單的話把學過的內容講給弟妹或家長聽；每週 1 次課堂上，老師會一起檢查講得準不準"
+    ],
+    "obj": [
+      {
+        "q": "孩子一研究起來，進度就停住了。",
+        "a": "能深入鑽研是很強的能力。不過寒假要等到完全懂才往前，新學期的上課速度就跟不上。懂到 70% 就先走、隔天再看的規則，在深度分析班一起訂好嗎？週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他只肯自己一個人讀。",
+        "a": "這類型需要自己整理的時間。不過整個寒假都沒有講述的機會，新學期素養題要拿出理由就會變難。加入講述時間的深度分析班，週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "是不是該讓他在限時狀況下解題？",
+        "a": "需要限時練習，這點您說得對。不過寒假只累積原理理解、漏掉時間練習，新學期考試連會寫的題目也容易失分。每週 1 次限時解題的深度分析班，週一、週三晚上 6:30 和週二、週四下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "深度分析班",
+      "time": "每週2次・週一、週三 18:30"
+    }
+  },
+  "QDLF": {
+    "name": "充滿好奇心的探險家",
+    "summary": "追問好奇事物背後的原理，還敢在框架外思考的類型",
+    "strength": "靠好奇心一路挖到底的探究力",
+    "danger": "興趣一退就停手，新學期反覆科目的累積作業就容易一次落後很多。",
+    "rx": [
+      "不管好奇的領域是什麼，每天固定 15 分鐘基本練習，做指定的反覆科目；每週 1 次課堂上，老師會一起確認那 15 分鐘",
+      "好奇的事寫在提問筆記，探究時間再處理；探究專題班時間，老師會一起看問題的方向",
+      "學過的內容用圖或一行問題留下來；每週 1 次課堂上，老師會一起確認問題整理得對不對",
+      "每週計畫把探究時間和反覆科目時間分開寫；週六課堂上，老師會一起回顧這一週"
+    ],
+    "obj": [
+      {
+        "q": "他只研究好奇的事，反覆練習都不做。",
+        "a": "能把好奇的事追到底，是很強的探究力。不過寒假把反覆科目往後放，新學期累積的作業就容易一次落後很多。每天先固定 15 分鐘基本練習的探究專題班，要不要一起試試？週六上午 10 點和週二、週四晚上 6:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他對一件事很快就膩了。",
+        "a": "好奇心會轉移，是這類型的特點。不過寒假期間一件事都沒完成，新學期交作品時就很難拿出成果。週六的探究專題班，讓孩子累積一個月完成一件的經驗好嗎？週六上午 10 點和週二、週四晚上 6:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "他想法跳出框架，讓我有點擔心。",
+        "a": "能在框架外思考，是未來越來越需要的能力。不過寒假沒有同時打好基礎，新學期考試就很難把想法變成答案。探究和基本都兼顧的探究專題班，週六上午 10 點和週二、週四晚上 6:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "探究專題班",
+      "time": "每週1次・週六 10:00"
+    }
+  },
+  "QDHP": {
+    "name": "刻畫心底故事的故事家",
+    "summary": "對人和故事有很深的共鳴，再把心裡的畫慢慢變成計畫的類型",
+    "strength": "對故事深深共鳴，同時能冷靜訂計畫的力氣",
+    "danger": "理解得很深，卻把計算和背誦科目往後放，新學期中段在背誦科目上突然動搖。",
+    "rx": [
+      "與其沉浸在故事裡，不如每天固定時間先寫基本題；每週 1 次課堂上，老師會一起確認基本題數",
+      "讀完不只寫感想，要找出一句根據並寫成一行；閱讀表達班時間，老師會一起確認根據",
+      "每週計畫把閱讀時間和計算練習時間分開寫；每週 1 次課堂上，老師會一起確認有沒有照時間做",
+      "用 3 分鐘把今天學到的編成故事講給家人聽；每週 1 次課堂上，老師會一起看重點"
+    ],
+    "obj": [
+      {
+        "q": "孩子感受力很強，但書讀不久。",
+        "a": "在心底深處感受、再用故事表達，是很強的能力。不過寒假沒有固定時間、跟著心情走，新學期上課的反覆計算就容易卡住。先把基本題放進去的閱讀表達班，要不要一起試試？週二、週五晚上 6:30 和週一、週三下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "書讀了很多，成績卻沒出來。",
+        "a": "愛讀書是明確的優點。不過寒假沒有練習找根據、寫下來，新學期素養題就容易只寫感想。找出根據句並寫下的閱讀表達班，週二、週五晚上 6:30 和週一、週三下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "訂了計畫又很快放棄。",
+        "a": "想訂計畫這份心本身很好。不過寒假沒有拆成小單位，新學期進度一來又會動搖。把閱讀和計算分開寫的閱讀表達班，週二、週五晚上 6:30 和週一、週三下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "閱讀表達班",
+      "time": "每週2次・週二、週五 18:30"
+    }
+  },
+  "QDHF": {
+    "name": "安靜閃耀的想像家",
+    "summary": "一個人安靜想像，再拿出與眾不同點子的細膩類型",
+    "strength": "獨自深入想像、拿出獨特點子的力氣",
+    "danger": "腦中的計畫沒有變成行動，新學期交作品的時間就容易錯過。",
+    "rx": [
+      "一個人想像的時間維持不動，但每天先做基本 15 分鐘的指定題目；每週 1 次課堂上，老師會一起確認題數",
+      "想到的點子先寫在筆記本，等排定的讀書時間結束再拿出來；寫作創意班時間，老師會一起看點子",
+      "每週計畫把寫作時間和反覆科目時間分開寫；每週 1 次課堂上，老師會一起確認有沒有做到",
+      "每週把學到的其中一件寫成短文；週六課堂上，老師會一起確認有沒有抓到重點"
+    ],
+    "obj": [
+      {
+        "q": "他一個人愛想像，不太講話。",
+        "a": "自己深入想像、拿出獨特點子，是很強的能力。不過寒假把反覆科目往後放，新學期上課的基本題就容易卡住。每天先做 15 分鐘的寫作創意班，要不要一起試試？週六上午 11 點和週一、週三下午 4:30，哪一個比較符合孩子的安排？"
+      },
+      {
+        "q": "他很會寫，但討厭數學。",
+        "a": "用文字表達是很明確的優點。不過寒假少了計算練習，新學期數學的解題速度就容易變慢。寫作和基本題練習都一起做的寫作創意班，週六上午 11 點和週一、週三下午 4:30，哪一個時段幫您安排？"
+      },
+      {
+        "q": "點子很多，但執行力很弱。",
+        "a": "點子多是天賦。不過寒假期間不付諸行動，新學期交作品時就很難拿出成果。把寫下的點子一個一個試的寫作創意班，週六上午 11 點和週一、週三下午 4:30，哪一個比較方便？"
+      }
+    ],
+    "slot": {
+      "cls": "寫作創意班",
+      "time": "每週1次・週六 11:00"
+    }
+  }
+};
+
+  var AXES = [{"a": "A", "q": "Q", "an": "透過對話學習型", "qn": "安靜專注型", "label": "學習能量"}, {"a": "R", "q": "D", "an": "動手實作型", "qn": "原理・全貌優先型", "label": "探究理解"}, {"a": "L", "q": "H", "an": "依標準・理由判斷", "qn": "依感受・關係判斷", "label": "判斷協作"}, {"a": "P", "q": "F", "an": "訂計畫確實執行", "qn": "臨場靈活調整", "label": "執行計畫"}];
+
+  var QUESTIONS = [["學過的內容，說給別人聽之後會記得比較久。", 0, 1], ["聽講解不如自己動手做例題，比較容易理解。", 1, 1], ["訂正錯題時，要先弄清楚為什麼錯，心裡才安心。", 2, 1], ["寫作業或讀書前，要先排好順序才覺得踏實。", 3, 1], ["自己安靜坐著解題，比一群人一起解還輕鬆。", 0, -1], ["學新單元時，比起細節題目，我更想先知道整體架構和原理。", 1, -1], ["如果可能傷到同學或老師的心情，我會再想一下自己的意見。", 2, -1], ["截止日快到了，我反而比較能專心。", 3, -1], ["上課時我比較常先舉手發言。", 0, 1], ["照著解題步驟一步一步模仿，我比較容易學會。", 1, 1], ["訂讀書計畫時，我習慣把目標和標準寫成數字。", 2, 1], ["我會把今天要寫的量列成清單，一項一項刪掉。", 3, 1]];
+
+  var TIE = [["小組活動時，我比較常是哪一種？", ["先開口說話的那一種", "先聽完再整理的那一種"]], ["學一項新活動時，我會？", ["先看例子和步驟", "先看整體畫面和意義"]], ["意見不同時，我會？", ["先判斷誰對誰錯", "先顧到對方的心情"]], ["作業的進度安排，我會？", ["事先排好", "到時候再決定"]]];
+
+  var OPT_LABELS = [["2", "非常同意"], ["1", "還算同意"], ["-1", "不太同意"], ["-2", "完全不同意"]];
+
+  var LS_KEY = 'director_rx_hash_zh_tw';
+  var CFG = { buyUrl: 'https://payhip.com/b/qy76R' };   /* purchase URL placeholder; keep empty until the product page exists */
+
+  /* Pro key SHA-256 hash list.
+     The 100 SHA-256 hashes of keys-director-100.csv are pasted here as-is.
+     Plain keys are never stored in this file. */
+  var PRO_HASHES = [
+    "01b0fdf54eac133c1c3055f5dbeb0318bdac844f77c69f68bda87c0e81891d04",
+    "671515cf9b8706226d16693dce2c5e9eff35dc837b5d0ae54c3144096f8f70cf",
+    "43fed154742a7753797e6260ac500dbfd61af69379e266d79b80e7979b2cefff",
+    "18a74a3adaec5b5e65c94a0d7276e3a5a6c7c684f66ea330ebcd0718867bd166",
+    "b69091c3a9ad9b4e529a508032014c5ed9f5c15debdb149e21f10ebf30d7c55c",
+    "d868e2120e97dc44be8a64ed56eb993befa2b58c56067dbe68394c27ef9f1c0f",
+    "5cbe15e360bf5712a9533c1e494afe4a663c5aabaf2e2cc825ef8f4222f27597",
+    "59f8b748eeedc2ef8b98bc44643bf41a66eb0392beb781502f4496e216c92def",
+    "41d819bf5b61cd9f4229a6d68e8523d4b3f81cdab8fe7669b91f65bb1769c8fb",
+    "6d3def78af459e4cbdb5f16306ea321e36b447671f9d4efd2e8e726207c56851",
+    "c79a67ae5405ce46b5131843b48cf9f92ed4fc4e351660d4174c221a604b607d",
+    "459d91fd5413aa5cd63936c8013f6b28362948bbd8cf35b04f08a5da11863704",
+    "07b4cadf4d16093c455422fb0f4ec3ed2b92dc01ac1cd406b2c1d9d5337de0d3",
+    "e79a78ac6cee3195a6b7ff92897e42aaf7cd552242e035723eeb51f9027ae2b3",
+    "ce781b552c6cda2541667bdcbe9ccd1e3a040273c7d3cc297559dd785cf47cda",
+    "4751b6427a7dda758feebc623de13a921a1c1b9ccfd4ce3e805500e5354f2a46",
+    "3ab6ddacf8b1e5aa7ee9f55b025470b91e4a4d7490f4b018440b25e40ad1af60",
+    "e080da2e6b49a8a0fa753dda6e20ee43cdc0288830a4e81c465404d4c2b27f5c",
+    "3ea93a2a80fd3f1d1b419514712ed568c04fccd756a0a741d6bd3831c67f8330",
+    "98c3574be99af0d1120b0716ce5f71e0dde6ecfaa80d05013ab8ee5f0ba69052",
+    "d1e7620c96eaa4fea76f4c887c9fc54d1e9e3b3fc5751bbda4ae3d2869a65687",
+    "2ca21292fb4caf22f5da1df678542285b93e8c756934c2cb180d6de08a668d70",
+    "b4bbfdd27b02749c562139e225de9e049ddaa4931de3d0d811a4a29cf97b4b89",
+    "308fcd8f77de5331927969cd7ecdecdc4f8227d6115fae6ecfdb21d4967caffb",
+    "37b0e59e813529951a48a1bc753d20d88ba73e86b87fca67637963eb271c0e53",
+    "cdbdd322c86ffbb018bf096e7f5e92f406b212ac929e1f10c2e9e3aa192c24ce",
+    "8f23de372500de1c41a2c8a516918011bf37f79873856849732939e49161a133",
+    "30f4872d0283df17302bc6fd3fa7b15ec401370f491c4bda88140fc753f90eb0",
+    "287e4d684f8080d969f00761638f73a21cc0d32822548758b86a0061bce63dc2",
+    "0f388fcd7a6c12c74cb6ce33cc6f2413937d5f4d615fd0ac40448142a1badf5f",
+    "bbd58191cc23845892773b416256df26e13101d787f2838d560d8c902d1a1d7c",
+    "575e5d1e2f5e5135689db989e441b59e7917e3bcc786e67b8c32c26114843f60",
+    "f74e9189e7c97570c8d730dff907eed6131540240603360b8bc8b453515fb343",
+    "6e326c538c6596bdd69115ab5c7ce76557c906e83b14f62049f7a664cf1ff44b",
+    "f88b9d77961da616c4e7169c24d04903803332ad299b84cfe4621320cf744bb3",
+    "820ac764435b342156c12fa267dae7b4da2c4942085de0355c09daf4d1b4a0ad",
+    "6455d14851a4d4dfcb6764ba5b6bea064911720b7fe20464212868cd6bbde00a",
+    "8dc103ad57cdf1ef431fb783bb41ad2e073d949a0e4fe449d1055c25b3fbe208",
+    "335afc68352808a2e119d13886eef9a092ce934e03522602ef2545da2b334165",
+    "f482dbca419ee27293591886859bcb20fba26ee20c18ab884a21768b022f689a",
+    "d1e4b43b6c95021c76d7e168fc7c7cb0d741c7edcd2b4e545becd1bb9f9cbb5c",
+    "abfe1c6038281b201b83d23d0a6bd0640cd868aeea1d58b61fd2d11cd92295de",
+    "c62d28413268caa8355983fb9a8770e17f9c490588bc1fd19669c23287c68b44",
+    "2e55ac81be066f97c5eb8b3a19132e1bdc4064a5c1f52386023f61f672184799",
+    "279e340bd53d5609e63c70d00cd5c81f7eb861258fa33a10ce729b756de36f7a",
+    "2d12ba9b44568646007974906ff0bd0a36372053bc49e5fa21c55e3cef066ccf",
+    "1e2ba4d0291332988a6f4eb70ab0da10359e788eec3036b9a797c974b266f9e2",
+    "d0e1eed5bf7c16234d3f581aea9683fee91af5d550a07582ccee4e565fd83b82",
+    "b5843bd57d4d5f5494da49ff2cd8774128e306e3bff955755b90c35866c59312",
+    "376745ad2c3e31b5b3a58b23a04cede192f75f0243e1bea62eb24a2a1c780b6e",
+    "ed5eee0b4dbe14c3fc3bfb14d11b60530571fd9b6b03d8b8b475cd7eac99dea6",
+    "2872cf5fe7a905a2ad2e9ee8f24aa7c3a5d06b3a51be1fa957fedca3bb7ab647",
+    "bef8a563870a10bc2f6d127bc0ee67f990916d58893973b65d13b4431b19ff61",
+    "98a198a97464b553e10971b831c654e2b2eb3ae5b37597293957b5c1374bcac5",
+    "f55ac97cc15d2b9cec454d6cc196be429c248e740c88fe182cd7ef0214ee1757",
+    "ebed704ab53c8baaf5e489410f7b710a7ab9076f3ee3ed2e89a1e9304f55724e",
+    "959c300d95bec09793b91c59d9229960da96d310d630065a95872fdcf737991a",
+    "99f4b8a4b91fda89a49f3ec0d9ed30ed20f435580c6dc4d06ab8a2953bdfd1e2",
+    "ae1976c88055c6bad907b6679794a71d9e323049d207d92e304c002b8653af54",
+    "37a9459dfdb441c7965d95ebee88a67facf81a4119f9099d94b143e7b4072e29",
+    "4aac0b3df73612116e62ef77d4a776a3b46f5286b4882f2eea9956b3f3672e27",
+    "574292e717eb1937f94f2294db0f5e29759a17c35912dd4950b36971b16bb85f",
+    "70773b975c3b175272d90b7a8e71392bceb582d24a07d95f221130974b7dc85b",
+    "65f0f4574be835de3761114bf37456326c19115997966f9c9ef03314af42f4bb",
+    "e7024a0abf2d7438d224a1b5a22c590c48ad7d6189cb171714fcc7ecc0a21f8f",
+    "f3538bf06c20186acbd4d0e44e5623a718d72ce9a678db46a0d15585a8f083fd",
+    "966423f777ff18a2c3c7560617e9eed3542b4a5ef94bb52f7ac9b0958f492b1d",
+    "cfd88ba52ba31b8fbe85dac4b942f847ca77f1d47eece2bf868f03798ea12d04",
+    "64af085023971682e67364820d84c2b07ba159bc6add597da9d922e8db481f8e",
+    "d38878f3f63f960ca3366684371ab254fa507145c7cc77b7a027ebd1224dd33d",
+    "90d8fd63fa4c9ac6ac244e2aa1a2a6fb3d74432184ec9f48100dc4d41d98c1f8",
+    "c0c0b901993534a56cf196270bac374bf5d5a94a620f97947053b864fc272378",
+    "27f9de2cf22779c394f5a38018eb300efc5cad4f9c7a4551f61e1c458268de16",
+    "0e2d161d9bddb3732e46330f4f3524baa956f59cfc60a65229d13039a2fe417d",
+    "79eafc7f70d6198ff38f7a90b3acc7a5afadb9ecf9e92dbfdeae8d3fecd6f82b",
+    "2b311fb034e55d832037baf6c12adcab9793f8c9cb9b332ddf933b121133dac6",
+    "037a56a6700daf5eba2da4f84dcc0018ca76ad53a8d09d92644c88f1caa4468f",
+    "d034600a4a1dba3962f1f2c2c1d4278ddb03e6d42631d3df265d7cc391d15d92",
+    "09b6f507c470cbf1969626ba6e4cae1a8ec0251bf519da9aa62853b4e1441f0e",
+    "f1251ecc39eff5300189942065dfd2e171078a082b7664392bcd349114df5306",
+    "eeb03590e101fe1eb64bb85a60b578234af3dbac7a67532e604a035acade1947",
+    "cda0eb3cb532a1fb38df57aadb414c259db3d8625aeab84183755234113e5896",
+    "a1fcb214a722b1265154748b3c02877ff9abb792e40000281e54842c902690ad",
+    "3791e617737b044d103862de1460136fce4c21c148cb85fbd313b6526b25a943",
+    "527513641e6b7142cee24ae0a3c0a9a90b0d5faeadb7747c40a47f245a4b1622",
+    "ad680bcfe381c4d1ec41a126e5844ed25d43251416cdfb1494a4a51a0977d310",
+    "d1c85452a206409ab6a5a0bc27a2a8bd2a8d6d87a42a636f8358d8a778cc6152",
+    "cf2424ace0bbfb8e1aca82151c71fb039b192a34641fe10fb807c38758aba1b5",
+    "837d1a1fc0a2078ff8502806adf6dca4cbc314255f6c553bf59cd182b841bc42",
+    "883793fc934bcaf3920ed2aec2e8fc66dc4d6427c4621d0a0729fdf85e3c64a7",
+    "c2a5c5fdac27ff74c3f9f2ee865775edc0513809e759dcbe7391ae8a6c04aec3",
+    "063320e282e5c578f9557dc002579f4e66cd783dc475b9a7977999500733d11e",
+    "f13f01f67dda6148155777ab28d32ee6426114f5792108c21a28c677745d0a6e",
+    "228258d7373bd517e6975c2bef0336ffdc0a5a76d5ed1b621710e16e2c952116",
+    "c2772f8c34aabe02153916b1de8663d58e02383218bec3ee4a9f30e8df3e09ad",
+    "a01b7da293bd14c114f07f2ea200fbca75f1d9caa0283d7463e50bffb8eb8c22",
+    "6f34afdc67956ea6425de32f1d4d3912d431fe4ec7fbf87fa9b1f705fad63294",
+    "5646656e9ee60b8d2811f0e6943eefa9111d98c7f9ec5644a58e7e852f18ccda",
+    "bc82b61400526026194e7c4ee861fae2738b6f1be3a8c87fec8117024617bd3d",
+    "e96e6272c708722763806e1992dccf024b12ea19090e8cd1dcdf1283deabd21c"
+  ];
+
+  var state = { stage: 'idle', qi: 0, answers: [], ties: {}, tieAxis: -1, code: null, axes: null, isPro: false };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(x) {
+    return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function track(n, p) { try { if (window.gtag) { window.gtag('event', n, p || {}); } } catch (e) {} }
+
+  function currentType() { return state.code ? TYPES[state.code] : null; }
+
+  /* ===== Quiz flow ===== */
+  function startQuiz() {
+    state.stage = 'quiz';
+    state.qi = 0;
+    state.answers = [];
+    state.ties = {};
+    state.tieAxis = -1;
+    state.code = null;
+    state.axes = null;
+    var rs = $('resultSection'); if (rs) { rs.hidden = true; }
+    var qs = $('quizSection'); if (qs) { qs.hidden = false; }
+    track('rx_start', { questions: QUESTIONS.length });
+    renderQuiz();
+    scrollToEl($('quizSection'));
+  }
+
+  function totalSteps() { return QUESTIONS.length; }
+
+  function renderQuiz() {
+    var qs = $('quizSection');
+    if (qs) { qs.hidden = false; }
+    var i = state.qi, q = QUESTIONS[i];
+    $('qProgress').textContent = (i + 1) + ' / ' + totalSteps();
+    $('qMode').textContent = '16 型學習風格檢查';
+    var pct = Math.round(i / totalSteps() * 100);
+    $('qBar').style.width = pct + '%';
+    $('qBarWrap').setAttribute('aria-valuenow', String(i));
+    $('qText').textContent = q[0];
+    var h = '', k;
+    for (k = 0; k < OPT_LABELS.length; k += 1) {
+      var v = Number(OPT_LABELS[k][0]);
+      var sel = state.answers[i] === v ? ' sel' : '';
+      h += '<button type="button" class="opt' + sel + '" data-v="' + OPT_LABELS[k][0] + '">' + esc(OPT_LABELS[k][1]) + '</button>';
+    }
+    $('qOpts').className = 'opts';
+    $('qOpts').innerHTML = h;
+    $('btnPrev').style.visibility = i > 0 ? 'visible' : 'hidden';
+    $('qHint').textContent = '沒有標準答案。請選孩子平常最接近的樣子。';
+  }
+
+  function renderTie(d) {
+    var t = TIE[d];
+    $('qProgress').textContent = '同分調整題';
+    $('qMode').textContent = AXES[d].label;
+    $('qBar').style.width = '100%';
+    $('qText').textContent = t[0];
+    var h = '', k;
+    for (k = 0; k < 2; k += 1) {
+      h += '<button type="button" class="opt" data-tie="' + k + '">' + esc(t[1][k]) + '</button>';
+    }
+    $('qOpts').className = 'opts two';
+    $('qOpts').innerHTML = h;
+    $('btnPrev').style.visibility = 'visible';
+    $('qHint').textContent = '兩個方向差不多時，只會問一次的題目。';
+  }
+
+  function sumAxis(d) {
+    var s = 0, i, q;
+    for (i = 0; i < QUESTIONS.length; i += 1) {
+      q = QUESTIONS[i];
+      if (q[1] === d) { s += (state.answers[i] || 0) * q[2]; }
+    }
+    return s;
+  }
+
+  function nextTieNeeded() {
+    var d;
+    for (d = 0; d < 4; d += 1) {
+      if (sumAxis(d) === 0 && state.ties[d] === undefined) { return d; }
+    }
+    return -1;
+  }
+
+  function afterQuiz() {
+    var d = nextTieNeeded();
+    if (d >= 0) {
+      state.stage = 'tie';
+      state.tieAxis = d;
+      renderTie(d);
+      return;
+    }
+    finishResult();
+  }
+
+  function computeAxes() {
+    var list = [], d;
+    for (d = 0; d < 4; d += 1) {
+      var s = sumAxis(d);
+      var first = s > 0 ? true : (s < 0 ? false : (state.ties[d] === 0));
+      var pct = Math.round(50 + Math.abs(s) / 6 * 50);
+      var leftPct = first ? pct : 100 - pct;
+      list.push({
+        d: d, first: first, sum: s,
+        letter: first ? AXES[d].a : AXES[d].q,
+        name: first ? AXES[d].an : AXES[d].qn,
+        pct: leftPct
+      });
+    }
+    return { list: list, code: list.map(function (x) { return x.letter; }).join('') };
+  }
+
+  function finishResult() {
+    state.axes = computeAxes();
+    state.code = state.axes.code;
+    state.stage = 'result';
+    renderResult();
+    track('rx_result', { type: state.code, pro: state.isPro });
+  }
+
+  function renderResult() {
+    var t = currentType();
+    if (!t) { return; }
+    var qs = $('quizSection'); if (qs) { qs.hidden = true; }
+    var rs = $('resultSection'); if (rs) { rs.hidden = false; }
+    $('resCode').textContent = state.code;
+    $('resName').textContent = t.name;
+    $('resSummary').textContent = t.summary;
+    $('resStrength').textContent = t.strength;
+    refreshProUI();
+    scrollToEl($('resultHero'));
+  }
+
+  function previewSample() {
+    var code = 'ARLP', i, q, sign;
+    state.answers = [];
+    for (i = 0; i < QUESTIONS.length; i += 1) {
+      q = QUESTIONS[i];
+      sign = code.charAt(q[1]) && 'ARLP'.indexOf(code.charAt(q[1])) >= 0 ? 1 : -1;
+      state.answers[i] = sign * q[2] > 0 ? 2 : -2;
+    }
+    state.ties = {};
+    state.qi = QUESTIONS.length;
+    state.axes = computeAxes();
+    state.code = state.axes.code;
+    state.stage = 'result';
+    renderResult();
+    track('rx_result', { type: state.code, pro: state.isPro, sample: true });
+  }
+
+  function scrollToEl(el) {
+    if (el && typeof el.scrollIntoView === 'function') {
+      try { el.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) { try { el.scrollIntoView(); } catch (e2) {} }
+    }
+  }
+
+  /* ===== Lock/unlock render ===== */
+  function renderRxData() {
+    var t = currentType();
+    if (!t) { return; }
+    $('rxCode').textContent = state.code;
+    $('rxTypeName').textContent = t.name;
+    $('rxTypeSummary').textContent = t.summary;
+    $('rxStrength').textContent = '優點：' + t.strength;
+    $('rxDanger').textContent = t.danger;
+    var ah = '', i;
+    for (i = 0; i < state.axes.list.length; i += 1) {
+      var r = state.axes.list[i], ax = AXES[r.d];
+      ah += '<div class="rx-axis"><div class="rx-axis-head"><span>' + esc(ax.label) + '</span><span>' + esc(r.name) + ' ' + r.pct + '%</span></div>' +
+        '<div class="rx-axis-bar"><i style="width:' + r.pct + '%"></i></div></div>';
+    }
+    $('rxAxes').innerHTML = ah;
+    var oh = '';
+    for (i = 0; i < t.rx.length; i += 1) { oh += '<li>' + esc(t.rx[i]) + '</li>'; }
+    $('rxRx').innerHTML = oh;
+    $('rxClass').placeholder = '例：' + t.slot.cls;
+    $('rxTime').placeholder = '例：' + t.slot.time;
+  }
+
+  function clearRxData() {
+    ['rxCode', 'rxTypeName', 'rxTypeSummary', 'rxStrength', 'rxDanger', 'rxAcademy', 'rxClass', 'rxTime'].forEach(function (id) {
+      var el = $(id); if (el) { if ('value' in el && el.tagName === 'INPUT') { el.value = ''; } else { el.textContent = ''; } }
+    });
+    var a = $('rxAxes'); if (a) { a.innerHTML = ''; }
+    var o = $('rxRx'); if (o) { o.innerHTML = ''; }
+  }
+
+  function renderObjData() {
+    var t = currentType();
+    if (!t) { return; }
+    var h = '', i;
+    for (i = 0; i < t.obj.length; i += 1) {
+      h += '<div class="obj-row"><div class="obj-q"><span class="who">家長</span>' + esc(t.obj[i].q) + '</div>' +
+        '<div class="obj-a"><span class="who">班主任</span>' + esc(t.obj[i].a) + '</div></div>';
+    }
+    $('objList').innerHTML = h;
+  }
+  function clearObjData() {
+    var o = $('objList'); if (o) { o.innerHTML = ''; }
+  }
+
+  function refreshProUI() {
+    document.body.classList.toggle('is-pro', state.isPro);
+    var badge = $('proBadge'); if (badge) { badge.classList.toggle('on', state.isPro); }
+    var reset = $('btnReset'); if (reset) { reset.hidden = !state.isPro; }
+    var notice = $('lockNotice'); if (notice) { notice.classList.toggle('unlocked', state.isPro); }
+    var ks = $('lockState'); if (ks) { ks.textContent = state.isPro ? 'Pro 已啟用・鎖定 3 項已開啟' : '免費狀態・鎖定 3 項'; }
+
+    var rxL = $('rxLocked'), rxB = $('rxBody'), objL = $('objLocked'), objB = $('objBody');
+    if (rxL) { rxL.hidden = state.isPro; }
+    if (rxB) { rxB.hidden = !state.isPro; }
+    if (objL) { objL.hidden = state.isPro; }
+    if (objB) { objB.hidden = !state.isPro; }
+
+    var cr = $('chipRx'), co = $('chipObj'), cp = $('chipPng');
+    if (cr) { cr.textContent = state.isPro ? 'Pro 已解除' : 'Pro 鎖定'; cr.className = 'chip ' + (state.isPro ? 'pro' : 'lock'); }
+    if (co) { co.textContent = state.isPro ? 'Pro 已解除' : 'Pro 鎖定'; co.className = 'chip ' + (state.isPro ? 'pro' : 'lock'); }
+    if (cp) { cp.textContent = state.isPro ? 'Pro 卡' : '免費預覽'; cp.className = 'chip ' + (state.isPro ? 'pro' : ''); }
+    var ph = $('pngHint');
+    if (ph) { ph.textContent = state.isPro ? 'Pro 卡會移除下方出處標記，放入寒假風險點・每週處方・建議班級。' : '免費版卡片包含型別名稱・一句話摘要・優點 1 行與下方出處 1 行。'; }
+
+    if (state.stage === 'result' && state.code) {
+      if (state.isPro) { renderRxData(); renderObjData(); } else { clearRxData(); clearObjData(); }
+      drawCard();
+      var pm = $('pngMsg'); if (pm) { pm.textContent = ''; }
+      var po0 = $('pngOffer'); if (po0 && state.isPro) { po0.hidden = true; }
+    } else {
+      clearRxData(); clearObjData();
+    }
+  }
+
+  function goUnlock() {
+    track('rx_unlock_action', { action: 'locked_click' });
+    scrollToEl($('unlockBar'));
+    setTimeout(function () { var ki = $('keyInput'); if (ki) { try { ki.focus(); } catch (e) {} } }, 350);
+  }
+
+  /* ===== Canvas 2D summary card PNG ===== */
+  var FONT = '"PingFang TC","Microsoft JhengHei","Noto Sans TC","Heiti TC",sans-serif';
+
+  function rrPath(ctx, x, y, w, h, r) {
+    var rr = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + rr, y);
+    ctx.arcTo(x + w, y, x + w, y + h, rr);
+    ctx.arcTo(x + w, y + h, x, y + h, rr);
+    ctx.arcTo(x, y + h, x, y, rr);
+    ctx.arcTo(x, y, x + w, y, rr);
+    ctx.closePath();
+  }
+  function wrapLines(ctx, text, maxW) {
+    var out = [], para = String(text == null ? '' : text).split('\n'), p, line, chars, i, test;
+    for (p = 0; p < para.length; p += 1) {
+      line = '';
+      chars = para[p].split('');
+      for (i = 0; i < chars.length; i += 1) {
+        test = line + chars[i];
+        if (ctx.measureText(test).width > maxW && line) { out.push(line); line = chars[i]; } else { line = test; }
+      }
+      out.push(line);
+    }
+    return out;
+  }
+  function fitFont(ctx, text, maxW, start, weight) {
+    var sz = start;
+    ctx.font = weight + ' ' + sz + 'px ' + FONT;
+    while (ctx.measureText(text).width > maxW && sz > 20) { sz -= 2; ctx.font = weight + ' ' + sz + 'px ' + FONT; }
+    return sz;
+  }
+  function slotValues(t) {
+    var ai = $('rxAcademy'), ci = $('rxClass'), ti = $('rxTime');
+    var acad = (ai && ai.value.trim()) || '';
+    var cls = (ci && ci.value.trim()) || t.slot.cls;
+    var tm = (ti && ti.value.trim()) || t.slot.time;
+    return { acad: acad, cls: cls, time: tm, line: (acad ? acad + ' · ' : '') + cls + ' · ' + tm };
+  }
+
+  function drawCard() {
+    var cv = $('cardCv');
+    if (!cv || !cv.getContext) { return; }
+    var t = currentType();
+    if (!t) { return; }
+    var ctx = cv.getContext('2d');
+    if (!ctx) { return; }
+
+    if (!state.isPro) { drawFreeCard(cv, ctx, t); } else { drawProCard(cv, ctx, t); }
+  }
+
+  function drawFreeCard(cv, ctx, t) {
+    var W = 1080, H = 1350;
+    cv.width = W; cv.height = H;
+    ctx.textBaseline = 'alphabetic';
+    ctx.fillStyle = '#f2efe7';
+    ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = '#ffffff';
+    rrPath(ctx, 36, 36, W - 72, H - 72, 30); ctx.fill();
+    ctx.strokeStyle = '#ddd7c8'; ctx.lineWidth = 2;
+    rrPath(ctx, 36, 36, W - 72, H - 72, 30); ctx.stroke();
+    ctx.save();
+    rrPath(ctx, 36, 36, W - 72, H - 72, 30); ctx.clip();
+    ctx.fillStyle = '#0f6e78';
+    ctx.fillRect(36, 36, W - 72, 16);
+    ctx.restore();
+
+    ctx.fillStyle = '#0f6e78';
+    ctx.font = '700 28px ' + FONT;
+    ctx.fillText('Hanol・16 型學習風格卡', 84, 122);
+
+    ctx.fillStyle = '#0f6e78';
+    ctx.font = '900 150px ' + FONT;
+    ctx.fillText(state.code, 80, 300);
+
+    ctx.fillStyle = '#1b2a2f';
+    fitFont(ctx, t.name, 912, 78, '800');
+    ctx.fillText(t.name, 84, 404);
+
+    ctx.fillStyle = '#33424a';
+    ctx.font = '500 36px ' + FONT;
+    var lines = wrapLines(ctx, t.summary, 912), i, y = 470;
+    for (i = 0; i < Math.min(lines.length, 4); i += 1) { ctx.fillText(lines[i], 84, y); y += 52; }
+
+    ctx.strokeStyle = '#ddd7c8'; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(84, 700); ctx.lineTo(W - 84, 700); ctx.stroke();
+
+    ctx.fillStyle = '#0f6e78';
+    ctx.font = '800 34px ' + FONT;
+    ctx.fillText('優點', 84, 760);
+
+    ctx.fillStyle = '#1b2a2f';
+    ctx.font = '600 38px ' + FONT;
+    var sl = wrapLines(ctx, t.strength, 912), sy = 820;
+    for (i = 0; i < Math.min(sl.length, 4); i += 1) { ctx.fillText(sl[i], 84, sy); sy += 54; }
+
+    ctx.fillStyle = '#6d7a7f';
+    ctx.font = '500 27px ' + FONT;
+    ctx.fillText('面談前用 30 秒確認孩子學習風格的卡片。', 84, 1050);
+
+    /* Free-plan source badge line: shrink font to keep one line */
+    var srcTxt = '16 型學習風格診斷卡・Hanol（免費版）';
+    var sfs = 24;
+    ctx.font = '600 ' + sfs + 'px ' + FONT;
+    while (ctx.measureText(srcTxt).width > (W - 84 * 2) && sfs > 13) { sfs -= 1; ctx.font = '600 ' + sfs + 'px ' + FONT; }
+    ctx.fillStyle = '#6d7a7f';
+    ctx.fillText(srcTxt, 84, H - 70);
+  }
+
+  function drawProCard(cv, ctx, t) {
+    var W = 1080, M = 76, i, j;
+    var mcv = document.createElement('canvas'); mcv.width = W; mcv.height = 10;
+    var mc = mcv.getContext('2d');
+    mc.font = '500 32px ' + FONT;
+    var lines = wrapLines(mc, t.summary, W - M * 2);
+    mc.font = '500 30px ' + FONT;
+    var dLines = wrapLines(mc, t.danger, W - M * 2 - 56);
+    var rLines = [], rCount = t.rx.length, totalRxLines = 0;
+    for (i = 0; i < rCount; i += 1) {
+      var one = wrapLines(mc, '· ' + t.rx[i], W - M * 2 - 64);
+      rLines.push(one); totalRxLines += one.length;
+    }
+    var by = 560;
+    var yBox = by + 86;
+    var dH = 70 + dLines.length * 44 + 26;
+    var rBox = yBox + dH + 22;
+    var rH = 70 + totalRxLines * 44 + (rCount - 1) * 14 + 26;
+    var sBox = rBox + rH + 22;
+    var H = sBox + 132 + 92;
+    cv.width = W; cv.height = H;
+    ctx.textBaseline = 'alphabetic';
+
+    var g = ctx.createLinearGradient(0, 0, W, H);
+    g.addColorStop(0, '#0f6e78'); g.addColorStop(1, '#083d45');
+    ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+    ctx.globalAlpha = 0.08; ctx.fillStyle = '#ffffff';
+    ctx.beginPath(); ctx.arc(930, 110, 280, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(110, H - 130, 320, 0, Math.PI * 2); ctx.fill();
+    ctx.globalAlpha = 1;
+
+    ctx.fillStyle = 'rgba(255,255,255,.82)';
+    ctx.font = '600 28px ' + FONT;
+    ctx.fillText('Hanol・家長面談摘要卡', M, 104);
+    ctx.textAlign = 'right';
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 30px ' + FONT;
+    ctx.fillText('PRO', W - M, 104);
+    ctx.textAlign = 'left';
+
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '900 150px ' + FONT;
+    ctx.fillText(state.code, M - 6, 262);
+
+    fitFont(ctx, t.name, W - M * 2, 74, '800');
+    ctx.fillStyle = '#ffffff';
+    ctx.fillText(t.name, M, 352);
+
+    ctx.fillStyle = 'rgba(255,255,255,.94)';
+    ctx.font = '500 32px ' + FONT;
+    var y = 410;
+    for (i = 0; i < Math.min(lines.length, 3); i += 1) { ctx.fillText(lines[i], M, y); y += 46; }
+
+    /* Strength box */
+    ctx.fillStyle = 'rgba(255,255,255,.13)';
+    rrPath(ctx, M - 8, by - 54, W - (M - 8) * 2, 112, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('優點', M + 20, by - 10);
+    ctx.fillStyle = '#ffffff';
+    fitFont(ctx, t.strength, W - M * 2 - 40, 33, '600');
+    ctx.fillText(t.strength, M + 20, by + 36);
+
+    /* Risk box */
+    ctx.fillStyle = 'rgba(255,255,255,.1)';
+    rrPath(ctx, M - 8, yBox, W - (M - 8) * 2, dH, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('寒假風險點', M + 20, yBox + 44);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '500 30px ' + FONT;
+    var dy = yBox + 88;
+    for (i = 0; i < dLines.length; i += 1) { ctx.fillText(dLines[i], M + 20, dy); dy += 44; }
+
+    /* Weekly plan box */
+    ctx.fillStyle = 'rgba(255,255,255,.1)';
+    rrPath(ctx, M - 8, rBox, W - (M - 8) * 2, rH, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('每週學習處方', M + 20, rBox + 44);
+    ctx.fillStyle = '#ffffff';
+    ctx.font = '500 30px ' + FONT;
+    var ry = rBox + 88;
+    for (i = 0; i < rCount; i += 1) {
+      for (j = 0; j < rLines[i].length; j += 1) { ctx.fillText(rLines[i][j], M + 20, ry); ry += 44; }
+      ry += 14;
+    }
+
+    /* Class/time box */
+    var sv = slotValues(t);
+    ctx.fillStyle = 'rgba(255,255,255,.13)';
+    rrPath(ctx, M - 8, sBox, W - (M - 8) * 2, 132, 20); ctx.fill();
+    ctx.fillStyle = '#ffd18c';
+    ctx.font = '800 28px ' + FONT;
+    ctx.fillText('建議班級・時段', M + 20, sBox + 44);
+    ctx.fillStyle = '#ffffff';
+    fitFont(ctx, sv.line, W - M * 2 - 40, 33, '600');
+    ctx.fillText(sv.line, M + 20, sBox + 96);
+
+    ctx.fillStyle = 'rgba(255,255,255,.72)';
+    ctx.font = '500 26px ' + FONT;
+    ctx.fillText('檢查學習習慣的參考工具・非醫療／心理診斷・不強迫報名或上課', M, H - 54);
+  }
+
+  function downloadPng() {
+    var t = currentType();
+    var pm = $('pngMsg');
+    if (!t) { if (pm) { pm.textContent = '請先完成 16 型檢查。'; } return; }
+    drawCard();
+    var cv = $('cardCv');
+    if (!cv) { return; }
+    var name = 'director-rx-card-' + state.code + (state.isPro ? '-pro' : '-free') + '.png';
+    track('rx_png', { plan: state.isPro ? 'pro' : 'free', type: state.code });
+    function fallback() {
+      try {
+        var a2 = document.createElement('a');
+        a2.href = cv.toDataURL('image/png');
+        a2.download = name;
+        document.body.appendChild(a2); a2.click(); a2.remove();
+      } catch (e) { if (pm) { pm.textContent = '這個瀏覽器不支援儲存 PNG。'; } }
+    }
+    try {
+      if (cv.toBlob) {
+        cv.toBlob(function (blob) {
+          if (!blob) { fallback(); return; }
+          var a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = name;
+          document.body.appendChild(a); a.click();
+          setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 800);
+        }, 'image/png');
+      } else { fallback(); }
+    } catch (e2) { fallback(); }
+    if (pm) {
+      pm.textContent = state.isPro
+        ? '已儲存 PNG。Pro 卡不放下方出處標記，改加 PRO 字樣。'
+        : '已儲存 PNG。免費版卡片下方會有工具名稱 1 行。';
+    }
+    var po = $('pngOffer');
+    if (po) { po.hidden = state.isPro; }
+  }
+
+  /* ===== SHA-256 (crypto.subtle first, pure-JS fallback) ===== */
+  function sha256Hex(str) {
+    if (window.crypto && window.crypto.subtle && typeof TextEncoder !== 'undefined') {
+      return window.crypto.subtle.digest('SHA-256', new TextEncoder().encode(str)).then(function (buf) {
+        var arr = new Uint8Array(buf), out = '', i;
+        for (i = 0; i < arr.length; i += 1) { out += ('0' + arr[i].toString(16)).slice(-2); }
+        return out;
+      }).catch(function () { return sha256Simple(str); });
+    }
+    return Promise.resolve(sha256Simple(str));
+  }
+  function sha256Simple(ascii) {
+    var H = [0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a, 0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19];
+    var K = [0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5, 0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5, 0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3, 0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174, 0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc, 0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da, 0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7, 0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967, 0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13, 0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85, 0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3, 0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070, 0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5, 0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3, 0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208, 0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2];
+    var bytes = [], i, off, w, sh;
+    for (i = 0; i < ascii.length; i += 1) { bytes.push(ascii.charCodeAt(i) & 255); }
+    var bitLen = ascii.length * 8;
+    bytes.push(0x80);
+    while (bytes.length % 64 !== 56) { bytes.push(0); }
+    for (sh = 56; sh >= 0; sh -= 8) { bytes.push((bitLen / Math.pow(2, sh)) & 255); }
+    function rrot(v, a) { return (v >>> a) | (v << (32 - a)); }
+    for (off = 0; off < bytes.length; off += 64) {
+      w = new Array(64);
+      for (i = 0; i < 16; i += 1) {
+        w[i] = (bytes[off + i * 4] << 24) | (bytes[off + i * 4 + 1] << 16) | (bytes[off + i * 4 + 2] << 8) | bytes[off + i * 4 + 3];
+      }
+      for (i = 16; i < 64; i += 1) {
+        var s0 = rrot(w[i - 15], 7) ^ rrot(w[i - 15], 18) ^ (w[i - 15] >>> 3);
+        var s1 = rrot(w[i - 2], 17) ^ rrot(w[i - 2], 19) ^ (w[i - 2] >>> 10);
+        w[i] = (w[i - 16] + s0 + w[i - 7] + s1) | 0;
+      }
+      var a = H[0], b = H[1], c = H[2], d = H[3], e = H[4], f = H[5], g = H[6], h = H[7];
+      for (i = 0; i < 64; i += 1) {
+        var S1 = rrot(e, 6) ^ rrot(e, 11) ^ rrot(e, 25);
+        var ch = (e & f) ^ (~e & g);
+        var t1 = (h + S1 + ch + K[i] + w[i]) | 0;
+        var S0 = rrot(a, 2) ^ rrot(a, 13) ^ rrot(a, 22);
+        var maj = (a & b) ^ (a & c) ^ (b & c);
+        var t2 = (S0 + maj) | 0;
+        h = g; g = f; f = e; e = (d + t1) | 0; d = c; c = b; b = a; a = (t1 + t2) | 0;
+      }
+      H[0] = (H[0] + a) | 0; H[1] = (H[1] + b) | 0; H[2] = (H[2] + c) | 0; H[3] = (H[3] + d) | 0;
+      H[4] = (H[4] + e) | 0; H[5] = (H[5] + f) | 0; H[6] = (H[6] + g) | 0; H[7] = (H[7] + h) | 0;
+    }
+    var out = '';
+    for (i = 0; i < 8; i += 1) { out += ('00000000' + (H[i] >>> 0).toString(16)).slice(-8); }
+    return out;
+  }
+
+  /* ===== Pro license key ===== */
+  function normalizeKey(raw) {
+    var s = String(raw || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (s.length !== 12 || s.indexOf('RX16') !== 0) { return null; }
+    return 'RX16-' + s.slice(4, 8) + '-' + s.slice(8, 12);
+  }
+  function hashKnown(h) {
+    if (!h) { return false; }
+    h = String(h).toLowerCase();
+    for (var i = 0; i < PRO_HASHES.length; i += 1) {
+      if (String(PRO_HASHES[i]).toLowerCase() === h) { return true; }
+    }
+    return false;
+  }
+  function initProState() {
+    try {
+      var h = localStorage.getItem(LS_KEY);
+      if (h && hashKnown(h)) { state.isPro = true; }
+    } catch (e) {}
+  }
+  function applyKey() {
+    var msg = $('keyMsg');
+    var inp = $('keyInput');
+    var norm = normalizeKey(inp ? inp.value : '');
+    if (!norm) {
+      if (msg) { msg.className = 'msg err on'; msg.textContent = '格式不正確，請輸入 RX16-XXXX-XXXX（12 碼）格式。'; }
+      track('rx_unlock_action', { action: 'key_fail', reason: 'format' });
+      return;
+    }
+    if (PRO_HASHES.length === 0) {
+      if (msg) { msg.className = 'msg warn on'; msg.textContent = '這個頁面尚未登記授權碼。授權碼清單更新後，請用同一組授權碼再試一次。'; }
+      track('rx_unlock_action', { action: 'key_fail', reason: 'empty_hashes' });
+      return;
+    }
+    sha256Hex(norm).then(function (h) {
+      if (hashKnown(h)) {
+        try { localStorage.setItem(LS_KEY, h); } catch (e) {}
+        state.isPro = true;
+        if (msg) { msg.className = 'msg ok on'; msg.textContent = '授權碼已確認，鎖定的 3 項（A4 處方箋・回應腳本・Pro 卡）已開啟，並會保存在這個瀏覽器。'; }
+        track('rx_unlock_action', { action: 'key_success' });
+        refreshProUI();
+      } else {
+        if (msg) { msg.className = 'msg err on'; msg.textContent = '未登記的授權碼，請再確認一次。'; }
+        track('rx_unlock_action', { action: 'key_fail', reason: 'not_found' });
+      }
+    });
+  }
+  function resetKey() {
+    try { localStorage.removeItem(LS_KEY); } catch (e) {}
+    state.isPro = false;
+    var msg = $('keyMsg');
+    if (msg) { msg.className = 'msg on'; msg.textContent = '已清除解鎖狀態，鎖定的 3 項會再次關閉。'; }
+    var inp = $('keyInput'); if (inp) { inp.value = ''; }
+    track('rx_unlock_action', { action: 'reset' });
+    refreshProUI();
+  }
+
+  /* ===== Init ===== */
+  function init() {
+    initProState();
+    refreshProUI();
+    var ctaBuy = $('ctaBuy');
+    if (ctaBuy) {
+      if (CFG.buyUrl) { ctaBuy.href = CFG.buyUrl; ctaBuy.target = '_blank'; ctaBuy.rel = 'noopener'; } else { ctaBuy.href = '#unlockBar'; }
+      ctaBuy.addEventListener('click', function () { track('rx_unlock_action', { action: CFG.buyUrl ? 'cta_buy' : 'cta_anchor' }); });
+    }
+
+    if ($('inAppWarn') && /LINE|KAKAOTALK|NAVER|Instagram|FBAN|FBAV/i.test(navigator.userAgent || '')) {
+      $('inAppWarn').classList.add('on');
+    }
+
+    var bs = $('btnStart');
+    if (bs) { bs.addEventListener('click', startQuiz); }
+    var bsam = $('btnSample');
+    if (bsam) { bsam.addEventListener('click', previewSample); }
+
+    var qo = $('qOpts');
+    if (qo) {
+      qo.addEventListener('click', function (e) {
+        var t = e.target;
+        while (t && t.getAttribute && !t.getAttribute('data-v') && !t.getAttribute('data-tie')) { t = t.parentNode; }
+        if (!t || !t.getAttribute) { return; }
+        var tie = t.getAttribute('data-tie');
+        if (tie !== null && state.stage === 'tie') {
+          state.ties[state.tieAxis] = Number(tie);
+          var d = nextTieNeeded();
+          if (d >= 0) { state.tieAxis = d; renderTie(d); } else { finishResult(); }
+          return;
+        }
+        var v = t.getAttribute('data-v');
+        if (v !== null && state.stage === 'quiz') {
+          state.answers[state.qi] = Number(v);
+          state.qi += 1;
+          if (state.qi >= QUESTIONS.length) { afterQuiz(); } else { renderQuiz(); }
+        }
+      });
+    }
+
+    var bp = $('btnPrev');
+    if (bp) {
+      bp.addEventListener('click', function () {
+        if (state.stage === 'quiz' && state.qi > 0) { state.qi -= 1; renderQuiz(); }
+        else if (state.stage === 'tie') { state.stage = 'quiz'; state.qi = QUESTIONS.length - 1; renderQuiz(); }
+      });
+    }
+    var bq = $('btnQuit');
+    if (bq) {
+      bq.addEventListener('click', function () {
+        state.stage = 'idle'; state.qi = 0; state.answers = []; state.ties = {}; state.code = null; state.axes = null;
+        var qs = $('quizSection'); if (qs) { qs.hidden = true; }
+        var rs = $('resultSection'); if (rs) { rs.hidden = true; }
+        clearRxData(); clearObjData();
+        scrollToEl($('hero'));
+      });
+    }
+    var br = $('btnRestart');
+    if (br) { br.addEventListener('click', startQuiz); }
+
+    var bprint = $('btnPrint');
+    if (bprint) {
+      bprint.addEventListener('click', function () {
+        if (!state.isPro) { goUnlock(); return; }
+        try { window.print(); } catch (e) {}
+      });
+    }
+
+    var bpng = $('btnPng');
+    if (bpng) { bpng.addEventListener('click', downloadPng); }
+
+    var bu = $('btnUnlock');
+    if (bu) { bu.addEventListener('click', applyKey); }
+    var ki = $('keyInput');
+    if (ki) { ki.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); applyKey(); } }); }
+    var bres = $('btnReset');
+    if (bres) { bres.addEventListener('click', resetKey); }
+
+    document.addEventListener('click', function (e) {
+      var t = e.target;
+      while (t && t.getAttribute && !t.getAttribute('data-to-unlock')) { t = t.parentNode; }
+      if (t && t.getAttribute && t.getAttribute('data-to-unlock')) { goUnlock(); }
+    });
+
+    var ids = ['rxAcademy', 'rxClass', 'rxTime'];
+    ids.forEach(function (id) {
+      var el = $(id);
+      if (el) { el.addEventListener('input', function () { if (state.isPro && state.stage === 'result') { drawCard(); } }); }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+
+  /* Test/debug hooks (read-only + type data) */
+  window.__DIRECTOR_RX__ = {
+    buyUrl: function () { return CFG.buyUrl; },
+    isPro: function () { return state.isPro; },
+    proHashCount: function () { return PRO_HASHES.length; },
+    normalizeKey: normalizeKey,
+    sha256Hex: sha256Hex,
+    hashKnown: hashKnown,
+    state: function () { return { stage: state.stage, qi: state.qi, code: state.code }; },
+    typeCodes: function () { return Object.keys(TYPES); },
+    getType: function (code) { return TYPES[code] || null; },
+    lockedCount: function () { var a = document.querySelectorAll('.locked-wrap'), n = 0, i; for (i = 0; i < a.length; i += 1) { if (!a[i].hidden) { n += 1; } } return n; },
+    slotValues: function () { var t = currentType(); return t ? slotValues(t) : null; }
+  };
+})();
+</script>
+</body>
+</html>
