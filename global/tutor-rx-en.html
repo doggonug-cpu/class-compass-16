@@ -80,6 +80,15 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:14px 0 10px;letter-sp
 .result-hero .strength{margin:14px 0 0;background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;font-size:15px}
 .result-hero .strength .k{display:inline-block;font-size:11.5px;font-weight:800;background:#ffd18c;color:#3a2a05;border-radius:6px;padding:2px 7px;margin-right:8px}
 .result-hero .free-note{margin:12px 0 0;font-size:12.5px;opacity:.85}
+/* result primary CTA: one Payhip product */
+.result-cta{margin-top:16px;background:#fff;border:2px solid #0f6e78;border-radius:16px;padding:18px;box-shadow:0 8px 24px rgba(12,60,60,.10)}
+.result-cta .cta-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.result-cta .cta-price{font-size:14px;font-weight:800;color:#0f6e78}
+.result-cta h3{font-size:18px;margin:8px 0 6px;letter-spacing:-.01em}
+.result-cta .lead{margin:0 0 12px}
+.result-cta .btn-cta{display:block;width:100%;text-align:center;padding:14px 16px;font-size:16px;font-weight:800;line-height:1.35;white-space:normal}
+.result-cta .cta-note{margin:8px 0 0;font-size:12px;color:#5c6b70;line-height:1.55}
+body.is-pro .result-cta{display:none}
 /* locked */
 .locked-wrap{position:relative;border:1px dashed #d8d2c4;border-radius:12px;overflow:hidden;background:#fbfaf6}
 .locked-blur{padding:14px 16px;filter:blur(4px);pointer-events:none;user-select:none;-webkit-user-select:none}
@@ -221,6 +230,18 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:14px 0 10px;letter-sp
       <div class="strength"><span class="k">Strength</span><span id="resStrength">One strength</span></div>
       <p class="free-note">The free result covers the type name, one-line summary, and one strength. The study Rx, parent scripts, and Pro card below open with a Pro key.</p>
     </div>
+
+    <section class="card result-cta" id="resultCta">
+      <div class="cta-top">
+        <span class="chip pro">Pro · full kit</span>
+        <span class="cta-price">$14 · one-time purchase</span>
+      </div>
+      <h3>Tutor Consultation Kit — $14</h3>
+      <p class="lead">Opens all three locked items for this type in this browser with one Pro key: the one-page A4 study Rx, 3 parent-objection scripts, and the Pro WhatsApp summary card. For elementary and middle school tutors and learning centers.</p>
+      <a class="btn primary btn-cta" id="resultCtaBuy" href="https://payhip.com/b/06mvE" target="_blank" rel="noopener">Get the Tutor Consultation Kit — $14 →</a>
+      <p class="cta-note">One-time purchase · PayPal checkout · No subscription</p>
+      <p class="cta-note">Strictly a conversation aid, not a psychological test.</p>
+    </section>
 
     <section class="card" id="pngCard">
       <div class="card-head">
@@ -1409,6 +1430,11 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.2;margin:14px 0 10px;letter-sp
   function init() {
     initProState();
     refreshProUI();
+    var rc = $('resultCtaBuy');
+    if (rc) {
+      if (CFG.buyUrl) { rc.href = CFG.buyUrl; rc.target = '_blank'; rc.rel = 'noopener'; }
+      rc.addEventListener('click', function () { track('rx_unlock_action', { action: 'result_cta_buy' }); });
+    }
 
     if ($('inAppWarn') && /WhatsApp|Instagram|FBAN|FBAV|Line\/|KAKAOTALK/i.test(navigator.userAgent || '')) {
       $('inAppWarn').classList.add('on');

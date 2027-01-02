@@ -80,6 +80,15 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.24;margin:14px 0 10px;letter-s
 .result-hero .strength{margin:14px 0 0;background:rgba(255,255,255,.12);border-radius:12px;padding:12px 14px;font-size:15px}
 .result-hero .strength .k{display:inline-block;font-size:11.5px;font-weight:800;background:#ffd18c;color:#3a2a05;border-radius:6px;padding:2px 7px;margin-right:8px}
 .result-hero .free-note{margin:12px 0 0;font-size:12.5px;opacity:.85}
+/* result primary CTA: one Payhip product */
+.result-cta{margin-top:16px;background:#fff;border:2px solid #0f6e78;border-radius:16px;padding:18px;box-shadow:0 8px 24px rgba(12,60,60,.10)}
+.result-cta .cta-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px}
+.result-cta .cta-price{font-size:14px;font-weight:800;color:#0f6e78}
+.result-cta h3{font-size:18px;margin:8px 0 6px;letter-spacing:-.01em}
+.result-cta .lead{margin:0 0 12px}
+.result-cta .btn-cta{display:block;width:100%;text-align:center;padding:14px 16px;font-size:16px;font-weight:800;line-height:1.35;white-space:normal}
+.result-cta .cta-note{margin:8px 0 0;font-size:12px;color:#5c6b70;line-height:1.55}
+body.is-pro .result-cta{display:none}
 /* locked */
 .locked-wrap{position:relative;border:1px dashed #d8d2c4;border-radius:12px;overflow:hidden;background:#fbfaf6}
 .locked-blur{padding:14px 16px;filter:blur(4px);pointer-events:none;user-select:none;-webkit-user-select:none}
@@ -219,6 +228,18 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.24;margin:14px 0 10px;letter-s
       <div class="strength"><span class="k">強み</span><span id="resStrength">強み1行</span></div>
       <p class="free-note">無料の結果はタイプ名・ひとこと要約・強み1行までです。下の処方箋・スクリプト・ProカードはPro認証キーの入力で表示されます。</p>
     </div>
+
+    <section class="card result-cta" id="resultCta">
+      <div class="cta-top">
+        <span class="chip pro">Pro・3種セット</span>
+        <span class="cta-price">$16・買い切り</span>
+      </div>
+      <h3>学習塾・個別指導向け 面談キット — $16</h3>
+      <p class="lead">購入後に届く認証キー1つで、このタイプのロック3種（A4 1枚の学習処方箋・保護者反論への切り返しスクリプト3本・Pro用要約カード）がこのブラウザに表示されます。小・中学生の学習塾・個別指導塾・家庭教師の教室長向けです。</p>
+      <a class="btn primary btn-cta" id="resultCtaBuy" href="https://payhip.com/b/Ar0H8" target="_blank" rel="noopener">面談キット（$16）を受け取る →</a>
+      <p class="cta-note">※ 本商品は心理検査ではなく「保護者面談の参考資料」です。</p>
+      <p class="cta-note">※ 買い切り（月額課金なし）・PayPal決済（USD建て／決済時のレートで自動円換算）・購入後すぐダウンロード可能です。</p>
+    </section>
 
     <section class="card" id="pngCard">
       <div class="card-head">
@@ -1561,6 +1582,11 @@ h1{font-size:clamp(26px,4.4vw,40px);line-height:1.24;margin:14px 0 10px;letter-s
     if (ctaBuy) {
       if (CFG.buyUrl) { ctaBuy.href = CFG.buyUrl; ctaBuy.target = '_blank'; ctaBuy.rel = 'noopener'; } else { ctaBuy.href = '#unlockBar'; }
       ctaBuy.addEventListener('click', function () { track('rx_unlock_action', { action: CFG.buyUrl ? 'cta_buy' : 'cta_anchor' }); });
+    }
+    var rc = $('resultCtaBuy');
+    if (rc) {
+      if (CFG.buyUrl) { rc.href = CFG.buyUrl; rc.target = '_blank'; rc.rel = 'noopener'; }
+      rc.addEventListener('click', function () { track('rx_unlock_action', { action: 'result_cta_buy' }); });
     }
 
     if ($('inAppWarn') && /LINE|KAKAOTALK|NAVER|Instagram|FBAN|FBAV/i.test(navigator.userAgent || '')) {
